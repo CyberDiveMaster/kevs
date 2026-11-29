@@ -50556,7 +50556,7 @@
   "vendor": "djangoproject"
  },
  "CVE-2026-120705": {
-  "checked_at": "2026-11-28T19:26:38.412460+00:00",
+  "checked_at": "2026-11-29T01:48:02.868151+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -50992,7 +50992,7 @@
   "date_published": "2026-11-20T13:00:09.812Z"
  },
  "CVE-2026-129243": {
-  "checked_at": "2026-11-28T19:26:38.412460+00:00",
+  "checked_at": "2026-11-29T01:48:02.868151+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51000,7 +51000,7 @@
   "date_published": null
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-11-28T19:26:38.412460+00:00",
+  "checked_at": "2026-11-29T01:48:02.868151+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51008,7 +51008,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-11-28T19:26:38.412460+00:00",
+  "checked_at": "2026-11-29T01:48:02.868151+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53730,7 +53730,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-11-28T19:26:38.412460+00:00",
+  "checked_at": "2026-11-29T01:48:02.868151+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53892,7 +53892,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-11-28T19:26:38.412460+00:00",
+  "checked_at": "2026-11-29T01:48:02.868151+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53990,7 +53990,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-11-28T19:26:38.412460+00:00",
+  "checked_at": "2026-11-29T01:48:02.868151+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
