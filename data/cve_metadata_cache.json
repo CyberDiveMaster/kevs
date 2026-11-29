@@ -50139,6 +50139,14 @@
   "product": "framework",
   "vendor": "laravel"
  },
+ "CVE-2026-114516": {
+  "checked_at": "2026-11-29T11:21:58.489960+00:00",
+  "cna_product": "etherpad",
+  "cna_vendor": "ether",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-11-19T21:48:21.895Z"
+ },
  "CVE-2026-114625": {
   "checked_at": "2026-10-22T20:59:14.832043+00:00",
   "cna_product": "VeloCloud Orchestrator",
@@ -50556,7 +50564,7 @@
   "vendor": "djangoproject"
  },
  "CVE-2026-120705": {
-  "checked_at": "2026-11-29T01:48:02.868151+00:00",
+  "checked_at": "2026-11-29T11:21:58.489960+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -50992,7 +51000,7 @@
   "date_published": "2026-11-20T13:00:09.812Z"
  },
  "CVE-2026-129243": {
-  "checked_at": "2026-11-29T01:48:02.868151+00:00",
+  "checked_at": "2026-11-29T11:21:58.489960+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51000,7 +51008,7 @@
   "date_published": null
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-11-29T01:48:02.868151+00:00",
+  "checked_at": "2026-11-29T11:21:58.489960+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51008,7 +51016,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-11-29T01:48:02.868151+00:00",
+  "checked_at": "2026-11-29T11:21:58.489960+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51228,6 +51236,14 @@
   "cvss_score": 9.8,
   "cvss_version": "3.1",
   "date_published": "2026-07-29T06:00:02.283Z"
+ },
+ "CVE-2026-134250": {
+  "checked_at": "2026-11-29T11:21:58.489960+00:00",
+  "cna_product": "grav-plugin-form",
+  "cna_vendor": "getgrav",
+  "cvss_score": 8.8,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-21T16:35:55.834Z"
  },
  "CVE-2026-134447": {
   "checked_at": "2026-11-25T23:13:00.014392+00:00",
@@ -53730,7 +53746,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-11-29T01:48:02.868151+00:00",
+  "checked_at": "2026-11-29T11:21:58.489960+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53892,7 +53908,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-11-29T01:48:02.868151+00:00",
+  "checked_at": "2026-11-29T11:21:58.489960+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53990,7 +54006,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-11-29T01:48:02.868151+00:00",
+  "checked_at": "2026-11-29T11:21:58.489960+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
