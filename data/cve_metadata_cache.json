@@ -5235,6 +5235,14 @@
   "cvss_version": null,
   "date_published": "2019-06-11T20:46:45.000Z"
  },
+ "CVE-2014-0002": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_version": null,
+  "date_published": "2014-03-20T19:00:00.000Z"
+ },
  "CVE-2014-0094": {
   "checked_at": "2026-11-25T06:53:14.909720+00:00",
   "cna_product": "n/a",
@@ -34655,6 +34663,22 @@
   "cvss_version": "4.0",
   "date_published": "2026-11-18T15:34:59.422Z"
  },
+ "CVE-2023-54424": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "JieLink+ Intelligent Terminal Operation Platform",
+  "cna_vendor": "JIESHUN",
+  "cvss_score": 8.7,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-30T18:35:35.243Z"
+ },
+ "CVE-2023-54425": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "Phoenix Surveillance Platform",
+  "cna_vendor": "Kedacom",
+  "cvss_score": 9.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-30T18:35:44.965Z"
+ },
  "CVE-2023-5559": {
   "checked_at": "2026-11-25T16:38:42.678112+00:00",
   "cna_product": "10Web Booster",
@@ -39337,6 +39361,14 @@
   "product": "Windows 11 Version 24H2; Windows 10 Version 1809; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows 11 version 21H2; Windows 10 Version 21H2; Windows 11 version 22H2; Windows 10 Version 22H2; Windows 11 version 22H3; Windows 11 Version 23H2; Windows Server 2022, 23H2 Edition (Server Core installation); Windows 10 Version 1507; Windows 10 Version 1607; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2008 Service Pack 2; Windows Server 2008 Service Pack 2 (Server Core installation); Windows Server 2008  Service Pack 2; Windows Server 2008 R2 Service Pack 1; Windows Server 2008 R2 Service Pack 1 (Server Core installation); Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation)",
   "vendor": "Microsoft"
  },
+ "CVE-2024-3820": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "wpDataTables (Premium)",
+  "cna_vendor": "WPDataTables",
+  "cvss_score": 10,
+  "cvss_version": "3.1",
+  "date_published": "2024-06-01T08:38:58.419Z"
+ },
  "CVE-2024-38213": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Windows 10 Version 1809; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows 11 version 21H2; Windows 10 Version 21H2; Windows 11 version 22H2; Windows 10 Version 22H2; Windows 11 version 22H3; Windows 11 Version 23H2; Windows Server 2022, 23H2 Edition (Server Core installation); Windows 10 Version 1507; Windows 10 Version 1607; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation)",
@@ -41498,6 +41530,14 @@
   "date_published": "2025-10-22T00:00:00.000Z",
   "product": "CSMP iSecure Center",
   "vendor": "Hikvision"
+ },
+ "CVE-2024-58314": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "100M IP Phones",
+  "cna_vendor": "ATCOM Technology co., LTD.",
+  "cvss_score": 8.7,
+  "cvss_version": "4.0",
+  "date_published": "2025-12-12T19:57:07.938Z"
  },
  "CVE-2024-58351": {
   "checked_at": "2026-11-03T20:35:13.199892+00:00",
@@ -49735,6 +49775,14 @@
   "product": "EmbedPress",
   "vendor": "Unknown"
  },
+ "CVE-2026-105484": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "X6000R",
+  "cna_vendor": "TOTOLINK",
+  "cvss_score": 10,
+  "cvss_version": "4.0",
+  "date_published": "2026-10-06T01:00:19.684Z"
+ },
  "CVE-2026-105740": {
   "checked_at": "2026-10-11T19:07:18.816779+00:00",
   "cna_product": "langflow",
@@ -49744,6 +49792,22 @@
   "date_published": "2026-10-05T20:46:18.854Z",
   "product": "langflow",
   "vendor": "langflow-ai"
+ },
+ "CVE-2026-105966": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "Apache Camel",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 7.5,
+  "cvss_version": "3.1",
+  "date_published": "2026-11-30T15:42:35.510Z"
+ },
+ "CVE-2026-105968": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "Apache Camel",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 5.9,
+  "cvss_version": "3.1",
+  "date_published": "2026-11-30T15:43:01.261Z"
  },
  "CVE-2026-106173": {
   "checked_at": "2026-10-23T14:01:05.022149+00:00",
@@ -50221,6 +50285,14 @@
   "product": "mlflow",
   "vendor": "mlflow"
  },
+ "CVE-2026-115968": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "Ultimate Member",
+  "cna_vendor": "Ultimate Member",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-10-28T14:02:57.496Z"
+ },
  "CVE-2026-11613": {
   "checked_at": "2026-09-10T13:16:41.576814+00:00",
   "cna_product": "Divi Ajax Filter",
@@ -50564,12 +50636,12 @@
   "vendor": "djangoproject"
  },
  "CVE-2026-120705": {
-  "checked_at": "2026-11-30T12:48:35.404016+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_version": null,
-  "date_published": null
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "geoserver",
+  "cna_vendor": "geoserver",
+  "cvss_score": 8.6,
+  "cvss_version": "3.1",
+  "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-12077": {
   "checked_at": "2026-10-14T00:04:37.640264+00:00",
@@ -51000,15 +51072,15 @@
   "date_published": "2026-11-20T13:00:09.812Z"
  },
  "CVE-2026-129243": {
-  "checked_at": "2026-11-30T12:48:35.404016+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_version": null,
-  "date_published": null
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "geoserver",
+  "cna_vendor": "geoserver",
+  "cvss_score": 8.8,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-11-30T12:48:35.404016+00:00",
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51016,7 +51088,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-11-30T12:48:35.404016+00:00",
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51404,6 +51476,14 @@
   "date_published": "2026-07-23T09:33:59.123Z",
   "product": "MountDev AI MCP Connector for WordPress",
   "vendor": "cascadiawebservices"
+ },
+ "CVE-2026-15032": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "Comments",
+  "cna_vendor": "Unknown",
+  "cvss_score": 6.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-08-07T06:00:10.929Z"
  },
  "CVE-2026-15039": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -52677,6 +52757,14 @@
   "product": "XStore Core",
   "vendor": "8theme"
  },
+ "CVE-2026-25351": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "MyMedi",
+  "cna_vendor": "skygroup",
+  "cvss_score": 7.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-03-25T16:14:43.709Z"
+ },
  "CVE-2026-25455": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Product Slider for WooCommerce",
@@ -53746,7 +53834,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-11-30T12:48:35.404016+00:00",
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53908,7 +53996,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-11-30T12:48:35.404016+00:00",
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54006,7 +54094,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-11-30T12:48:35.404016+00:00",
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -55527,6 +55615,14 @@
   "product": "Independent Analytics \u2013 WordPress Analytics Plugin",
   "vendor": "bensibley"
  },
+ "CVE-2026-5753": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "All-in-One WP Migration Unlimited Extension",
+  "cna_vendor": "servmask",
+  "cvss_score": 6.5,
+  "cvss_version": "3.1",
+  "date_published": "2026-05-06T03:27:21.807Z"
+ },
  "CVE-2026-57624": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Blocksy Companion Pro",
@@ -56329,6 +56425,14 @@
   "product": "Microsoft Entra",
   "vendor": "Microsoft"
  },
+ "CVE-2026-7049": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "PixelYourSite Pro \u2013 Your smart PIXEL (TAG) Manager",
+  "cna_vendor": "pixelyoursite",
+  "cvss_score": 7.2,
+  "cvss_version": "3.1",
+  "date_published": "2026-05-02T05:29:27.706Z"
+ },
  "CVE-2026-71362": {
   "checked_at": "2026-09-03T17:58:52.758820+00:00",
   "cna_product": "Adobe Commerce; Adobe Commerce B2B; Magento Open Source",
@@ -56828,6 +56932,14 @@
   "date_published": "2026-09-12T07:39:15.920Z",
   "product": "Tutor LMS \u2013 eLearning and online course solution",
   "vendor": "themeum"
+ },
+ "CVE-2026-78361": {
+  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "cna_product": "zipMoney(Zip Co) Payments Plugin for WooCommerce",
+  "cna_vendor": "Unknown",
+  "cvss_score": 9.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-09-10T06:00:06.399Z"
  },
  "CVE-2026-7873": {
   "checked_at": "2026-10-21T08:12:19.970397+00:00",
