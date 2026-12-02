@@ -23557,6 +23557,14 @@
   "product": "grafana",
   "vendor": "grafana"
  },
+ "CVE-2021-41182": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "jquery-ui",
+  "cna_vendor": "jquery",
+  "cvss_score": 6.5,
+  "cvss_version": "3.1",
+  "date_published": "2021-10-26T00:00:00.000Z"
+ },
  "CVE-2021-41266": {
   "checked_at": "2026-08-27T04:39:21.021388+00:00",
   "cna_product": "console",
@@ -30181,6 +30189,14 @@
   "product": "sugarcrm",
   "vendor": "sugarcrm"
  },
+ "CVE-2023-2296": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "Loginizer",
+  "cna_vendor": "Unknown",
+  "cvss_score": null,
+  "cvss_version": null,
+  "date_published": "2023-05-30T07:49:21.849Z"
+ },
  "CVE-2023-23063": {
   "checked_at": "2026-11-25T16:38:42.678112+00:00",
   "cna_product": "n/a",
@@ -33958,6 +33974,14 @@
   "date_published": "2023-11-06T00:00:00.000Z",
   "product": "qualitor",
   "vendor": "qualitor"
+ },
+ "CVE-2023-47422": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 8.8,
+  "cvss_version": "3.1",
+  "date_published": "2024-02-20T00:00:00.000Z"
  },
  "CVE-2023-47565": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -39416,6 +39440,14 @@
   "cvss_score": 5.3,
   "cvss_version": "3.1",
   "date_published": "2024-07-10T19:50:05.935Z"
+ },
+ "CVE-2024-38474": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "Apache HTTP Server",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 8.1,
+  "cvss_version": "3.1",
+  "date_published": "2024-07-01T18:14:47.004Z"
  },
  "CVE-2024-38475": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -45233,6 +45265,14 @@
   "product": "SAP NetWeaver (Visual Composer development server)",
   "vendor": "SAP_SE"
  },
+ "CVE-2025-31486": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "vite",
+  "cna_vendor": "vitejs",
+  "cvss_score": 5.3,
+  "cvss_version": "3.1",
+  "date_published": "2025-04-03T18:24:39.616Z"
+ },
  "CVE-2025-31704": {
   "checked_at": "2026-10-30T17:36:54.568517+00:00",
   "cna_product": "Intelligent Connection Center",
@@ -45282,6 +45322,14 @@
   "date_published": "2026-02-17T00:00:00.000Z",
   "product": "trufusion_enterprise",
   "vendor": "rocketsoftware"
+ },
+ "CVE-2025-32395": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "vite",
+  "cna_vendor": "vitejs",
+  "cvss_score": 6,
+  "cvss_version": "4.0",
+  "date_published": "2025-04-10T13:25:19.177Z"
  },
  "CVE-2025-32429": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -46712,6 +46760,14 @@
   "date_published": "2025-05-13T05:19:19.254Z",
   "product": "MagicINFO 9 Server",
   "vendor": "Samsung Electronics"
+ },
+ "CVE-2025-46337": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "ADOdb",
+  "cna_vendor": "ADOdb",
+  "cvss_score": 10,
+  "cvss_version": "3.1",
+  "date_published": "2025-05-01T17:20:10.658Z"
  },
  "CVE-2025-46444": {
   "checked_at": "2026-10-14T00:04:37.640264+00:00",
@@ -50459,6 +50515,14 @@
   "cvss_version": "3.1",
   "date_published": "2026-10-30T03:09:13.976Z"
  },
+ "CVE-2026-11856": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "curl",
+  "cna_vendor": "curl",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-07-03T06:13:31.661Z"
+ },
  "CVE-2026-118628": {
   "checked_at": "2026-11-17T22:34:35.183656+00:00",
   "cna_product": "MLflow",
@@ -50897,6 +50961,14 @@
   "cvss_version": "3.1",
   "date_published": "2026-11-10T17:20:21.161Z"
  },
+ "CVE-2026-125615": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "Movable Type; Movable Type Advanced; Movable Type Premium; Movable Type Premium Advanced Edition",
+  "cna_vendor": "Six Apart Ltd.",
+  "cvss_score": 9.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-01T07:37:36.603Z"
+ },
  "CVE-2026-12569": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Windchill PDMLink; FlexPLM",
@@ -51080,7 +51152,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51088,7 +51160,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51247,6 +51319,14 @@
   "cvss_version": "4.0",
   "date_published": "2026-11-25T11:12:25.075Z"
  },
+ "CVE-2026-133342": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "Events Booking extension for Joomla",
+  "cna_vendor": "joomdonation.com",
+  "cvss_score": 8.7,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-26T10:54:14.166Z"
+ },
  "CVE-2026-133469": {
   "checked_at": "2026-11-25T06:53:14.909720+00:00",
   "cna_product": "xen-orchestra; xo-server",
@@ -51262,6 +51342,14 @@
   "cvss_score": 8.9,
   "cvss_version": "4.0",
   "date_published": "2026-11-24T14:12:48.271Z"
+ },
+ "CVE-2026-133637": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "Apache Struts",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 8.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-11-30T11:14:39.684Z"
  },
  "CVE-2026-13369": {
   "checked_at": "2026-10-14T00:04:37.640264+00:00",
@@ -51375,6 +51463,14 @@
   "cvss_version": "3.0",
   "date_published": "2026-11-24T20:55:09.956Z"
  },
+ "CVE-2026-136547": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "RX3",
+  "cna_vendor": "Tenda",
+  "cvss_score": 10,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-25T05:00:21.550Z"
+ },
  "CVE-2026-136716": {
   "checked_at": "2026-11-26T11:46:59.205806+00:00",
   "cna_product": "Drupal core",
@@ -51418,6 +51514,14 @@
   "cvss_score": 8.8,
   "cvss_version": "3.1",
   "date_published": "2026-11-12T11:32:17.421Z"
+ },
+ "CVE-2026-138294": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "gpac",
+  "cna_vendor": "gpac",
+  "cvss_score": 8.7,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-28T16:51:55.071Z"
  },
  "CVE-2026-1405": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -53834,7 +53938,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53931,6 +54035,14 @@
   "product": "qinglong",
   "vendor": "whyour"
  },
+ "CVE-2026-39729": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "Edwiser Bridge",
+  "cna_vendor": "WisdmLabs",
+  "cvss_score": 7.2,
+  "cvss_version": "3.1",
+  "date_published": "2026-10-06T08:34:14.325Z"
+ },
  "CVE-2026-39732": {
   "checked_at": "2026-11-14T19:24:21.632426+00:00",
   "cna_product": "Transliterator",
@@ -53996,7 +54108,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54094,7 +54206,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54160,6 +54272,14 @@
   "date_published": "2026-04-22T23:57:54.075Z",
   "product": "rclone",
   "vendor": "rclone"
+ },
+ "CVE-2026-41225": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "BIG-IP",
+  "cna_vendor": "F5",
+  "cvss_score": 8.6,
+  "cvss_version": "4.0",
+  "date_published": "2026-05-13T14:12:37.945Z"
  },
  "CVE-2026-41492": {
   "checked_at": "2026-11-25T16:38:42.678112+00:00",
@@ -55690,6 +55810,22 @@
   "date_published": "2026-07-13T08:41:25.602Z",
   "product": "MailOptin",
   "vendor": "properfraction"
+ },
+ "CVE-2026-58072": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "Service Provider Console",
+  "cna_vendor": "Veeam",
+  "cvss_score": 9,
+  "cvss_version": "4.0",
+  "date_published": "2026-08-04T15:56:03.652Z"
+ },
+ "CVE-2026-58073": {
+  "checked_at": "2026-12-02T00:54:14.881398+00:00",
+  "cna_product": "Service Provider Console",
+  "cna_vendor": "Veeam",
+  "cvss_score": 9.5,
+  "cvss_version": "4.0",
+  "date_published": "2026-08-04T15:56:03.546Z"
  },
  "CVE-2026-58115": {
   "checked_at": "2026-10-30T17:36:54.568517+00:00",
