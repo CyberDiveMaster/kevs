@@ -794,7 +794,7 @@
   "date_published": "2006-05-08T23:00:00.000Z"
  },
  "CVE-2006-2437": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -820,7 +820,7 @@
   "date_published": "2006-05-22T23:00:00.000Z"
  },
  "CVE-2006-2863": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -1786,7 +1786,7 @@
   "date_published": "2008-12-05T11:00:00.000Z"
  },
  "CVE-2008-6465": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -2356,7 +2356,7 @@
   "date_published": "2009-11-04T15:00:00.000Z"
  },
  "CVE-2009-3548": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -13520,7 +13520,7 @@
   "vendor": "Atlassian"
  },
  "CVE-2019-11616": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -14589,6 +14589,14 @@
   "product": "application_delivery_controller_firmware",
   "vendor": "citrix"
  },
+ "CVE-2019-19822": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_version": null,
+  "date_published": "2020-01-27T17:55:12.000Z"
+ },
  "CVE-2019-19824": {
   "checked_at": "2026-12-02T12:35:05.584117+00:00",
   "cna_product": "n/a",
@@ -15448,7 +15456,7 @@
   "vendor": "zohocorp"
  },
  "CVE-2019-8412": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -17298,7 +17306,7 @@
   "date_published": "2021-10-06T21:33:58.000Z"
  },
  "CVE-2020-21993": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -17366,7 +17374,7 @@
   "vendor": "ruckuswireless"
  },
  "CVE-2020-22983": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -19098,7 +19106,7 @@
   "vendor": "ivanti"
  },
  "CVE-2020-8264": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "https://github.com/rails/rails",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -21812,7 +21820,7 @@
   "date_published": "2021-01-05T15:47:02.000Z"
  },
  "CVE-2021-3029": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -26594,7 +26602,7 @@
   "vendor": "Microsoft"
  },
  "CVE-2022-26960": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -28088,7 +28096,7 @@
   "vendor": "totolink"
  },
  "CVE-2022-40494": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -32684,7 +32692,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2023-37600": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -33170,7 +33178,7 @@
   "date_published": "2023-08-28T00:00:00.000Z"
  },
  "CVE-2023-40829": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -48493,6 +48501,14 @@
   "product": "Oracle Marketing",
   "vendor": "Oracle Corporation"
  },
+ "CVE-2025-6254": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "Doctreat Core",
+  "cna_vendor": "AmentoTech",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-06-10T08:28:20.052Z"
+ },
  "CVE-2025-62593": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "ray",
@@ -51067,6 +51083,14 @@
   "cvss_version": "4.0",
   "date_published": "2026-11-10T21:19:11.273Z"
  },
+ "CVE-2026-125924": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "Operations Agent",
+  "cna_vendor": "OpenText",
+  "cvss_score": 7.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-03T13:55:45.964Z"
+ },
  "CVE-2026-126081": {
   "checked_at": "2026-11-16T10:30:45.871482+00:00",
   "cna_product": "rails",
@@ -51208,7 +51232,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-03T01:27:20.594556+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51216,7 +51240,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-03T01:27:20.594556+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51312,11 +51336,11 @@
   "date_published": "2026-11-19T01:29:12.970Z"
  },
  "CVE-2026-132165": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "Drupal core",
   "cna_vendor": "Drupal",
-  "cvss_score": null,
-  "cvss_version": null,
+  "cvss_score": 8.1,
+  "cvss_version": "3.1",
   "date_published": "2026-11-26T00:44:41.628Z"
  },
  "CVE-2026-132224": {
@@ -51528,11 +51552,11 @@
   "date_published": "2026-11-25T05:00:21.550Z"
  },
  "CVE-2026-136716": {
-  "checked_at": "2026-11-26T11:46:59.205806+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "Drupal core",
   "cna_vendor": "Drupal",
-  "cvss_score": null,
-  "cvss_version": null,
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
   "date_published": "2026-11-26T00:44:43.920Z"
  },
  "CVE-2026-13684": {
@@ -51543,6 +51567,14 @@
   "cvss_version": "3.1",
   "date_published": "2026-09-18T08:19:14.016Z"
  },
+ "CVE-2026-137041": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "E2Pdf \u2013 Export Pdf Tool for WordPress",
+  "cna_vendor": "oleksandrz",
+  "cvss_score": 7.2,
+  "cvss_version": "3.1",
+  "date_published": "2026-11-27T02:33:35.633Z"
+ },
  "CVE-2026-13731": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "WPBot \u2013 AI ChatBot for Live Support, Lead Generation, AI Services",
@@ -51552,6 +51584,14 @@
   "date_published": "2026-07-01T03:43:34.273Z",
   "product": "WPBot \u2013 AI ChatBot for Live Support, Lead Generation, AI Services",
   "vendor": "quantumcloud"
+ },
+ "CVE-2026-137330": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "vBulletin",
+  "cna_vendor": "vBulletin",
+  "cvss_score": 9.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-02T16:29:40.764Z"
  },
  "CVE-2026-13756": {
   "checked_at": "2026-10-23T02:56:52.202171+00:00",
@@ -51579,6 +51619,14 @@
   "cvss_version": "4.0",
   "date_published": "2026-11-28T16:51:55.071Z"
  },
+ "CVE-2026-139979": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "FUXA",
+  "cna_vendor": "Frangoteam",
+  "cvss_score": 6.9,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-01T02:01:04.911Z"
+ },
  "CVE-2026-140097": {
   "checked_at": "2026-12-02T12:35:05.584117+00:00",
   "cna_product": "vite; vite-plus",
@@ -51586,6 +51634,14 @@
   "cvss_score": 9.1,
   "cvss_version": "4.0",
   "date_published": "2026-11-30T22:25:25.829Z"
+ },
+ "CVE-2026-140348": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "PraisonAI",
+  "cna_vendor": "MervinPraison",
+  "cvss_score": 9.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-01T14:30:16.796Z"
  },
  "CVE-2026-1405": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -51662,6 +51718,14 @@
   "date_published": "2026-08-12T06:00:13.644Z",
   "product": "giftware",
   "vendor": "Unknown"
+ },
+ "CVE-2026-15180": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "Tracking Code Manager",
+  "cna_vendor": "data443",
+  "cvss_score": 6.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-10-15T05:30:23.127Z"
  },
  "CVE-2026-15205": {
   "checked_at": "2026-09-10T17:48:33.413075+00:00",
@@ -52528,6 +52592,14 @@
   "date_published": "2026-01-02T19:11:24.451Z",
   "product": "langflow",
   "vendor": "langflow-ai"
+ },
+ "CVE-2026-21484": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "anything-llm",
+  "cna_vendor": "Mintplex-Labs",
+  "cvss_score": 5.3,
+  "cvss_version": "3.1",
+  "date_published": "2026-01-03T01:21:39.386Z"
  },
  "CVE-2026-21509": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -54010,12 +54082,20 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-03T01:27:20.594556+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
   "cvss_version": null,
   "date_published": null
+ },
+ "CVE-2026-38360": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-05-08T00:00:00.000Z"
  },
  "CVE-2026-3844": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -54180,7 +54260,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-03T01:27:20.594556+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54278,7 +54358,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-03T01:27:20.594556+00:00",
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -55226,6 +55306,14 @@
   "cvss_score": 9.5,
   "cvss_version": "4.0",
   "date_published": "2026-06-22T20:37:14.494Z"
+ },
+ "CVE-2026-49757": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "ash_authentication",
+  "cna_vendor": "team-alembic",
+  "cvss_score": 9.2,
+  "cvss_version": "4.0",
+  "date_published": "2026-06-15T10:07:17.781Z"
  },
  "CVE-2026-49769": {
   "checked_at": "2026-11-17T18:02:44.019596+00:00",
@@ -57441,6 +57529,14 @@
   "product": "ADC; Gateway",
   "vendor": "NetScaler"
  },
+ "CVE-2026-84645": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "Jenkins",
+  "cna_vendor": "Jenkins Project",
+  "cvss_score": 8.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-09-02T15:40:39.425Z"
+ },
  "CVE-2026-84740": {
   "checked_at": "2026-10-22T20:59:14.832043+00:00",
   "cna_product": "The Events Calendar",
@@ -57836,6 +57932,14 @@
   "date_published": "2026-09-17T22:57:18.089Z",
   "product": "Acronis Backup plugin for cPanel & WHM; Acronis Backup extension for Plesk; Acronis Backup plugin for DirectAdmin",
   "vendor": "Acronis"
+ },
+ "CVE-2026-87887": {
+  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "cna_product": "Acronis Backup plugin for cPanel & WHM; Acronis Backup extension for Plesk",
+  "cna_vendor": "Acronis",
+  "cvss_score": 7.5,
+  "cvss_version": "3.0",
+  "date_published": "2026-12-03T14:18:45.408Z"
  },
  "CVE-2026-87902": {
   "checked_at": "2026-09-23T14:01:49.835276+00:00",
