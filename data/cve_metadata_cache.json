@@ -15004,7 +15004,7 @@
   "vendor": "Facebook"
  },
  "CVE-2019-3912": {
-  "checked_at": "2026-11-27T15:57:29.832306+00:00",
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
   "cna_product": "LabKey Server Community Edition",
   "cna_vendor": "Tenable",
   "cvss_score": null,
@@ -25269,6 +25269,14 @@
   "cvss_version": null,
   "date_published": "2022-07-11T12:56:52.000Z"
  },
+ "CVE-2022-1993": {
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "cna_product": "gogs/gogs",
+  "cna_vendor": "gogs",
+  "cvss_score": 8.1,
+  "cvss_version": "3.0",
+  "date_published": "2022-06-08T13:55:11.000Z"
+ },
  "CVE-2022-2003": {
   "checked_at": "2026-08-27T04:39:21.021388+00:00",
   "cna_product": "DirectLOGIC D0-06 series CPUs",
@@ -31664,7 +31672,7 @@
   "vendor": "Unknown"
  },
  "CVE-2023-31719": {
-  "checked_at": "2026-11-27T15:57:29.832306+00:00",
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -45225,6 +45233,14 @@
   "product": "OttoKit: All-in-One Automation Platform",
   "vendor": "brainstormforce"
  },
+ "CVE-2025-3105": {
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "cna_product": "Vehica Core",
+  "cna_vendor": "TangibleWP",
+  "cvss_score": 8.8,
+  "cvss_version": "3.1",
+  "date_published": "2025-04-04T07:27:41.997Z"
+ },
  "CVE-2025-31082": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "News & Blog Designer Pack",
@@ -50796,7 +50812,7 @@
   "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-120707": {
-  "checked_at": "2026-12-04T14:11:36.468194+00:00",
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51256,7 +51272,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-04T14:11:36.468194+00:00",
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51264,7 +51280,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-04T14:11:36.468194+00:00",
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51350,6 +51366,14 @@
   "cvss_score": 9.8,
   "cvss_version": "3.1",
   "date_published": "2026-11-22T15:09:01.915Z"
+ },
+ "CVE-2026-131841": {
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "cna_product": "Blog Floating Button",
+  "cna_vendor": "1meril",
+  "cvss_score": 7.5,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-02T03:27:45.778Z"
  },
  "CVE-2026-131914": {
   "checked_at": "2026-11-25T06:53:14.909720+00:00",
@@ -51607,6 +51631,14 @@
   "cvss_version": "3.1",
   "date_published": "2026-12-02T21:18:46.066Z"
  },
+ "CVE-2026-136988": {
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "cna_product": "Extra Product Options & Add-Ons for WooCommerce",
+  "cna_vendor": "ThemeComplete",
+  "cvss_score": 8.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-04T04:26:58.362Z"
+ },
  "CVE-2026-137041": {
   "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "E2Pdf \u2013 Export Pdf Tool for WordPress",
@@ -51666,6 +51698,14 @@
   "cvss_score": 8.2,
   "cvss_version": "4.0",
   "date_published": "2026-12-01T14:30:19.636Z"
+ },
+ "CVE-2026-139934": {
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "cna_product": "Azure API Management (APIM)",
+  "cna_vendor": "Microsoft",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-03T23:20:54.796Z"
  },
  "CVE-2026-139979": {
   "checked_at": "2026-12-03T16:46:47.485508+00:00",
@@ -54130,7 +54170,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-04T14:11:36.468194+00:00",
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54308,7 +54348,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-04T14:11:36.468194+00:00",
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54406,7 +54446,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-04T14:11:36.468194+00:00",
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -57330,6 +57370,22 @@
   "date_published": "2026-09-09T08:28:22.335Z",
   "product": "WP Plugin Web; WP Plugin Crazy Domains; WP Module Data; WP Plugin Hostgator; WP Plugin Bluehost",
   "vendor": "Newfold"
+ },
+ "CVE-2026-80325": {
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "cna_product": "PingIDM",
+  "cna_vendor": "Ping Identity",
+  "cvss_score": 9.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-02T20:46:50.669Z"
+ },
+ "CVE-2026-80326": {
+  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "cna_product": "PingIDM",
+  "cna_vendor": "Ping Identity",
+  "cvss_score": 9.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-02T20:48:10.053Z"
  },
  "CVE-2026-8037": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
