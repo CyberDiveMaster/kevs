@@ -18960,7 +18960,7 @@
   "vendor": "openbsd"
  },
  "CVE-2020-7471": {
-  "checked_at": "2026-11-26T20:48:49.094749+00:00",
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -23790,7 +23790,7 @@
   "date_published": "2021-10-07T16:15:14.000Z"
  },
  "CVE-2021-42235": {
-  "checked_at": "2026-11-26T20:48:49.094749+00:00",
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -26446,7 +26446,7 @@
   "vendor": "dlink"
  },
  "CVE-2022-26289": {
-  "checked_at": "2026-11-26T20:48:49.094749+00:00",
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -48879,6 +48879,14 @@
   "product": "WP Event Solution",
   "vendor": "Arraytics"
  },
+ "CVE-2025-68155": {
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
+  "cna_product": "vite-plugin-react",
+  "cna_vendor": "vitejs",
+  "cvss_score": 7.5,
+  "cvss_version": "3.1",
+  "date_published": "2025-12-16T18:20:51.428Z"
+ },
  "CVE-2025-68461": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Webmail",
@@ -50779,6 +50787,14 @@
   "cvss_version": "3.1",
   "date_published": "2026-11-30T17:39:13.427Z"
  },
+ "CVE-2026-120707": {
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
+  "cna_product": null,
+  "cna_vendor": null,
+  "cvss_score": null,
+  "cvss_version": null,
+  "date_published": null
+ },
  "CVE-2026-12077": {
   "checked_at": "2026-10-14T00:04:37.640264+00:00",
   "cna_product": "Dokan Pro",
@@ -51232,7 +51248,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51240,7 +51256,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51334,6 +51350,14 @@
   "cvss_score": 9.3,
   "cvss_version": "4.0",
   "date_published": "2026-11-19T01:29:12.970Z"
+ },
+ "CVE-2026-132092": {
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
+  "cna_product": "Django",
+  "cna_vendor": "djangoproject",
+  "cvss_score": 9.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-02T13:21:23.058Z"
  },
  "CVE-2026-132165": {
   "checked_at": "2026-12-03T16:46:47.485508+00:00",
@@ -51567,6 +51591,14 @@
   "cvss_version": "3.1",
   "date_published": "2026-09-18T08:19:14.016Z"
  },
+ "CVE-2026-136858": {
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
+  "cna_product": "TeamCity",
+  "cna_vendor": "JetBrains",
+  "cvss_score": 9.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-02T21:18:46.066Z"
+ },
  "CVE-2026-137041": {
   "checked_at": "2026-12-03T16:46:47.485508+00:00",
   "cna_product": "E2Pdf \u2013 Export Pdf Tool for WordPress",
@@ -51618,6 +51650,14 @@
   "cvss_score": 8.7,
   "cvss_version": "4.0",
   "date_published": "2026-11-28T16:51:55.071Z"
+ },
+ "CVE-2026-138591": {
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
+  "cna_product": "ARTEX",
+  "cna_vendor": "BaaRai",
+  "cvss_score": 8.2,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-01T14:30:19.636Z"
  },
  "CVE-2026-139979": {
   "checked_at": "2026-12-03T16:46:47.485508+00:00",
@@ -54082,7 +54122,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54260,7 +54300,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54358,7 +54398,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-03T16:46:47.485508+00:00",
+  "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
