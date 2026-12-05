@@ -597,6 +597,14 @@
   "cvss_version": null,
   "date_published": "2005-06-01T04:00:00.000Z"
  },
+ "CVE-2005-1921": {
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_version": null,
+  "date_published": "2005-07-01T04:00:00.000Z"
+ },
  "CVE-2005-1983": {
   "checked_at": "2026-12-02T12:35:05.584117+00:00",
   "cna_product": "n/a",
@@ -45955,6 +45963,14 @@
   "product": "WLAN AP WEA453e",
   "vendor": "Samsung Electronics"
  },
+ "CVE-2025-34073": {
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "cna_product": "Maltrail",
+  "cna_vendor": "Stamparm",
+  "cvss_score": 10,
+  "cvss_version": "4.0",
+  "date_published": "2025-07-02T13:46:59.778Z"
+ },
  "CVE-2025-34117": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Router firmware",
@@ -50812,7 +50828,7 @@
   "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-120707": {
-  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51272,7 +51288,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51280,7 +51296,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51683,6 +51699,14 @@
   "cvss_version": "3.1",
   "date_published": "2026-11-12T11:32:17.421Z"
  },
+ "CVE-2026-138004": {
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "cna_product": "TEW-751DR; TEW-733GR",
+  "cna_vendor": "TRENDnet",
+  "cvss_score": 10,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-27T22:30:22.429Z"
+ },
  "CVE-2026-138294": {
   "checked_at": "2026-12-02T00:54:14.881398+00:00",
   "cna_product": "gpac",
@@ -51740,6 +51764,14 @@
   "date_published": "2026-02-19T04:36:09.197Z",
   "product": "Slider Future",
   "vendor": "franchidesign"
+ },
+ "CVE-2026-142596": {
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "cna_product": "mongoose",
+  "cna_vendor": "Automattic",
+  "cvss_score": 7.5,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-02T21:50:31.552Z"
  },
  "CVE-2026-14307": {
   "checked_at": "2026-11-15T18:22:21.984909+00:00",
@@ -54170,7 +54202,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54348,7 +54380,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54446,7 +54478,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-04T22:06:35.397314+00:00",
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -56824,6 +56856,14 @@
   "cvss_score": 7.2,
   "cvss_version": "3.1",
   "date_published": "2026-05-02T05:29:27.706Z"
+ },
+ "CVE-2026-71320": {
+  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "cna_product": "nuxt",
+  "cna_vendor": "nuxt",
+  "cvss_score": 8.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-08-05T21:29:51.370Z"
  },
  "CVE-2026-71362": {
   "checked_at": "2026-09-03T17:58:52.758820+00:00",
