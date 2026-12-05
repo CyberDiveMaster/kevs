@@ -56267,6 +56267,14 @@
   "product": "Product Feed Manager",
   "vendor": "RexTheme"
  },
+ "CVE-2026-59726": {
+  "checked_at": "2026-12-05T23:42:58.640126+00:00",
+  "cna_product": "ruflo",
+  "cna_vendor": "ruvnet",
+  "cvss_score": 10,
+  "cvss_version": "3.1",
+  "date_published": "2026-07-09T17:31:20.627Z"
+ },
  "CVE-2026-59774": {
   "checked_at": "2026-10-15T13:51:19.297303+00:00",
   "cna_product": "Gitea",
