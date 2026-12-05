@@ -2182,7 +2182,7 @@
   "date_published": "2009-11-02T15:00:00.000Z"
  },
  "CVE-2009-2283": {
-  "checked_at": "2026-11-28T11:15:10.347119+00:00",
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -16712,7 +16712,7 @@
   "date_published": "2020-12-07T19:04:52.000Z"
  },
  "CVE-2020-13957": {
-  "checked_at": "2026-11-28T11:15:10.347119+00:00",
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
   "cna_product": "Apache Solr",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -50828,7 +50828,7 @@
   "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-120707": {
-  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51288,7 +51288,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51296,7 +51296,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51591,6 +51591,14 @@
   "product": "WPvivid \u2014 Backup, Migration & Staging",
   "vendor": "wpvividplugins"
  },
+ "CVE-2026-136113": {
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
+  "cna_product": "Hello Clever Gateway for WooCommerce",
+  "cna_vendor": "Hello Clever Pty",
+  "cvss_score": 9.3,
+  "cvss_version": "3.1",
+  "date_published": "2026-11-27T18:08:38.416Z"
+ },
  "CVE-2026-13639": {
   "checked_at": "2026-11-13T13:46:52.223000+00:00",
   "cna_product": "DiskStation Manager (DSM)",
@@ -51715,6 +51723,14 @@
   "cvss_version": "4.0",
   "date_published": "2026-11-28T16:51:55.071Z"
  },
+ "CVE-2026-138452": {
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
+  "cna_product": "WPC AJAX Add to Cart for WooCommerce",
+  "cna_vendor": "WPClever",
+  "cvss_score": 7.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-05T13:00:27.958Z"
+ },
  "CVE-2026-138591": {
   "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": "ARTEX",
@@ -51772,6 +51788,14 @@
   "cvss_score": 7.5,
   "cvss_version": "3.1",
   "date_published": "2026-12-02T21:50:31.552Z"
+ },
+ "CVE-2026-142640": {
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
+  "cna_product": "FireBox \u2013 WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment",
+  "cna_vendor": "fireplugins",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-05T09:28:52.542Z"
  },
  "CVE-2026-14307": {
   "checked_at": "2026-11-15T18:22:21.984909+00:00",
@@ -54202,7 +54226,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54380,7 +54404,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54478,7 +54502,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-05T05:39:14.204385+00:00",
+  "checked_at": "2026-12-05T15:01:37.902322+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
