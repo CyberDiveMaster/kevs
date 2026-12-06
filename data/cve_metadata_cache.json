@@ -34417,6 +34417,14 @@
   "cvss_version": "3.1",
   "date_published": "2023-12-29T13:47:39.376Z"
  },
+ "CVE-2023-5142": {
+  "checked_at": "2026-12-06T22:00:24.673221+00:00",
+  "cna_product": "GR-1100-P; GR-1108-P; GR-1200W; GR-1800AX; GR-2200; GR-3200; GR-5200; GR-8300; ER2100n; ER2200G2; ER3200G2; ER3260G2; ER5100G2; ER5200G2; ER6300G2",
+  "cna_vendor": "H3C",
+  "cvss_score": 3.7,
+  "cvss_version": "3.1",
+  "date_published": "2023-09-24T22:00:06.432Z"
+ },
  "CVE-2023-51467": {
   "checked_at": "2026-12-03T01:27:20.594556+00:00",
   "cna_product": "Apache OFBiz",
@@ -44991,6 +44999,14 @@
   "product": "a950rg_firmware",
   "vendor": "totolink"
  },
+ "CVE-2025-28039": {
+  "checked_at": "2026-12-06T22:00:24.673221+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2025-04-22T00:00:00.000Z"
+ },
  "CVE-2025-28137": {
   "checked_at": "2026-10-29T22:01:40.845354+00:00",
   "cna_product": "n/a",
@@ -49491,6 +49507,14 @@
   "product": "E1700",
   "vendor": "Linksys"
  },
+ "CVE-2025-9580": {
+  "checked_at": "2026-12-06T22:00:24.673221+00:00",
+  "cna_product": "BL-X26",
+  "cna_vendor": "LB-LINK",
+  "cvss_score": 5.3,
+  "cvss_version": "4.0",
+  "date_published": "2025-08-28T19:02:06.830Z"
+ },
  "CVE-2025-9603": {
   "checked_at": "2026-09-16T13:58:29.344432+00:00",
   "cna_product": "TLR-2005KSH",
@@ -50852,7 +50876,7 @@
   "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-120707": {
-  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "checked_at": "2026-12-06T22:00:24.673221+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51312,7 +51336,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "checked_at": "2026-12-06T22:00:24.673221+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51320,7 +51344,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "checked_at": "2026-12-06T22:00:24.673221+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54250,7 +54274,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "checked_at": "2026-12-06T22:00:24.673221+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54428,7 +54452,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "checked_at": "2026-12-06T22:00:24.673221+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54526,7 +54550,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "checked_at": "2026-12-06T22:00:24.673221+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
