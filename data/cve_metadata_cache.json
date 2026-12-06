@@ -37173,6 +37173,14 @@
   "product": "Check Point Quantum Gateway, Spark Gateway and CloudGuard Network",
   "vendor": "checkpoint"
  },
+ "CVE-2024-25309": {
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 8.8,
+  "cvss_version": "3.1",
+  "date_published": "2024-02-09T00:00:00.000Z"
+ },
  "CVE-2024-2544": {
   "checked_at": "2026-11-02T21:16:32.651278+00:00",
   "cna_product": "Popup Builder \u2013 Create highly converting, mobile friendly marketing popups.",
@@ -50433,6 +50441,14 @@
   "product": "Advanced File Manager",
   "vendor": "Unknown"
  },
+ "CVE-2026-115689": {
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "cna_product": "Apache Camel",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 9.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-03T12:10:04.679Z"
+ },
  "CVE-2026-115731": {
   "checked_at": "2026-11-13T13:46:52.223000+00:00",
   "cna_product": "Puppet Enterprise",
@@ -50468,6 +50484,14 @@
   "cvss_score": 9.8,
   "cvss_version": "3.1",
   "date_published": "2026-10-28T14:02:57.496Z"
+ },
+ "CVE-2026-116000": {
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "cna_product": "PrivateGPT",
+  "cna_vendor": "Zylon",
+  "cvss_score": 6.9,
+  "cvss_version": "4.0",
+  "date_published": "2026-10-25T02:15:12.758Z"
  },
  "CVE-2026-11613": {
   "checked_at": "2026-09-10T13:16:41.576814+00:00",
@@ -50828,7 +50852,7 @@
   "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-120707": {
-  "checked_at": "2026-12-05T21:58:29.522661+00:00",
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51288,7 +51312,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-05T21:58:29.522661+00:00",
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51296,7 +51320,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-05T21:58:29.522661+00:00",
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54226,7 +54250,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-05T21:58:29.522661+00:00",
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54404,7 +54428,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-05T21:58:29.522661+00:00",
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54502,7 +54526,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-05T21:58:29.522661+00:00",
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -57302,6 +57326,14 @@
   "date_published": "2026-08-25T09:00:39.526Z",
   "product": "Extension \"powermail\"",
   "vendor": "TYPO3"
+ },
+ "CVE-2026-77610": {
+  "checked_at": "2026-12-06T15:01:39.827642+00:00",
+  "cna_product": "SemanticMediaWiki",
+  "cna_vendor": "SemanticMediaWiki",
+  "cvss_score": 6.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-09-18T16:55:01.848Z"
  },
  "CVE-2026-77647": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
