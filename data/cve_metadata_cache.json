@@ -5991,6 +5991,14 @@
   "product": "windows_7",
   "vendor": "microsoft"
  },
+ "CVE-2014-7146": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_version": null,
+  "date_published": "2014-11-18T15:00:00.000Z"
+ },
  "CVE-2014-7169": {
   "checked_at": "2026-10-29T19:47:16.306216+00:00",
   "cna_product": "n/a",
@@ -6084,6 +6092,14 @@
   "date_published": "2014-11-25T23:00:00.000Z",
   "product": "flash_player",
   "vendor": "adobe"
+ },
+ "CVE-2014-8598": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_version": null,
+  "date_published": "2014-11-18T15:00:00.000Z"
  },
  "CVE-2014-8636": {
   "checked_at": "2026-12-02T12:35:05.584117+00:00",
@@ -34871,6 +34887,14 @@
   "cvss_version": "3.0",
   "date_published": "2023-11-16T21:07:33.774Z"
  },
+ "CVE-2023-6021": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "ray-project/ray",
+  "cna_vendor": "ray-project",
+  "cvss_score": 7.5,
+  "cvss_version": "3.1",
+  "date_published": "2023-11-16T16:11:42.969Z"
+ },
  "CVE-2023-6023": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "vertaai/modeldb",
@@ -48297,6 +48321,14 @@
   "product": "Apache bRPC",
   "vendor": "Apache Software Foundation"
  },
+ "CVE-2025-60087": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "Extensive VC Addons for WPBakery page builder",
+  "cna_vendor": "Nenad Obradovic",
+  "cvss_score": 8.1,
+  "cvss_version": "3.1",
+  "date_published": "2026-02-20T15:46:27.515Z"
+ },
  "CVE-2025-60174": {
   "checked_at": "2026-11-27T22:52:15.410111+00:00",
   "cna_product": "WP Gravity Forms Constant Contact Plugin",
@@ -50117,6 +50149,14 @@
   "cvss_version": "4.0",
   "date_published": "2026-10-12T17:30:22.828Z"
  },
+ "CVE-2026-108917": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "BR-6208AC",
+  "cna_vendor": "Edimax",
+  "cvss_score": 10,
+  "cvss_version": "4.0",
+  "date_published": "2026-10-12T17:45:15.881Z"
+ },
  "CVE-2026-109432": {
   "checked_at": "2026-10-28T11:58:01.726717+00:00",
   "cna_product": "Camunda 7",
@@ -50649,6 +50689,14 @@
   "cvss_version": "3.1",
   "date_published": "2026-11-05T04:48:07.930Z"
  },
+ "CVE-2026-118203": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "Events Manager \u2013 Calendar, Bookings, Tickets, Appointments and more!",
+  "cna_vendor": "netweblogic",
+  "cvss_score": 7.5,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-05T09:28:51.448Z"
+ },
  "CVE-2026-118264": {
   "checked_at": "2026-11-26T11:46:59.205806+00:00",
   "cna_product": "echo",
@@ -50884,7 +50932,7 @@
   "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-120707": {
-  "checked_at": "2026-12-07T05:43:56.480736+00:00",
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -50924,6 +50972,14 @@
   "cvss_score": 8.1,
   "cvss_version": "3.1",
   "date_published": "2026-11-17T04:43:47.529Z"
+ },
+ "CVE-2026-122051": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "BR-6208AC",
+  "cna_vendor": "Edimax",
+  "cvss_score": 10,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-04T23:45:18.012Z"
  },
  "CVE-2026-12227": {
   "checked_at": "2026-10-08T20:33:12.897595+00:00",
@@ -51344,7 +51400,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-07T05:43:56.480736+00:00",
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51352,7 +51408,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-07T05:43:56.480736+00:00",
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51787,6 +51843,22 @@
   "cvss_version": "3.1",
   "date_published": "2026-12-05T13:00:27.958Z"
  },
+ "CVE-2026-138520": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "VikBooking Hotel Booking Engine & PMS",
+  "cna_vendor": "e4jvikwp",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-05T12:09:13.473Z"
+ },
+ "CVE-2026-138540": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "GP Populate Anything",
+  "cna_vendor": "Gravity Wiz",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-05T13:00:27.035Z"
+ },
  "CVE-2026-138591": {
   "checked_at": "2026-12-04T03:49:27.692926+00:00",
   "cna_product": "ARTEX",
@@ -51837,6 +51909,14 @@
   "product": "Slider Future",
   "vendor": "franchidesign"
  },
+ "CVE-2026-141056": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "Quiz And Survey Master",
+  "cna_vendor": "ExpressTech",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-05T16:00:35.425Z"
+ },
  "CVE-2026-142596": {
   "checked_at": "2026-12-05T05:39:14.204385+00:00",
   "cna_product": "mongoose",
@@ -51870,6 +51950,14 @@
   "date_published": "2026-09-09T08:28:22.843Z",
   "product": "YITH WooCommerce Waitlist Premium",
   "vendor": "Yith"
+ },
+ "CVE-2026-145693": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": null,
+  "cna_vendor": null,
+  "cvss_score": null,
+  "cvss_version": null,
+  "date_published": null
  },
  "CVE-2026-14894": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -54253,6 +54341,14 @@
   "product": "n/a",
   "vendor": "n/a"
  },
+ "CVE-2026-3643": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "Accessibly \u2013 WordPress Website Accessibility",
+  "cna_vendor": "onthemapmarketing",
+  "cvss_score": 7.2,
+  "cvss_version": "3.1",
+  "date_published": "2026-04-15T08:28:17.565Z"
+ },
  "CVE-2026-3657": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "My Sticky Bar \u2013 Floating Notification Bar & Sticky Header (formerly myStickymenu)",
@@ -54282,7 +54378,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-07T05:43:56.480736+00:00",
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54460,7 +54556,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-07T05:43:56.480736+00:00",
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54558,7 +54654,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-07T05:43:56.480736+00:00",
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -56993,6 +57089,14 @@
   "product": "GS1900-48HPv2 firmware; GS1900-8 firmware; GS1900-8HP firmware; GS1900-10HP firmware; GS1900-16 firmware; GS1900-24 firmware; GS1900-24E firmware; GS1900-24EP firmware; GS1900-24HPv2 firmware; GS1900-48 firmware",
   "vendor": "Zyxel"
  },
+ "CVE-2026-72772": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "n8n",
+  "cna_vendor": "n8n-io",
+  "cvss_score": 8.9,
+  "cvss_version": "4.0",
+  "date_published": "2026-08-11T12:17:11.295Z"
+ },
  "CVE-2026-72898": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Metabase",
@@ -58415,6 +58519,14 @@
   "product": "Groundhogg \u2014 CRM, Newsletters, and Marketing Automation",
   "vendor": "trainingbusinesspros"
  },
+ "CVE-2026-93352": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "laravel-mediable",
+  "cna_vendor": "plank",
+  "cvss_score": 9.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-09-23T21:36:23.658Z"
+ },
  "CVE-2026-93399": {
   "checked_at": "2026-09-28T20:41:33.331509+00:00",
   "cna_product": "Online Scheduling and Appointment Booking System \u2013 Bookly",
@@ -58464,6 +58576,14 @@
   "date_published": "2026-09-22T07:41:16.170Z",
   "product": "WPC Product Bundles for WooCommerce",
   "vendor": "wpclever"
+ },
+ "CVE-2026-93878": {
+  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "cna_product": "DiviGear Carousel",
+  "cna_vendor": "Divigear",
+  "cvss_score": 6.4,
+  "cvss_version": "3.1",
+  "date_published": "2026-10-20T06:54:42.377Z"
  },
  "CVE-2026-93952": {
   "checked_at": "2026-09-22T13:50:36.656120+00:00",
