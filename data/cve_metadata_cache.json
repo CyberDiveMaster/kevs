@@ -5252,7 +5252,7 @@
   "date_published": "2019-06-11T20:46:45.000Z"
  },
  "CVE-2014-0002": {
-  "checked_at": "2026-12-01T04:53:27.517236+00:00",
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
   "cna_product": "n/a",
   "cna_vendor": "n/a",
   "cvss_score": null,
@@ -6108,6 +6108,14 @@
   "cvss_score": null,
   "cvss_version": null,
   "date_published": "2015-01-14T11:00:00.000Z"
+ },
+ "CVE-2014-8682": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_version": null,
+  "date_published": "2014-11-21T15:00:00.000Z"
  },
  "CVE-2014-8739": {
   "checked_at": "2026-12-02T12:35:05.584117+00:00",
@@ -34811,6 +34819,14 @@
   "product": "Smart S85F Management Platform",
   "vendor": "Byzoro"
  },
+ "CVE-2023-5761": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "Burst Statistics \u2013 Privacy-Friendly Analytics for WordPress; Burst Statistics Pro",
+  "cna_vendor": "rogierlankhorst; Really Simple Plugins",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2023-12-07T02:00:05.488Z"
+ },
  "CVE-2023-5815": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Blog Designer Pack \u2013 Blog, Post Grid, Post Slider, Post Carousel, Category Post, News",
@@ -37174,6 +37190,14 @@
   "date_published": "2024-01-30T00:00:00.000Z",
   "product": "a3300r_firmware",
   "vendor": "totolink"
+ },
+ "CVE-2024-24565": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "crate",
+  "cna_vendor": "crate",
+  "cvss_score": 5.7,
+  "cvss_version": "3.1",
+  "date_published": "2024-01-30T16:46:15.200Z"
  },
  "CVE-2024-2473": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -43587,6 +43611,14 @@
   "product": "WP Directory Kit",
   "vendor": "wpdirectorykit"
  },
+ "CVE-2025-14123": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "Redux Framework",
+  "cna_vendor": "davidanderson",
+  "cvss_score": 6.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-10-09T07:41:48.079Z"
+ },
  "CVE-2025-14155": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Premium Addons for Elementor \u2013 Powerful Elementor Templates & Widgets",
@@ -47595,6 +47627,14 @@
   "product": "X6000R",
   "vendor": "TOTOLINK"
  },
+ "CVE-2025-52913": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 9.8,
+  "cvss_version": "3.1",
+  "date_published": "2025-08-08T00:00:00.000Z"
+ },
  "CVE-2025-52970": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "FortiWeb",
@@ -47634,6 +47674,14 @@
   "date_published": "2025-11-06T15:54:05.737Z",
   "product": "Gutenify",
   "vendor": "CodeYatri"
+ },
+ "CVE-2025-53345": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "Thim Core",
+  "cna_vendor": "ThimPress",
+  "cvss_score": 8.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-06-02T09:47:50.705Z"
  },
  "CVE-2025-53364": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -48653,6 +48701,14 @@
   "product": "dify",
   "vendor": "langgenius"
  },
+ "CVE-2025-6381": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "BeeTeam368 Extensions",
+  "cna_vendor": "beeteam368",
+  "cvss_score": 8.8,
+  "cvss_version": "3.1",
+  "date_published": "2025-06-28T03:21:59.274Z"
+ },
  "CVE-2025-6388": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Spirit Framework",
@@ -48710,6 +48766,14 @@
   "cvss_score": 9.8,
   "cvss_version": "3.1",
   "date_published": "2025-12-18T07:22:10.139Z"
+ },
+ "CVE-2025-6423": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "BeeTeam368 Extensions",
+  "cna_vendor": "beeteam368",
+  "cvss_score": 8.8,
+  "cvss_version": "3.1",
+  "date_published": "2025-07-12T07:24:24.664Z"
  },
  "CVE-2025-64328": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -48916,6 +48980,14 @@
   "date_published": "2026-01-08T09:17:44.577Z",
   "product": "Newsletters",
   "vendor": "Tribulant Software"
+ },
+ "CVE-2025-67914": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "VidMov",
+  "cna_vendor": "beeteam368",
+  "cvss_score": 7.7,
+  "cvss_version": "3.1",
+  "date_published": "2026-01-08T09:17:44.993Z"
  },
  "CVE-2025-67917": {
   "checked_at": "2026-11-27T22:52:15.410111+00:00",
@@ -50956,12 +51028,12 @@
   "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-120707": {
-  "checked_at": "2026-12-08T03:42:25.711737+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_version": null,
-  "date_published": null
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "geoserver",
+  "cna_vendor": "geoserver",
+  "cvss_score": 8.2,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-08T21:04:37.541Z"
  },
  "CVE-2026-12077": {
   "checked_at": "2026-10-14T00:04:37.640264+00:00",
@@ -51030,6 +51102,14 @@
   "cvss_score": 7.8,
   "cvss_version": "3.1",
   "date_published": "2026-11-12T14:02:13.665Z"
+ },
+ "CVE-2026-123135": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "dify",
+  "cna_vendor": "langgenius",
+  "cvss_score": 5.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-05T18:45:12.776Z"
  },
  "CVE-2026-123158": {
   "checked_at": "2026-11-13T13:46:52.223000+00:00",
@@ -51424,7 +51504,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51432,12 +51512,12 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-08T03:42:25.711737+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_version": null,
-  "date_published": null
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "geoserver",
+  "cna_vendor": "geoserver",
+  "cvss_score": 9.2,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-08T20:42:00.462Z"
  },
  "CVE-2026-129289": {
   "checked_at": "2026-11-25T06:53:14.909720+00:00",
@@ -51964,6 +52044,14 @@
   "cvss_score": 7.5,
   "cvss_version": "3.1",
   "date_published": "2026-12-02T21:50:31.552Z"
+ },
+ "CVE-2026-142636": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "framework",
+  "cna_vendor": "laravel",
+  "cvss_score": 6.8,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-02T22:39:28.430Z"
  },
  "CVE-2026-142640": {
   "checked_at": "2026-12-05T15:01:37.902322+00:00",
@@ -53351,6 +53439,14 @@
   "product": "Product Slider for WooCommerce",
   "vendor": "PickPlugins"
  },
+ "CVE-2026-25470": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "ACPT (Pro) - Custom Post Types Plugin for WordPress",
+  "cna_vendor": "ACPT",
+  "cvss_score": 10,
+  "cvss_version": "3.1",
+  "date_published": "2026-06-16T21:25:55.702Z"
+ },
  "CVE-2026-25639": {
   "checked_at": "2026-10-29T19:47:16.306216+00:00",
   "cna_product": "axios",
@@ -54418,7 +54514,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54596,7 +54692,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54694,7 +54790,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -55014,6 +55110,14 @@
   "date_published": "2026-05-13T14:12:43.971Z",
   "product": "NGINX Plus; NGINX Open Source",
   "vendor": "F5"
+ },
+ "CVE-2026-4304": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "WeePie Cookie Allow",
+  "cna_vendor": "WeePie",
+  "cvss_score": 7.5,
+  "cvss_version": "3.1",
+  "date_published": "2026-05-05T13:27:26.799Z"
  },
  "CVE-2026-43284": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -57858,6 +57962,14 @@
   "date_published": "2026-08-31T14:43:38.358Z",
   "product": "WP Cookie Notice for GDPR, CCPA & ePrivacy Consent",
   "vendor": "WP Legal Pages"
+ },
+ "CVE-2026-8322": {
+  "checked_at": "2026-12-08T21:04:21.293577+00:00",
+  "cna_product": "wpDataTables \u2013 WordPress Data Table, Dynamic Tables & Table Charts Plugin",
+  "cna_vendor": "melograno",
+  "cvss_score": 7.5,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-08T05:32:40.039Z"
  },
  "CVE-2026-83548": {
   "checked_at": "2026-09-08T23:07:05.215856+00:00",
