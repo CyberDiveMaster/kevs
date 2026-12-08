@@ -34107,6 +34107,14 @@
   "product": "ray",
   "vendor": "anyscale"
  },
+ "CVE-2023-48023": {
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 9.1,
+  "cvss_version": "3.1",
+  "date_published": "2023-11-28T00:00:00.000Z"
+ },
  "CVE-2023-48084": {
   "checked_at": "2026-12-03T01:27:20.594556+00:00",
   "cna_product": "n/a",
@@ -50097,6 +50105,14 @@
   "product": "GS1900-24E firmware; GS1900-8 firmware; GS1900-8HP firmware; GS1900-10HP firmware; GS1900-16 firmware; GS1900-24 firmware; GS1900-24EP firmware; GS1900-HPv2 firmware; GS1900-48 firmware; GS1900-48HPv2 firmware",
   "vendor": "Zyxel"
  },
+ "CVE-2026-107505": {
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "cna_product": "Apache Camel",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 6.5,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-03T11:56:12.232Z"
+ },
  "CVE-2026-107654": {
   "checked_at": "2026-11-25T06:53:14.909720+00:00",
   "cna_product": "One to one user Chat by WPGuppy",
@@ -50512,6 +50528,14 @@
   "date_published": "2026-08-19T06:00:13.843Z",
   "product": "Advanced File Manager",
   "vendor": "Unknown"
+ },
+ "CVE-2026-115674": {
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "cna_product": "Apache Camel",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 6.5,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-03T12:09:48.954Z"
  },
  "CVE-2026-115689": {
   "checked_at": "2026-12-06T15:01:39.827642+00:00",
@@ -50932,7 +50956,7 @@
   "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-120707": {
-  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51400,7 +51424,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51408,7 +51432,7 @@
   "date_published": null
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -51669,6 +51693,14 @@
   "cvss_version": "4.0",
   "date_published": "2026-11-21T16:35:55.834Z"
  },
+ "CVE-2026-134291": {
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "cna_product": "surrealdb",
+  "cna_vendor": "surrealdb",
+  "cvss_score": 8.7,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-21T16:35:14.699Z"
+ },
  "CVE-2026-134447": {
   "checked_at": "2026-11-25T23:13:00.014392+00:00",
   "cna_product": "webmin",
@@ -51917,6 +51949,14 @@
   "cvss_version": "3.1",
   "date_published": "2026-12-05T16:00:35.425Z"
  },
+ "CVE-2026-142032": {
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "cna_product": "FUXA",
+  "cna_vendor": "Frangoteam",
+  "cvss_score": 6.9,
+  "cvss_version": "4.0",
+  "date_published": "2026-12-02T18:45:16.207Z"
+ },
  "CVE-2026-142596": {
   "checked_at": "2026-12-05T05:39:14.204385+00:00",
   "cna_product": "mongoose",
@@ -51952,12 +51992,12 @@
   "vendor": "Yith"
  },
  "CVE-2026-145693": {
-  "checked_at": "2026-12-07T18:09:14.114115+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_version": null,
-  "date_published": null
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "cna_product": "Microsoft Exchange Server Subscription Edition RTM",
+  "cna_vendor": "Microsoft",
+  "cvss_score": 9.3,
+  "cvss_version": "3.1",
+  "date_published": "2026-12-07T18:51:33.669Z"
  },
  "CVE-2026-14894": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
@@ -54378,7 +54418,7 @@
   "vendor": "Unknown"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54556,7 +54596,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -54654,7 +54694,7 @@
   "vendor": "Apache Software Foundation"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-07T18:09:14.114115+00:00",
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -55997,6 +56037,14 @@
   "product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "vendor": "Microsoft"
  },
+ "CVE-2026-55182": {
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "cna_product": "librenms",
+  "cna_vendor": "librenms",
+  "cvss_score": 8.6,
+  "cvss_version": "4.0",
+  "date_published": "2026-08-26T21:50:04.014Z"
+ },
  "CVE-2026-5524": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
   "cna_product": "Divi Form Builder",
@@ -56380,6 +56428,14 @@
   "date_published": "2026-09-15T18:34:37.966Z",
   "product": "Android",
   "vendor": "Google"
+ },
+ "CVE-2026-59105": {
+  "checked_at": "2026-12-08T03:42:25.711737+00:00",
+  "cna_product": "Jumis",
+  "cna_vendor": "Jumis Pro SIA",
+  "cvss_score": 9.3,
+  "cvss_version": "4.0",
+  "date_published": "2026-11-06T14:09:15.360Z"
  },
  "CVE-2026-59309": {
   "checked_at": "2026-08-27T13:36:25.949663+00:00",
