@@ -6,14 +6,27 @@ Vulnerabilities)カタログを横断し、いずれか1つにでも掲載され
 クライアントサイドJSのみ)。
 
 表示言語は英語(グローバル利用を想定)。CVE ID / Date Published / First
-Listed / Days / CVSS Score / EPSS / 各カタログ掲載有無 / Vendor / Product
-でフィルタ・ソートできる。ツールバーの **Columns** ボタンで列の表示・非表示を
-切り替え可能(Days・EPSSは既定で非表示)。
+Listed / Days / CVSS Score / AV・AC・AT・PR・UI / EPSS / 各カタログ掲載有無 /
+Vendor / Product でフィルタ・ソートできる。ツールバーの **Columns** ボタンで
+列の表示・非表示を切り替え可能(Days・AV/AC/AT/PR/UI・EPSSは既定で非表示)。
 
 - **Days**: Date Published(cve.org)からFirst Listed(現在含まれている
   カタログの中で一番早い掲載日)までの日数。カタログを除外すると
   First Listed同様に再計算される。マイナス値は、cve.orgの正式公開日より
   前に悪用が報告されていたことを意味する。
+- **AV / AC / AT / PR / UI**: CVSS Scoreの元になったベクトル(CVEレコードの
+  `vectorString`)を画面側で分解した5列。順に Attack Vector / Attack
+  Complexity / Attack Requirements / Privileges Required / User
+  Interaction。Vulnrichment Viewerの同名の列と同じ作りで、値はCVSSの
+  略号のまま(N・L・H など)表示する。ATはCVSS v4.0にしか無いので、
+  v3.x以前のベクトルの行では空になる。各列の絞り込みには、値が無い行を
+  選ぶ「(No value)」がある(ベクトルが無い行は全体の27%あり、それが
+  黙って消えないようにする)。Vulnrichment Viewerで各選択肢の先頭に出る
+  「(No assessment)」と同じ働きで、表示名と位置は、この表のCVSS Scoreの
+  「(No score)」に合わせて末尾に置いている。Vulnrichment Viewerと違う点は、
+  ACの選択肢にCVSS v2.0にしか無い「M」があること(v2.0のベクトルしか
+  無い行が1行あり、その値を選べるようにするため。v2.0にはPR・UIが
+  無いので、その行のPR・UIは空)。
 
 ### フィルタ・ソート状態のURL共有
 
@@ -24,6 +37,15 @@ Listed / Days / CVSS Score / EPSS / 各カタログ掲載有無 / Vendor / Produ
 並び替え・列構成が再現される。サーバ側での保存は一切行わない
 (URLだけで完結)。ツールバーの **Reset** ボタンで `?s=` の付かない
 素のURLに移動し、全ての状態を初期化できる。
+
+状態には版番号( `v` )を入れている。共有リンクの「非表示の列」の一覧は、
+そこに載っていない列をすべて表示する、という意味で復元されるため、
+そのままだと列を追加するたびに、古いリンクを開いた人にだけ新しい列が
+表示されてしまう。そこで、リンクが作られたあとに追加された列(現在は
+AV/AC/AT/PR/UI。`v` が無いリンクは版1として扱う)は、リンクの内容に
+かかわらず既定の表示(非表示)のままにしている。今後列を追加するときは
+`app.js` の `URL_STATE_VERSION` を上げ、`COLUMN_ADDED_IN_VERSION` に
+その列を足す。
 
 ### ソーシャル共有ボタン・ANTERASロゴ
 
@@ -76,30 +98,73 @@ LinkedInの共有エンドポイントはURL以外のパラメータを受け付
   大半を占める。特にShadowserverは今回の4カタログに含まれない別ソース)。
   → 実質20件弱程度。
 
-### Date Published / CVSS Score / Vendor / Product の補完
+### Date Published / CVSS Score(とベクトル) / Vendor / Product の補完
 
-上記4カタログのどれかに挙がった時点で、cve.org の公式API
-( `cveawg.mitre.org/api/cve/{id}` )から直接取得して補完する。読み取り
-アクセス自体は認証不要だが、レート制限が厳しい(未認証: 30秒5リクエスト
-≒ 毎分10件、CVE Services APIキー保有時: 30秒50リクエスト)。CVE Services
-のキーは自己登録制ではなく、CNA(CVE Numbering Authority)のスポンサーが
-必要な登録制なので、未認証運用が既定。一度取得した内容は
-`data/cve_metadata_cache.json` にキャッシュし、次回以降は新規CVEのみ
-追加取得する。1回の実行で新規取得するCVE数は `CVE_METADATA_MAX_PER_RUN`
-(既定5000件。CVE ServicesのAPIキー認証済みなら和集合全体を
-1回でカバーできる想定)で上限を設けている。未認証運用の場合は現状
-(和集合約5,200件)の初回バックフィルが1回では終わらず、3時間おきの
-定期実行に自然に分散される点に注意。GitHub Actionsの1ジョブ6時間上限
-に対するセーフティネットとして
-`timeout-minutes: 240` も設定済み)。
+上記4カタログのどれかに挙がった時点で、CVE Program公式のCVE List
+(GitHubの `CVEProject/cvelistV5` )から、そのCVEのレコード(1 CVEにつき
+JSONファイル1つ)を `raw.githubusercontent.com` 経由で読んで補完する。
+認証は不要。読んだ内容は `data/cve_metadata_cache.json` にキャッシュし、
+通常の実行では「キャッシュに無いCVE」と「レコードが更新されたCVE」だけを
+読む。実装は `scripts/fetch_cve_metadata.py` 。
 
-CVE Servicesのアカウントを取得できた場合は、Secretsに以下の3つを追加
-すれば自動的にレート制限が緩和される(`scripts/fetch_cve_metadata.py`
-参照。ヘッダー名は公開ドキュメントからの推測で、実アカウントでの検証は
-未実施):
-- `CVE_API_KEY`
-- `CVE_API_ORG`
-- `CVE_API_USER`
+**2026-12までは cve.org のAPI( `cveawg.mitre.org/api/cve/{id}` )から
+取得していた。** レコードの中身は同じである(cvelistV5はこのAPIから
+約7分おきに生成されている。2026-12-08に22件を両方から取って比べ、20件は
+JSON全体が一致、未公開の2件はどちらも404)。乗り換えた理由は、cvelistV5に
+だけ**更新履歴**があること。どのレコードがいつ追加・更新されたかが
+`cves/deltaLog.json` (直近約30日分)で公開されており、APIにはこれに
+当たるものが無い。APIの頃は、公開日とスコアが一度入ったCVEを二度と
+読み直さなかったため、CNAがあとからスコアを直しても古い値が出続けていた
+(2026-12-09に全件を読み直して比べたところ、表の6,301行のうち8行で
+スコアまたはCVSSの版が古いままだった。例: CVE-2018-7602 は表示9.8、
+レコードは8.1)。
+
+**読み直しの判断:** 実行のたびに `deltaLog.json` を1回取得し(2026-12-09
+時点でJSON約26MB、転送時はgzipで約1.6MB)、キャッシュにあるCVEのうち、
+最後に読んだあとで履歴に載ったものだけを読み直す。「キャッシュ全体が
+履歴のどの時点まで追いついているか」は `data/cvelist_sync.json` の
+`synced_through` に記録する。この値は、読むべきものを全部読み終えた実行で
+だけ先へ進む。
+
+定期的な読み直しをやめて履歴だけに頼ってよいかは、2026-12-09に実データで
+確かめた。読み直した6,335レコードのうち、レコード自身の更新時刻が履歴の
+期間内(直近30日)だったものは339件あり、その全部が履歴に載っていた
+(載っていないものは0件。CISAなどのADPによる追記も、レコード全体の
+更新時刻に反映されていた)。
+
+- `raw.githubusercontent.com` は、ファイルが変わったあとも数分間は古い
+  内容を返すことがある( `Cache-Control: max-age=300` )。そのため、
+  読む直前1時間以内に履歴に載った変更は、次の実行でもう一度読み直す。
+- 履歴が `synced_through` まで届かないとき(状態ファイルが無い、30日以上
+  実行できなかった等)は、履歴で確かめられないCVEをすべて読み直す。
+  途中で打ち切られても、読み終えた分は次回に読み直さない。ベクトルを
+  持たない古い形式のキャッシュからの移行も、この全件読み直しになる。
+  手元のPCで試したときは、全6,344件で約24分(1件あたり約0.23秒)、
+  断られた応答は無かった(2026-12-09)。GitHub Actions上での所要時間と、
+  途中で断られるかどうかは、この時点では確かめていない。
+- `deltaLog.json` を取得できなかった実行では、新規CVEの取得だけを行い、
+  `synced_through` は進めない(次に取得できた実行で、その間の変更を
+  まとめて拾う)。
+- まだレコードが無いCVE(カタログ掲載がレコード公開より早いもの。Daysが
+  マイナスになる行)は、公開されると履歴に「new」として載るので、上と
+  同じ仕組みで拾われる。この場合だけは履歴に頼り切らないよう、番号が
+  新しいものは6時間おき、古いものは7日おきにも確認し直す。
+- いまはどのカタログにも載っていないがキャッシュに残っているCVEも、
+  同じように読み直す( `synced_through` がキャッシュ全体についての記録
+  なので、対象外の行を作らない)。
+
+**制限と打ち切り:** 以前は「APIは未認証だと30秒に5リクエストまで」という
+前提で1件ごとに6秒待っていたが、実際のAPIにその制限は無かった(応答
+ヘッダーが示す上限は、全利用者共有で毎分25,000件。2026-12-08実測)。
+現在は待ち時間を入れていない。一方GitHubは、未認証での
+`raw.githubusercontent.com` からの取得に回数制限をかけている(2025-05-08の
+changelog。上限の数字は公表されていない)。そこで、429/403が返ったら
+1回だけ待って再試行し(最大120秒)、もう一度断られたらその回の読み取りを
+打ち切って残りを次回に回す。読み取りに使う時間にも上限
+( `CVE_METADATA_MAX_MINUTES` 、既定120分)がある。どちらで止まっても、
+そこまでに読めた分は保存される。以前あった件数の上限
+( `CVE_METADATA_MAX_PER_RUN` )と、CVE ServicesのAPIキー用のSecrets
+( `CVE_API_KEY` / `CVE_API_ORG` / `CVE_API_USER` )は使わなくなった。
 
 **Vendor/Productの取得元はVulnCheck KEV:** Vendor/Product列は、VulnCheck
 KEVの各エントリが持つ `vendorProject` / `product` をそのまま表示する
@@ -120,17 +185,18 @@ microsoft / Microsoft Corporation)、Vendorフィルタで取りこぼしが出�
 ("n/a" のVendor/ProductとCVSS欠落、あわせて約2,600件)が同じ日に集中し、
 待ち時間だけで240分のタイムアウトを超えて、2026-11-05から自動更新が
 毎回打ち切られていた(何も保存されないので次回も同じ件数になる)。
-現在は、Vendor/Product目的の再確認をフォールバックが実際に必要なCVE
-だけに絞り、さらにcve.orgへの照会に使う時間に上限
-(`CVE_METADATA_MAX_MINUTES`、既定120分)を設けている。上限に達したら
+現在は、定期的な再確認そのものをやめ、レコードが更新されたときだけ
+読み直している(前の節を参照)。読み取りに使う時間の上限
+(`CVE_METADATA_MAX_MINUTES`、既定120分)は残してあり、上限に達したら
 そこまでの結果を保存して公開まで進み、残りは次回の実行に回す
-(初めて見るCVEを先に照会する)。
+(初めて見るCVEを先に読む)。
 
 注意点: CISA未掲載分のVulnCheckの値は半分ほどがCPE風の小文字表記
 (`debian` / `debian_linux`)で、Productは1つの文字列にまとめられている
 (cve.orgのように複数製品を列挙しない)。なお
 `data/cve_metadata_cache.json` の古いエントリには、当時の表示値を入れた
-`vendor` / `product` キーが残っているが、現在は参照していない。
+`vendor` / `product` キーが残っていることがあるが、参照していない
+(読み直されたエントリからは消える。エントリごと書き直すため)。
 
 ### EPSS(悪用予測スコア)
 
@@ -166,7 +232,8 @@ CVSS Scoreの右にEPSS列を追加(FIRST.org、`epss.empiricalsecurity.com/epss
 
 1. **`.github/workflows/kev-sync.yml`**(3時間おき、GitHub Actionsが自動実行)
    `scripts/build.py` が4カタログすべてを取得 → 全体の和集合を取り、
-   未キャッシュのCVEのみcve.orgから補完 → 各CVEについて
+   未キャッシュのCVEと、レコードが更新されたCVEをcvelistV5から読んで
+   補完 → 各CVEについて
    4カタログ中もっとも早い掲載日を `active_since` として算出 →
    `docs/data/kevs.json` / `meta.json` を書き出し → 差分があればコミット
    (これがそのままGitHub Pagesの更新になる)。
@@ -182,9 +249,6 @@ CVSS Scoreの右にEPSS列を追加(FIRST.org、`epss.empiricalsecurity.com/epss
 2. リポジトリの Settings → Secrets and variables → Actions で、以下を
    Secretとして登録する(**コード中には一切書かない**):
    - `VULNCHECK_API_KEY`
-   CVE ServicesのAPIキーを取得できた場合は、追加で以下3つも登録する
-   (任意。未登録なら未認証のまま動作する):
-   - `CVE_API_KEY` / `CVE_API_ORG` / `CVE_API_USER`
 3. リポジトリの Settings → Pages で、Source を `Deploy from a branch`、
    Branch を `main` / `/docs` に設定。
 4. Actions タブから `Update KEV data` を手動実行(workflow_dispatch)して

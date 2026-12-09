@@ -25,6 +25,9 @@ from fetch_cve_metadata import ensure_metadata
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE_PATH = os.path.join(REPO_ROOT, "data", "cve_metadata_cache.json")
+# How far the cache above is caught up with cvelistV5's change log -- see
+# fetch_cve_metadata.ensure_metadata(). Committed alongside the cache.
+CVELIST_SYNC_PATH = os.path.join(REPO_ROOT, "data", "cvelist_sync.json")
 EPSS_CACHE_PATH = os.path.join(REPO_ROOT, "data", "epss_cache.json")
 DOCS_DATA_DIR = os.path.join(REPO_ROOT, "docs", "data")
 
@@ -49,20 +52,19 @@ def main():
     all_cve_ids = sorted(set(cisa) | set(enisa) | set(circl) | set(vulncheck))
     print(f"Union: {len(all_cve_ids)} unique CVEs")
 
-    # Vendor / Product come from VulnCheck wherever it has both. cve.org's
-    # own names only matter for the handful of CVEs where it doesn't, so
-    # those are the only ones worth re-asking cve.org about while its
-    # record still says "n/a".
-    names_needed = {
-        c for c in all_cve_ids
-        if not (c in vulncheck and vulncheck[c]["vendor"] and vulncheck[c]["product"])
-    }
-    print(f"Vendor/Product: VulnCheck names {len(all_cve_ids) - len(names_needed)} CVEs, "
-          f"{len(names_needed)} fall back to cve.org")
+    # Vendor / Product come from VulnCheck wherever it has both; the CVE
+    # record's own names only matter for the handful of CVEs where it
+    # doesn't. Counted here just for the log.
+    named_by_vulncheck = sum(
+        1 for c in all_cve_ids
+        if c in vulncheck and vulncheck[c]["vendor"] and vulncheck[c]["product"]
+    )
+    print(f"Vendor/Product: VulnCheck names {named_by_vulncheck} CVEs, "
+          f"{len(all_cve_ids) - named_by_vulncheck} fall back to the CVE record")
 
-    print("Resolving CVE metadata (Date Published / CVSS / fallback Vendor / Product)...")
-    metadata, fetched = ensure_metadata(all_cve_ids, CACHE_PATH, names_needed=names_needed)
-    print(f"  fetched {fetched} new record(s), {len(metadata)} cached total")
+    print("Resolving CVE metadata from cvelistV5 (Date Published / CVSS / fallback Vendor / Product)...")
+    metadata, fetched = ensure_metadata(all_cve_ids, CACHE_PATH, CVELIST_SYNC_PATH)
+    print(f"  read {fetched} record(s), {len(metadata)} cached total")
 
     # EPSS only changes once/day (FIRST.org publishes ~13:30 UTC) -- only
     # re-download the bulk CSV on the workflow's dedicated daily schedule
@@ -115,6 +117,9 @@ def main():
             "date_published": date_published,
             "cvss_score": meta.get("cvss_score"),
             "cvss_version": meta.get("cvss_version"),
+            # The vector cvss_score was computed from. The viewer splits
+            # it into its AV / AC / AT / PR / UI columns in the browser.
+            "cvss_vector": meta.get("cvss_vector"),
             "epss": epss_entry.get("epss"),
             "epss_percentile": epss_entry.get("percentile"),
             # Change vs. the longest of 30d/7d/1d ago that actually has a

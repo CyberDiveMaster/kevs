@@ -341,9 +341,19 @@ function presenceEmptyCheck(value) {
 }
 
 // Stands in for "this row has no value at all" inside a multi-select,
-// which needs a concrete key to put a checkbox against. Only the CVSS
-// column uses it so far -- the catalog columns are strictly Yes/No.
+// which needs a concrete key to put a checkbox against. Used by CVSS
+// Score and by AV/AC/AT/PR/UI -- the catalog columns are strictly Yes/No.
 const NONE_SENTINEL = "__none__";
+
+// "The row's value is one of the ticked options", with an empty value
+// standing in as NONE_SENTINEL. Same as Vulnrichment Viewer's function of
+// the same name, plus the Array.isArray guard cvssSeverityFilterFunc
+// below uses (a hand-edited link can carry anything here).
+function multiSelectFilterFunc(headerValue, rowValue) {
+  if (!Array.isArray(headerValue) || headerValue.length === 0) return true;
+  const normalized = rowValue === null || rowValue === undefined || rowValue === "" ? NONE_SENTINEL : rowValue;
+  return headerValue.includes(normalized);
+}
 
 // Multi-select option labels may carry a small muted hint (see
 // CVSS_SEVERITY_SELECT_VALUES), so they're rendered as HTML. The
@@ -514,6 +524,76 @@ function cvssSeverityFilterFunc(headerValue, rowValue) {
   return headerValue.includes(cvssSeverity(rowValue));
 }
 
+// --- AV / AC / AT / PR / UI ---
+// The base metrics of the very vector the CVSS Score column's number was
+// computed from (build.py ships it as cvss_vector), split out in the
+// browser so each can be shown and filtered on its own. Same five
+// columns, hidden by default, as Vulnrichment Viewer.
+//
+// field -> [its key inside the vector, which doubles as the column title;
+// the metric's full name, for the header tooltip]
+const VECTOR_COLUMNS = {
+  cvss_av: ["AV", "Attack Vector"],
+  cvss_ac: ["AC", "Attack Complexity"],
+  cvss_at: ["AT", "Attack Requirements (CVSS v4.0 only)"],
+  cvss_pr: ["PR", "Privileges Required"],
+  cvss_ui: ["UI", "User Interaction"],
+};
+
+// Value vocabularies are fixed by the CVSS spec. v3.x and v4.0 share
+// AV/AC/PR; UI differs (v3.x has N/R, v4.0 has N/P/A), so its select
+// covers the union; AT exists in v4.0 only.
+//
+// Every select ends with "(No value)": 27% of this table's rows have no
+// CVSS vector at all (1,700 of 6,301 on 2026-12-09), and AT is missing
+// from every v3.x one, so ticking "N" alone would drop those rows without
+// a trace. It is the same option Vulnrichment Viewer shows as "(No
+// assessment)" at the top of each of these selects. There,
+// multiSelectHeaderFilter adds that entry to every select by itself;
+// this file's version of the function adds nothing, so the entry is
+// spelled out here -- worded and placed like "(No score)" on the CVSS
+// Score column next door.
+//
+// One thing does differ from Vulnrichment Viewer's selects: AC also
+// offers "M". It only exists in v2.0, and the one row whose best vector
+// is v2.0 (CVE-2014-0751, AV:N/AC:M/Au:N/...) has it; a value a cell can
+// show should be one its filter can pick. That row's PR and UI stay
+// empty: v2.0 has neither metric.
+const VECTOR_SELECT_VALUES = {
+  AV: { N: "N (Network)", A: "A (Adjacent)", L: "L (Local)", P: "P (Physical)", [NONE_SENTINEL]: "(No value)" },
+  AC: {
+    L: "L (Low)",
+    M: 'M (Medium) <span class="cvss-version-hint">v2.0</span>',
+    H: "H (High)",
+    [NONE_SENTINEL]: "(No value)",
+  },
+  AT: {
+    N: 'N (None) <span class="cvss-version-hint">v4.0</span>',
+    P: 'P (Present) <span class="cvss-version-hint">v4.0</span>',
+    [NONE_SENTINEL]: "(No value)",
+  },
+  PR: { N: "N (None)", L: "L (Low)", H: "H (High)", [NONE_SENTINEL]: "(No value)" },
+  UI: {
+    N: "N (None)",
+    R: 'R (Required) <span class="cvss-version-hint">v3.x</span>',
+    P: 'P (Passive) <span class="cvss-version-hint">v4.0</span>',
+    A: 'A (Active) <span class="cvss-version-hint">v4.0</span>',
+    [NONE_SENTINEL]: "(No value)",
+  },
+};
+
+// "CVSS:3.1/AV:N/AC:L/PR:N/..." -> { CVSS: "3.1", AV: "N", AC: "L", ... }
+function parseVectorComponents(vector) {
+  const result = {};
+  if (!vector) return result;
+  for (const part of String(vector).split("/")) {
+    const idx = part.indexOf(":");
+    if (idx === -1) continue;
+    result[part.slice(0, idx)] = part.slice(idx + 1);
+  }
+  return result;
+}
+
 // --- Date range header filter, shared by Date Published / Active Since ---
 // A single readonly text input backed by a Flatpickr range-mode calendar --
 // click a start day then an end day, no typing.
@@ -671,6 +751,15 @@ const CVSS_VERSION_TOOLTIP =
 // needing to reach into an already-built widget's internal state later.
 const URL_STATE_PARAM = "s";
 
+// Written into every link as `v`, and raised whenever a column is added.
+// A link's `hidden` list can only speak for the columns that existed when
+// the link was made; without this, opening an older link would turn every
+// column added since then ON, because it isn't on that list. Links from
+// before `v` existed count as version 1.
+const URL_STATE_VERSION = 2;
+// field -> the first version whose links know the column. Unlisted = 1.
+const COLUMN_ADDED_IN_VERSION = Object.fromEntries(Object.keys(VECTOR_COLUMNS).map((field) => [field, 2]));
+
 function parseStateFromURL() {
   try {
     const raw = new URLSearchParams(location.search).get(URL_STATE_PARAM);
@@ -678,6 +767,7 @@ function parseStateFromURL() {
     const parsed = JSON.parse(decodeURIComponent(raw));
     return {
       present: true, // a link was actually shared -- see restoredState.present below
+      version: Number.isInteger(parsed.v) ? parsed.v : 1,
       filters: parsed.filters || {},
       sorters: Array.isArray(parsed.sorters) ? parsed.sorters : null,
       excluded: Array.isArray(parsed.excluded) ? parsed.excluded : [],
@@ -721,6 +811,14 @@ const columns = [
     headerFilterFunc: cvssSeverityFilterFunc, headerFilterEmptyCheck: presenceEmptyCheck,
     formatter: cvssScoreFormatter,
   },
+  // AV, AC, AT, PR, UI -- kept right next to the score they belong to.
+  ...Object.entries(VECTOR_COLUMNS).map(([field, [key]]) => ({
+    title: key, field, visible: false,
+    sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
+    headerFilter: multiSelectHeaderFilter(VECTOR_SELECT_VALUES[key], restoredFilters[field]),
+    headerFilterFunc: multiSelectFilterFunc, headerFilterEmptyCheck: presenceEmptyCheck,
+    formatter: naFormatter,
+  })),
   {
     title: "EPSS", field: "epss", sorter: "number",
     visible: false,
@@ -784,6 +882,12 @@ const table = new Tabulator("#kev-table", {
 table.on("tableBuilt", () => {
   const titleEl = table.getColumn("cvss_score").getElement().querySelector(".tabulator-col-title");
   if (titleEl) titleEl.title = CVSS_VERSION_TOOLTIP;
+  // The two-letter titles are the CVSS spec's own abbreviations; spell
+  // each one out on hover, the same native-title way as CVSS Score above.
+  for (const [field, [, fullName]] of Object.entries(VECTOR_COLUMNS)) {
+    const vectorTitleEl = table.getColumn(field).getElement().querySelector(".tabulator-col-title");
+    if (vectorTitleEl) vectorTitleEl.title = `${fullName} -- from the same CVSS vector as CVSS Score`;
+  }
 
   // "No data" (the placeholder set above) is meant for a genuinely empty
   // result -- e.g. filters that match nothing -- not for "hasn't loaded
@@ -813,6 +917,9 @@ table.on("tableBuilt", () => {
     for (const col of table.getColumns()) {
       const field = col.getField();
       if (!field || field === "cve_id" || excludedCatalogs.has(field)) continue;
+      // A column the link predates: the link says nothing about it either
+      // way, so it keeps its own default (see URL_STATE_VERSION).
+      if ((COLUMN_ADDED_IN_VERSION[field] || 1) > restoredState.version) continue;
       if (hidden.has(field)) col.hide(); else col.show();
     }
   }
@@ -915,7 +1022,7 @@ function updateURLFromState() {
   const url = new URL(location.href);
   const hasState = Object.keys(filters).length > 0 || sorters.length > 0 || hidden.length > 0 || excluded.length > 0;
   if (hasState) {
-    const state = { filters, sorters, excluded, hidden };
+    const state = { v: URL_STATE_VERSION, filters, sorters, excluded, hidden };
     url.searchParams.set(URL_STATE_PARAM, encodeURIComponent(JSON.stringify(state)));
   } else {
     url.searchParams.delete(URL_STATE_PARAM);
@@ -982,6 +1089,16 @@ fetch("data/meta.json", { cache: "no-cache" })
     return res.json();
   })
   .then((rows) => {
+    // AV/AC/AT/PR/UI are not in kevs.json as such -- derive them here
+    // from each row's cvss_vector (null when there is no vector, or when
+    // the vector has no such metric, e.g. AT in a v3.x one).
+    for (const row of rows) {
+      const components = parseVectorComponents(row.cvss_vector);
+      for (const [field, [key]] of Object.entries(VECTOR_COLUMNS)) {
+        row[field] = components[key] || null;
+      }
+    }
+
     // dataFiltered/dataSorted fire internally as part of setData's own
     // rendering, before the promise it returns resolves -- initialLoadComplete
     // must flip only after that settles, or the guard in updateURLFromState()
