@@ -213,8 +213,12 @@ def _parse_record(record):
     return {
         "date_published": record.get("cveMetadata", {}).get("datePublished"),
         # When anything in the record last changed -- the CNA's part or an
-        # ADP's. Shown as "Record Updated": how fresh the wording behind
-        # every other column from this record is.
+        # ADP's. Kept in the cache only, for looking into "which state of
+        # the record did this value come from?"; build.py does not ship
+        # it. (It was a "Record Updated" column for a few hours on
+        # 2026-12-10 and came out again: nearly every update is an ADP
+        # adding metadata the table does not use, so the date moving told
+        # a reader nothing about the row in front of them.)
         "date_updated": record.get("cveMetadata", {}).get("dateUpdated"),
         "cvss_score": cvss_score,
         "cvss_version": cvss_version,

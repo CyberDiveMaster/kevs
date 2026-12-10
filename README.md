@@ -5,23 +5,14 @@ Vulnerabilities)カタログを横断し、いずれか1つにでも掲載され
 一覧で確認できる軽量ビューワー。サーバ不要(GitHub Actions + GitHub Pages +
 クライアントサイドJSのみ)。
 
-表示言語は英語(グローバル利用を想定)。CVE ID / Date Published / Record
-Updated / First Listed / Days / CVSS Score / AV・AC・AT・PR・UI / EPSS /
-各カタログ掲載有無 /
+表示言語は英語(グローバル利用を想定)。CVE ID / Date Published / First
+Listed / Days / CVSS Score / AV・AC・AT・PR・UI / EPSS / 各カタログ掲載有無 /
 Vendor / Product / Attack type / Affected if でフィルタ・ソートできる。
-ツールバーの **Columns** ボタンで列の表示・非表示を切り替え可能(Record
-Updated・Days・AV/AC/AT/PR/UI・EPSS・Attack type・Affected ifは既定で
-非表示)。Attack typeと
+ツールバーの **Columns** ボタンで列の表示・非表示を切り替え可能(Days・
+AV/AC/AT/PR/UI・EPSS・Attack type・Affected ifは既定で非表示)。Attack typeと
 Affected ifは試行中の列で、精度しだいで取りやめる可能性がある(下の
 「試行中の列」を参照)。
 
-- **Record Updated**(既定で非表示): CVEレコードが最後に書き換えられた日
-  (レコードの `dateUpdated` 。CNAによる修正も、CISAなどADPによる追記も
-  含む)。CVSS Score・AV〜UI・Attack type・Affected ifは、このレコードを
-  読んで出しているので、その根拠がいつ時点のものかを示す。レコードは、
-  カタログに載った直後によく書き換えられる(2026-12-10に更新履歴で
-  数えたところ、直近30日に載った494行のうち97行が、載った翌日以降に
-  更新されていた。それより前に載った5,834行では123行)。
 - **Days**: Date Published(cve.org)からFirst Listed(現在含まれている
   カタログの中で一番早い掲載日)までの日数。カタログを除外すると
   First Listed同様に再計算される。マイナス値は、cve.orgの正式公開日より
@@ -118,8 +109,20 @@ VulnCheckの説明文、NVD、ベンダーの告知は使っていない。Affec
   CVEレコードを読むときに `data/cve_metadata_cache.json` へ一緒に保存して
   いる。この3項目を持たない古いエントリは読み直しの対象になるので、追加後の
   最初の実行は全件の読み直しになる(下の「読み直しの判断」を参照)。
-  キャッシュは約2.1MBから約5.1MBに、 `kevs.json` は約3.4MBから約4.4MBに
-  増える(Record Updatedの分を含む)。
+  キャッシュは約2.1MBから約5.1MBに、 `kevs.json` は約3.4MBから約4.2MBに
+  増える。
+- **レコードの最終更新日はキャッシュにだけ持つ**: レコードが最後に
+  書き換えられた日( `dateUpdated` 。CNAによる修正も、CISAなどADPによる
+  追記も含む)を、キャッシュの `date_updated` に保存している。「この値は
+  いつ時点のレコードから出たのか」を調べるためのもので、表には出して
+  いない( `kevs.json` にも入れていない)。2026-12-10に「Record Updated」
+  という列として一度公開したが、同じ日に外した。書き換えの大半は表に
+  使わない付帯情報の追記なので、日付が動いても、利用者にはその行の何が
+  変わったのかが分からないためである。値が実際に変わった行は、次の
+  「変わった印」で分かる。レコードそのものは、カタログに載った直後に
+  よく書き換えられる(2026-12-10に更新履歴で数えたところ、直近30日に
+  載った494行のうち97行が、載った翌日以降に更新されていた。それより前に
+  載った5,834行では123行)。
 - **変わった印(●)**: CVEレコードが書き換えられて Attack type か Affected if の
   値が変わると、その値の前に14日間「●」が付く。マウスを置くと、変わった日と
   前の値が出る。ビルドのたびに、置き換える前の `kevs.json` と比べ、値が
@@ -155,8 +158,8 @@ VulnCheckの説明文、NVD、ベンダーの告知は使っていない。Affec
 そこに載っていない列をすべて表示する、という意味で復元されるため、
 そのままだと列を追加するたびに、古いリンクを開いた人にだけ新しい列が
 表示されてしまう。そこで、リンクが作られたあとに追加された列(版2で
-AV/AC/AT/PR/UI、版3でRecord Updated・Attack type・Affected if。`v` が
-無いリンクは版1として扱う)は、リンクの内容にかかわらず既定の表示(非表示)のままにしている。今後列を追加するときは
+AV/AC/AT/PR/UI、版3でAttack typeとAffected if。`v` が無いリンクは版1として
+扱う)は、リンクの内容にかかわらず既定の表示(非表示)のままにしている。今後列を追加するときは
 `app.js` の `URL_STATE_VERSION` を上げ、`COLUMN_ADDED_IN_VERSION` に
 その列を足す。
 

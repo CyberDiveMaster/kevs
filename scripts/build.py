@@ -183,8 +183,6 @@ def main():
         rows.append({
             "cve_id": cve_id,
             "date_published": date_published,
-            # When the record last changed -- the "Record Updated" column.
-            "date_updated": meta.get("date_updated"),
             "cvss_score": meta.get("cvss_score"),
             "cvss_version": meta.get("cvss_version"),
             # The vector cvss_score was computed from. The viewer splits
