@@ -143,6 +143,15 @@ header h1 {
   opacity: 0.5;
 }
 
+/* "Changed recently" marks: the dot in front of an
+   Attack type / Affected if value that changed in the last two weeks. An
+   orange that stays readable on both the light and the dark theme. */
+.change-mark {
+  color: #d9730d;
+  font-size: 0.8em;
+  cursor: help;
+}
+
 .catalog-link {
   text-decoration: none;
 }

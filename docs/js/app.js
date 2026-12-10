@@ -652,6 +652,43 @@ function affectedIfKindFilterFunc(headerValue, rowValue, rowData) {
   return kinds.some((kind) => headerValue.includes(kind));
 }
 
+// --- "Changed recently" marks for the trial columns ---
+// When a CVE's record is rewritten and that moves Attack type or Affected
+// if to a different value, build.py leaves the old value and the day on
+// the row (<column>_was / <column>_changed_at, kept for 60 days). A dot in
+// front of the value points it out for the first two weeks, and the
+// cell's tooltip says what it was before.
+const CHANGE_MARK_DAYS = 14;
+
+function changedRecently(dateStr) {
+  const changed = dateStr ? Date.parse(`${dateStr}T00:00:00Z`) : NaN;
+  return Number.isFinite(changed) && Date.now() - changed <= CHANGE_MARK_DAYS * 86400000;
+}
+
+function changeNote(rowData, field) {
+  const at = rowData[`${field}_changed_at`];
+  if (!at) return "";
+  const was = rowData[`${field}_was`];
+  return `changed ${at}, was: ${was === null || was === undefined || was === "" ? "(not classified)" : was}`;
+}
+
+function withChangeMark(formatter, field) {
+  return function (cell) {
+    const html = formatter(cell);
+    const data = cell.getRow().getData();
+    if (!changedRecently(data[`${field}_changed_at`])) return html;
+    return `<span class="change-mark" title="${escapeHtml(changeNote(data, field))}">●</span> ${html}`;
+  };
+}
+
+function trialCellTooltip(field) {
+  return function (e, cell) {
+    const note = changeNote(cell.getRow().getData(), field);
+    const value = cell.getValue() || "";
+    return note ? `${value}  [${note}]` : value;
+  };
+}
+
 // --- Date range header filter, shared by Date Published / Active Since ---
 // A single readonly text input backed by a Flatpickr range-mode calendar --
 // click a start day then an end day, no typing.
@@ -950,14 +987,14 @@ const columns = [
     sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
     headerFilter: multiSelectHeaderFilter(ATTACK_TYPE_SELECT_VALUES, restoredFilters.attack_type),
     headerFilterFunc: multiSelectFilterFunc, headerFilterEmptyCheck: presenceEmptyCheck,
-    formatter: naFormatter,
+    formatter: withChangeMark(naFormatter, "attack_type"), tooltip: trialCellTooltip("attack_type"),
   },
   {
     title: "Affected if", field: "affected_if", visible: false, width: 480,
     sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
     headerFilter: multiSelectHeaderFilter(AFFECTED_IF_KIND_SELECT_VALUES, restoredFilters.affected_if),
     headerFilterFunc: affectedIfKindFilterFunc, headerFilterEmptyCheck: presenceEmptyCheck,
-    formatter: truncateFormatter(90), tooltip: fullValueTooltip,
+    formatter: withChangeMark(truncateFormatter(90), "affected_if"), tooltip: trialCellTooltip("affected_if"),
   },
 ];
 

@@ -120,10 +120,26 @@ VulnCheckの説明文、NVD、ベンダーの告知は使っていない。Affec
   最初の実行は全件の読み直しになる(下の「読み直しの判断」を参照)。
   キャッシュは約2.1MBから約5.1MBに、 `kevs.json` は約3.4MBから約4.4MBに
   増える(Record Updatedの分を含む)。
+- **変わった印(●)**: CVEレコードが書き換えられて Attack type か Affected if の
+  値が変わると、その値の前に14日間「●」が付く。マウスを置くと、変わった日と
+  前の値が出る。ビルドのたびに、置き換える前の `kevs.json` と比べ、値が
+  変わった行に前の値と日付( `attack_type_was` / `attack_type_changed_at` 、
+  `affected_if_was` / `affected_if_changed_at` )を残している(60日で消す)。
+  次の2つには印を付けない。(1) 規則を直したことによる変化(CVEについての
+  新しい情報ではないため。 `meta.json` の `rules` に規則のファイルの指紋を
+  入れ、前回と指紋が違うビルドでは印を付けない)。(2) 値が無かった行に
+  初めて値が付いたとき(レコードが公開された、読み直しが済んだ、という
+  だけのため)。
+  印が付くのは稀である。2026-12-10に、直近30日に載って更新の多かった
+  45行について、レコードの過去の版をすべて読み直して確かめたところ、値が
+  変わっていたのは1行だった。レコードの書き換えの大半は、表に使わない
+  付帯情報の追記である(2026-12-09朝から翌日までに更新日が動いた15件の
+  うち、14件は表に使う項目が何も変わっていなかった)。
 - **やめるとき**: `scripts/classify_cve.py` を消し、 `build.py` の
   「trial columns」と書いた行と行の3項目( `attack_type` / `affected_if` /
-  `affected_if_kind` )、 `fetch_cve_metadata.py` の3項目( `title` /
-  `description` / `cwes` )、 `app.js` の「trial columns」と書いた箇所を消す。
+  `affected_if_kind` )、「Changed recently」と書いた箇所、
+  `fetch_cve_metadata.py` の3項目( `title` / `description` / `cwes` )、
+  `app.js` の「trial columns」「Changed recently」と書いた箇所を消す。
 
 ### フィルタ・ソート状態のURL共有
 

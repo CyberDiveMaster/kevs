@@ -10,6 +10,7 @@ API outage should never make a CVE look like it "isn't listed" in a
 catalog it's actually in. The next scheduled run retries from scratch.
 """
 import datetime
+import hashlib
 import json
 import os
 import sys
@@ -31,6 +32,66 @@ CACHE_PATH = os.path.join(REPO_ROOT, "data", "cve_metadata_cache.json")
 CVELIST_SYNC_PATH = os.path.join(REPO_ROOT, "data", "cvelist_sync.json")
 EPSS_CACHE_PATH = os.path.join(REPO_ROOT, "data", "epss_cache.json")
 DOCS_DATA_DIR = os.path.join(REPO_ROOT, "docs", "data")
+
+# --- "Changed recently" marks for the trial columns ---
+# What a CVE is and whom it affects becomes clearer in the days after it
+# is listed, and its record is rewritten to match. When a rewrite moves a
+# trial column to a different value, the row remembers the old value and
+# the day, so the viewer can point at what moved instead of leaving
+# readers to re-check every row.
+#
+# The memory is the published kevs.json itself: each build reads the one
+# it is about to replace. A value that differs because the *rules* were
+# edited is not news about the CVE, so nothing is marked on a build whose
+# classify_cve.py differs from the one behind the previous kevs.json
+# (meta.json carries its fingerprint).
+TRACKED_COLUMNS = ("attack_type", "affected_if")
+CHANGE_MARK_KEEP_DAYS = 60
+
+
+def rules_fingerprint():
+    with open(classify_cve.__file__, "rb") as f:
+        # Same on a Windows checkout (CRLF) as on the runner (LF).
+        return hashlib.sha256(f.read().replace(b"\r\n", b"\n")).hexdigest()[:12]
+
+
+def load_previous_build():
+    """({cve_id: row}, rules fingerprint) of the kevs.json this build is
+    about to replace; ({}, None) when there is none to read."""
+    try:
+        with open(os.path.join(DOCS_DATA_DIR, "kevs.json"), "r", encoding="utf-8") as f:
+            rows = json.load(f)
+        with open(os.path.join(DOCS_DATA_DIR, "meta.json"), "r", encoding="utf-8") as f:
+            meta = json.load(f)
+    except (OSError, ValueError):
+        return {}, None
+    return {row["cve_id"]: row for row in rows if isinstance(row, dict) and row.get("cve_id")}, meta.get("rules")
+
+
+def mark_changes(rows, previous_rows, same_rules, today):
+    """Adds <column>_was / <column>_changed_at to the rows whose trial
+    column differs from the previous build, and carries earlier marks
+    over until they are CHANGE_MARK_KEEP_DAYS old. Returns how many marks
+    are new."""
+    keep_from = (today - datetime.timedelta(days=CHANGE_MARK_KEEP_DAYS)).isoformat()
+    marked = 0
+    for row in rows:
+        previous = previous_rows.get(row["cve_id"])
+        if previous is None:
+            continue  # newly listed: nothing to compare with
+        for column in TRACKED_COLUMNS:
+            was_key, at_key = f"{column}_was", f"{column}_changed_at"
+            # Only a value that was there and is now different counts. A
+            # row getting its first value is not a change: that is what
+            # every row does once its record has been read (after a re-read
+            # that was cut short, hundreds would do it at once), and what a
+            # CVE listed ahead of its record does on the day it is published.
+            if same_rules and previous.get(column) is not None and previous[column] != row[column]:
+                row[was_key], row[at_key] = previous[column], today.isoformat()
+                marked += 1
+            elif previous.get(at_key) and previous[at_key] >= keep_from:
+                row[was_key], row[at_key] = previous.get(was_key), previous[at_key]
+    return marked
 
 
 def main():
@@ -150,12 +211,22 @@ def main():
             **catalog_dates,
         })
 
+    # "Changed recently" marks -- before the previous kevs.json is
+    # overwritten just below.
+    generated_at = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+    rules = rules_fingerprint()
+    previous_rows, previous_rules = load_previous_build()
+    marked = mark_changes(rows, previous_rows, previous_rules == rules, generated_at.date())
+    print(f"Trial columns: {marked} value(s) changed since the previous build"
+          + ("" if previous_rules == rules else " (rules differ from the previous build's, so nothing is marked)"))
+
     os.makedirs(DOCS_DATA_DIR, exist_ok=True)
     with open(os.path.join(DOCS_DATA_DIR, "kevs.json"), "w", encoding="utf-8") as f:
         json.dump(rows, f, separators=(",", ":"))
 
     meta_out = {
-        "generated_at": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
+        "generated_at": generated_at.isoformat(),
+        "rules": rules,
         "cve_count": len(rows),
         "source_counts": {
             "cisa": len(cisa),
