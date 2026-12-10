@@ -21,11 +21,13 @@ advertise 25,000 a minute, shared by every caller). Nothing here pauses
 between requests. GitHub does limit unauthenticated downloads from
 raw.githubusercontent.com (its changelog of 2025-05-08) without saying
 where the limit is: reading all 6,344 cached records in one go from a
-desktop on 2026-12-09 took about 24 minutes and was never refused, but
-what a GitHub-hosted runner is allowed has not been measured. So a
-refusal (429/403) is treated as something that will happen: the run waits
-once, and if refused again it saves what it has and leaves the rest for
-the next run.
+desktop on 2026-12-09 took about 24 minutes and was never refused, and
+the first run on a GitHub-hosted runner, the same day, read all 6,345
+without a refusal either (the whole build step, EPSS refresh included,
+took 6m18s). That is one run from each place, not a guarantee, so a
+refusal (429/403) is still treated as something that will happen: the
+run waits once, and if refused again it saves what it has and leaves the
+rest for the next run.
 
 Vendor / Product are NOT primarily taken from here: the viewer shows
 VulnCheck KEV's names (see fetch_vulncheck.py) and uses this module's
