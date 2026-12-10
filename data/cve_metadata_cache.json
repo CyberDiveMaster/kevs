@@ -27513,6 +27513,21 @@
   "description": "A vulnerability in the application data endpoints of Cisco&nbsp;SD-WAN vManage Software could allow an unauthenticated, remote attacker to gain access to sensitive information. The vulnerability is due to improper validation of directory traversal character sequences within requests to application programmatic interfaces (APIs). An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application. A successful exploit could allow the attacker to conduct directory traversal attacks and gain access to sensitive information including credentials or user tokens.Cisco&nbsp;has released software updates that address this vulnerability. There are no workarounds that address this vulnerability.",
   "title": "Cisco SD-WAN vManage Directory Traversal Vulnerability"
  },
+ "CVE-2020-26217": {
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "cna_product": "xstream",
+  "cna_vendor": "x-stream",
+  "cvss_score": 8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-78"
+  ],
+  "date_published": "2020-11-16T21:00:18.000Z",
+  "date_updated": "2026-10-07T18:51:32.843Z",
+  "description": "XStream before version 1.4.14 is vulnerable to Remote Code Execution.The vulnerability may allow a remote attacker to run arbitrary shell commands only by manipulating the processed input stream. Only users who rely on blocklists are affected. Anyone using XStream's Security Framework allowlist is not affected. The linked advisory provides code workarounds for users who cannot upgrade. The issue is fixed in version 1.4.14.",
+  "title": "Remote Code Execution in XStream"
+ },
  "CVE-2020-26836": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "SAP Solution Manager (Trace Analysis)",
@@ -70060,6 +70075,21 @@
   "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP01 WP01 wp01 allows Path Traversal.This issue affects WP01: from n/a through <= 2.6.2.",
   "title": "WordPress WP01 plugin <= 2.6.2 - Arbitrary File Download Vulnerability"
  },
+ "CVE-2025-30876": {
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "cna_product": "Ads by WPQuads",
+  "cna_vendor": "Ads by WPQuads",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2025-04-01T05:31:39.352Z",
+  "date_updated": "2026-04-28T16:11:59.586Z",
+  "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Ads by WPQuads Ads by WPQuads quick-adsense-reloaded allows SQL Injection.This issue affects Ads by WPQuads: from n/a through <= 2.0.87.1.",
+  "title": "WordPress Ads by WPQuads plugin <= 2.0.87.1 - SQL Injection Vulnerability"
+ },
  "CVE-2025-3102": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "OttoKit: All-in-One Automation Platform",
@@ -76819,7 +76849,7 @@
   "title": "PAN-OS: Authenticated Remote Code Execution (RCE) in the Management Interface"
  },
  "CVE-2026-0342": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
   "cna_product": "Cloud NGFW; PAN-OS; Prisma Access",
   "cna_vendor": "Palo Alto Networks",
   "cvss_score": 8.3,
@@ -76829,7 +76859,7 @@
    "CWE-347"
   ],
   "date_published": "2026-12-09T22:39:01.361Z",
-  "date_updated": "2026-12-09T22:39:01.361Z",
+  "date_updated": "2026-12-10T16:10:12.780Z",
   "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS\u00ae software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). The security risk posed by this issue is partially minimized if you secure access to the management interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1 and the User-ID\u2122 Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail (also known as Captive Portal) by restricting access to only truste",
   "title": "PAN-OS: Improper Signature Validation Vulnerability"
  },
@@ -77134,7 +77164,7 @@
   "title": "Improper Origin Validation in Internal Messaging Components of BeyondTrust Remote Support"
  },
  "CVE-2026-102785": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
   "cna_product": "YOOtheme Pro extension for Joomla",
   "cna_vendor": "yootheme.com",
   "cvss_score": 10,
@@ -77144,7 +77174,7 @@
    "CWE-434"
   ],
   "date_published": "2026-10-22T12:36:43.196Z",
-  "date_updated": "2026-10-22T15:04:40.346Z",
+  "date_updated": "2026-12-10T09:51:15.878Z",
   "description": "Joomla Extension - yootheme.com - Unauthenticated remote code execution in YOOtheme Pro 5.0.0-5.0.52 - YOOtheme Pro\u2019s publicly accessible image transformation handler incompletely binds normalized image operations and the output destination to its request signature. An unauthenticated remote attacker can reuse a signature disclosed in a legitimate public image URL, inject additional image operations, traverse out of the intended cache directory, and write an attacker-controlled PNG/PHP polyglot to an executable public media directory.",
   "title": "Joomla Extension - yootheme.com - Unauthenticated remote code execution in YOOtheme Pro 5.0.0-5.0.52"
  },
@@ -78558,6 +78588,21 @@
   "date_updated": "2026-11-05T20:46:59.510Z",
   "description": "The Motors \u2013 Car Dealership & Classified Listings Plugin plugin for WordPress is vulnerable to File Deletion in all versions up to, and including, 1.4.128 The vulnerability exists because `stm_save_user_extra_fields()`, hooked to `personal_options_update`, writes the attacker-controlled `stm_dealer_logo_path` parameter directly to user meta without an ownership check binding the submitted path to the submitting user \u2014 unlike the `stm_payment_status` and `stm_lost_password_hash` fields, this field is not gated by a `manage_options` or `edit_users` capability check. This makes it possible for authenticated attackers, with Subscriber-level access and above, to delete image files belonging to other users under `wp-content/uploads` \u2014 including other users' avatars, dealer logos, and uploaded media \u2014 by storing a crafted path via their own profile and then triggering `unlink()` through the become-dealer form on their author page. Note that the two path guards (`stm_mvl_is_path_within_uploads",
   "title": "Motors <= 1.4.128 - Authenticated (Subscriber+) File Deletion via 'stm_dealer_logo_path' Parameter"
+ },
+ "CVE-2026-116625": {
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "cna_product": "LocateAndFilter",
+  "cna_vendor": "dgamoni",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-434"
+  ],
+  "date_published": "2026-12-10T06:41:17.709Z",
+  "date_updated": "2026-12-10T14:59:36.431Z",
+  "description": "The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.7.1 via the 'locate-anything-marker-symbol' parameter. This is due to missing authentication and nonce validation on both the directly accessible preview partial and the nopriv getMarkers AJAX handler, combined with unsanitized marker input written to a cache file that is subsequently executed via include. This makes it possible for unauthenticated attackers to execute code on the server. This is exploitable in two unauthenticated POST requests with no cookie or nonce required, as the only guards on both the preview partial and the getMarkers AJAX handler were commented out before release.",
+  "title": "LocateAndFilter <= 1.7.1 - Unauthenticated Remote Code Execution via 'locate-anything-marker-symbol' Parameter"
  },
  "CVE-2026-116690": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -80044,7 +80089,7 @@
   "title": "GeoServer: WFS stored query exception discloses data directory path"
  },
  "CVE-2026-129245": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
   "cna_product": "geoserver",
   "cna_vendor": "geoserver",
   "cvss_score": 9.2,
@@ -80060,7 +80105,7 @@
    "CWE-918"
   ],
   "date_published": "2026-12-08T20:42:00.462Z",
-  "date_updated": "2026-12-08T20:42:00.462Z",
+  "date_updated": "2026-12-10T12:30:54.378Z",
   "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.27.7, 2.28.6, and 3.0.2, GeoServer's remember-me cookie signature used the key from the rememberMeService section of security/config.xml, and the release data directory supplied the predictable value geoserver. GeoServerTokenBasedRememberMeServices signed the user name, expiration time, and stored administrator password digest rather than requiring the password, so an unauthenticated attacker who obtains the digest and key through a file disclosure or data-directory copy can forge a cookie accepted as that administrator. Changing only the key does not prevent exploitation when the same disclosure reveals both values. This issue is fixed in versions 2.27.7, 2.28.6, and 3.0.2.",
   "title": "GeoServer: Unauthenticated remote command execution via WFS stored query chain"
  },
@@ -80742,7 +80787,7 @@
   "title": null
  },
  "CVE-2026-136858": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
   "cna_product": "TeamCity",
   "cna_vendor": "JetBrains",
   "cvss_score": 9.1,
@@ -80752,7 +80797,7 @@
    "CWE-639"
   ],
   "date_published": "2026-12-02T21:18:46.066Z",
-  "date_updated": "2026-12-03T04:57:00.099Z",
+  "date_updated": "2026-12-10T16:10:12.419Z",
   "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
   "title": null
  },
@@ -81121,17 +81166,17 @@
   "title": "FireBox <= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover"
  },
  "CVE-2026-142748": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
   "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
   "cvss_version": "3.1",
   "cwes": [
    "CWE-94"
   ],
   "date_published": "2026-12-08T17:59:34.908Z",
-  "date_updated": "2026-12-10T04:55:40.546Z",
+  "date_updated": "2026-12-10T14:02:55.050Z",
   "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
   "title": ".NET Framework Remote Code Execution Vulnerability"
  },
@@ -81240,6 +81285,21 @@
   "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
+ "CVE-2026-145705": {
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "cna_product": "Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
+  "cna_vendor": "Microsoft",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-125"
+  ],
+  "date_published": "2026-12-08T17:52:34.031Z",
+  "date_updated": "2026-12-08T20:42:34.787Z",
+  "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+  "title": "HTTP.sys Information Disclosure Vulnerability"
+ },
  "CVE-2026-145717": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "BIG-IP",
@@ -81255,8 +81315,23 @@
   "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
   "title": "BIG-IP APM vulnerability"
  },
+ "CVE-2026-147577": {
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "cna_product": "FortiAnalyzer; FortiAnalyzer Cloud; FortiManager; FortiManager Cloud",
+  "cna_vendor": "Fortinet",
+  "cvss_score": 9.6,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-287"
+  ],
+  "date_published": "2026-12-09T21:57:49.429Z",
+  "date_updated": "2026-12-10T16:10:12.595Z",
+  "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+  "title": null
+ },
  "CVE-2026-147610": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
   "cna_product": "nuxt",
   "cna_vendor": "nuxt",
   "cvss_score": 6.9,
@@ -81266,7 +81341,7 @@
    "CWE-436"
   ],
   "date_published": "2026-12-08T23:23:49.949Z",
-  "date_updated": "2026-12-08T23:23:49.949Z",
+  "date_updated": "2026-12-10T14:38:11.502Z",
   "description": "Nuxt 3.0.0 and later before 4.7.0 matches route rules against the request path without collapsing repeated or leading encoded slashes, while its page router still resolves such paths to catch-all page routes. Unauthenticated attackers can request paths such as //admin/secret or /docs/%2Finternal/guide to render pages without the configured auth middleware, redirects, or security headers.",
   "title": "Nuxt 3.0.0 before 4.7.0 Route Rules Bypass via Repeated or Encoded Slashes"
  },
@@ -85062,7 +85137,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85348,7 +85423,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85498,7 +85573,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-10T17:35:04.775660+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
