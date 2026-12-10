@@ -115,8 +115,8 @@ VulnCheckの説明文、NVD、ベンダーの告知は使っていない。Affec
   CVEレコードを読むときに `data/cve_metadata_cache.json` へ一緒に保存して
   いる。この3項目を持たない古いエントリは読み直しの対象になるので、追加後の
   最初の実行は全件の読み直しになる(下の「読み直しの判断」を参照)。
-  キャッシュは約2.1MBから約4.8MBに、 `kevs.json` は約3.4MBから約4.2MBに
-  増える。
+  キャッシュは約2.1MBから約5.1MBに、 `kevs.json` は約3.4MBから約4.4MBに
+  増える(Record Updatedの分を含む)。
 - **やめるとき**: `scripts/classify_cve.py` を消し、 `build.py` の
   「trial columns」と書いた行と行の3項目( `attack_type` / `affected_if` /
   `affected_if_kind` )、 `fetch_cve_metadata.py` の3項目( `title` /

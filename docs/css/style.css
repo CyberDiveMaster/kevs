@@ -105,11 +105,11 @@ header h1 {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
   padding: 0.3rem;
   min-width: 200px;
-  /* Tall enough for all 18 entries (about 26px each) without a scrollbar
+  /* Tall enough for all 19 entries (about 26px each) without a scrollbar
      -- at the earlier 320px, adding AV/AC/AT/PR/UI pushed VulnCheck,
      Vendor and Product out of sight below the fold. Still capped against
      the viewport so a short window scrolls rather than overflowing. */
-  max-height: min(500px, 70vh);
+  max-height: min(530px, 70vh);
   overflow-y: auto;
 }
 

@@ -124,7 +124,7 @@ CVSS_KEYS_BY_VERSION = ["cvssV4_0", "cvssV3_1", "cvssV3_0", "cvssV2_0"]
 # trial Attack type and Affected if columns): the wording is kept, not
 # the labels worked out from it, so that a change to the rules reaches
 # every row on the next build without reading a single record again.
-RECORD_FIELDS = ("date_published", "cvss_score", "cvss_version", "cvss_vector", "cna_vendor", "cna_product",
+RECORD_FIELDS = ("date_published", "date_updated", "cvss_score", "cvss_version", "cvss_vector", "cna_vendor", "cna_product",
                  "title", "description", "cwes")
 
 # A few records carry a whole commit message or advisory as their
@@ -212,6 +212,10 @@ def _parse_record(record):
 
     return {
         "date_published": record.get("cveMetadata", {}).get("datePublished"),
+        # When anything in the record last changed -- the CNA's part or an
+        # ADP's. Shown as "Record Updated": how fresh the wording behind
+        # every other column from this record is.
+        "date_updated": record.get("cveMetadata", {}).get("dateUpdated"),
         "cvss_score": cvss_score,
         "cvss_version": cvss_version,
         "cvss_vector": cvss_vector,

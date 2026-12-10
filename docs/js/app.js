@@ -818,6 +818,7 @@ const URL_STATE_VERSION = 3;
 // field -> the first version whose links know the column. Unlisted = 1.
 const COLUMN_ADDED_IN_VERSION = {
   ...Object.fromEntries(Object.keys(VECTOR_COLUMNS).map((field) => [field, 2])),
+  date_updated: 3,
   attack_type: 3, affected_if: 3, // trial columns
 };
 
@@ -850,6 +851,17 @@ const columns = [
     headerFilter: dateRangeHeaderFilter(restoredFilters.date_published), headerFilterFunc: dateRangeFilterFunc,
     headerFilterEmptyCheck: dateRangeEmptyCheck, headerFilterLiveFilter: false,
     formatter: dateFormatter,
+  },
+  {
+    // How fresh the record behind Date Published, CVSS and the trial
+    // columns is: records keep being rewritten for days after a CVE is
+    // listed, as it becomes clearer what the flaw is.
+    title: "Record Updated", field: "date_updated", width: 150, visible: false, sorter: "string",
+    sorterParams: { alignEmptyValues: "bottom" },
+    headerFilter: dateRangeHeaderFilter(restoredFilters.date_updated), headerFilterFunc: dateRangeFilterFunc,
+    headerFilterEmptyCheck: dateRangeEmptyCheck, headerFilterLiveFilter: false,
+    formatter: dateFormatter,
+    tooltip: () => "When this CVE's record was last changed, by its CNA or by an ADP such as CISA. CVSS, Attack type and Affected if are read from that record.",
   },
   {
     title: "First Listed", field: "active_since", width: 140, sorter: activeSinceSorter,
