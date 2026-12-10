@@ -50139,7 +50139,7 @@
   "date_published": "2026-11-17T19:47:59.407Z"
  },
  "CVE-2026-131530": {
-  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "checked_at": "2026-12-10T05:11:19.043325+00:00",
   "cna_product": "Cisco Secure Email",
   "cna_vendor": "Cisco",
   "cvss_score": 6.5,
@@ -50697,7 +50697,7 @@
   "date_published": "2026-12-05T09:28:52.542Z"
  },
  "CVE-2026-142748": {
-  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "checked_at": "2026-12-10T05:11:19.043325+00:00",
   "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -50724,7 +50724,7 @@
   "date_published": "2026-09-09T08:28:22.843Z"
  },
  "CVE-2026-144435": {
-  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "checked_at": "2026-12-10T05:11:19.043325+00:00",
   "cna_product": "F5 AI Guardrails and Red Team",
   "cna_vendor": "F5",
   "cvss_score": 8.5,
@@ -50769,7 +50769,7 @@
   "date_published": "2026-12-07T18:51:33.669Z"
  },
  "CVE-2026-145717": {
-  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "checked_at": "2026-12-10T05:11:19.043325+00:00",
   "cna_product": "BIG-IP",
   "cna_vendor": "F5",
   "cvss_score": 9.3,
@@ -51894,7 +51894,7 @@
   "date_published": "2026-01-16T20:40:13.232Z"
  },
  "CVE-2026-23871": {
-  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "checked_at": "2026-12-10T05:11:19.043325+00:00",
   "cna_product": "WhatsApp Business for Android; WhatsApp for Android",
   "cna_vendor": "Facebook",
   "cvss_score": 3.5,
@@ -54387,7 +54387,7 @@
   "date_published": "2026-07-15T20:06:23.604Z"
  },
  "CVE-2026-52910": {
-  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "checked_at": "2026-12-10T05:11:19.043325+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 7.8,
