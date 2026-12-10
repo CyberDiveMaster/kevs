@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T09:02:08+00:00",
- "cve_count": 6302,
+ "generated_at": "2026-12-10T02:08:16+00:00",
+ "cve_count": 6328,
  "source_counts": {
-  "cisa": 1815,
+  "cisa": 1821,
   "enisa": 158,
   "circl": 30,
-  "vulncheck": 6302
+  "vulncheck": 6328
  }
 }

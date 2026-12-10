@@ -8208,7 +8208,7 @@
   "date_published": "2026-11-18T15:35:21.661Z"
  },
  "CVE-2016-20106": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "NVRmini 2",
   "cna_vendor": "NUUO",
   "cvss_score": 8.7,
@@ -9493,6 +9493,15 @@
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cvss_version": "3.1",
   "date_published": "2017-10-03T15:00:00.000Z"
+ },
+ "CVE-2017-12629": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Apache Solr before 7.1 with Apache Lucene before 7.1",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "date_published": "2017-10-14T21:00:00.000Z"
  },
  "CVE-2017-12635": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -19727,6 +19736,15 @@
   "cvss_version": "3.1",
   "date_published": "2020-07-09T12:06:48.000Z"
  },
+ "CVE-2020-9402": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "date_published": "2020-03-05T14:49:57.000Z"
+ },
  "CVE-2020-9459": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "n/a",
@@ -24424,6 +24442,15 @@
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cvss_version": "3.1",
   "date_published": "2021-12-12T04:04:55.000Z"
+ },
+ "CVE-2021-44521": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Apache Cassandra",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "date_published": "2022-02-11T12:20:12.000Z"
  },
  "CVE-2021-44529": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -31004,6 +31031,15 @@
   "cvss_version": "3.1",
   "date_published": "2023-03-10T00:00:00.000Z"
  },
+ "CVE-2023-27584": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Dragonfly2",
+  "cna_vendor": "dragonflyoss",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "date_published": "2024-09-19T22:54:40.045Z"
+ },
  "CVE-2023-27587": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "readtomyshoe",
@@ -32587,6 +32623,15 @@
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
   "cvss_version": "3.1",
   "date_published": "2023-09-06T13:06:20.879Z"
+ },
+ "CVE-2023-37967": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "DirectoryPress",
+  "cna_vendor": "Designinvento",
+  "cvss_score": 6.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+  "cvss_version": "3.1",
+  "date_published": "2024-12-13T14:23:50.154Z"
  },
  "CVE-2023-37999": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -46664,6 +46709,15 @@
   "cvss_version": "4.0",
   "date_published": "2025-12-01T20:09:46.410Z"
  },
+ "CVE-2025-55752": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Apache Tomcat",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "date_published": "2025-10-27T17:29:56.060Z"
+ },
  "CVE-2025-5605": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "WSO2 Identity Server; WSO2 Enterprise Integrator; WSO2 Universal Gateway; WSO2 Traffic Manager; WSO2 API Manager; WSO2 API Control Plane; WSO2 Identity Server as Key Manager; WSO2 Open Banking AM; WSO2 Open Banking IAM; org.wso2.carbon:org.wso2.carbon.ui",
@@ -48113,6 +48167,15 @@
   "cvss_version": "4.0",
   "date_published": "2026-10-14T17:26:52.448Z"
  },
+ "CVE-2026-0342": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Cloud NGFW; PAN-OS; Prisma Access",
+  "cna_vendor": "Palo Alto Networks",
+  "cvss_score": 8.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
+  "cvss_version": "4.0",
+  "date_published": "2026-12-09T22:39:01.361Z"
+ },
  "CVE-2026-0625": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "DSL-2640B; DSL-2740R; DSL-2780B; DSL-526B; DSL-2640T; DSL-500; DSL-500G; DSL-502G; DIR-905L; DIR-600; DIR-608; DIR-610; DIR-611; DIR-615; DNS-320; DNS-325; DNS-345",
@@ -48346,6 +48409,15 @@
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cvss_version": "3.1",
   "date_published": "2026-10-28T16:35:53.323Z"
+ },
+ "CVE-2026-103663": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Ollama",
+  "cna_vendor": "Ollama",
+  "cvss_score": 6.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:L/SA:N/E:A",
+  "cvss_version": "4.0",
+  "date_published": "2026-10-08T13:19:04.819Z"
  },
  "CVE-2026-103671": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -48850,6 +48922,15 @@
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:A",
   "cvss_version": "4.0",
   "date_published": "2026-10-19T17:15:15.630Z"
+ },
+ "CVE-2026-112253": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Apache Camel",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "date_published": "2026-12-03T12:07:44.876Z"
  },
  "CVE-2026-112313": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -49437,7 +49518,7 @@
   "date_published": "2026-11-30T17:39:13.427Z"
  },
  "CVE-2026-120707": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "geoserver",
   "cna_vendor": "geoserver",
   "cvss_score": 8.2,
@@ -49635,7 +49716,7 @@
   "date_published": "2026-11-12T20:07:32.288Z"
  },
  "CVE-2026-124194": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "Microsoft 365 Apps for Enterprise; Microsoft Office LTSC 2021; Microsoft Office LTSC 2024",
   "cna_vendor": "Microsoft",
   "cvss_score": 6.5,
@@ -49778,6 +49859,15 @@
   "cvss_version": "3.1",
   "date_published": "2026-11-25T12:09:18.662Z"
  },
+ "CVE-2026-125866": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Ultimate Member",
+  "cna_vendor": "Unknown",
+  "cvss_score": 4.7,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N",
+  "cvss_version": "3.1",
+  "date_published": "2026-12-09T06:00:14.724Z"
+ },
  "CVE-2026-125882": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "N-central",
@@ -49822,6 +49912,15 @@
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cvss_version": "3.1",
   "date_published": "2026-11-14T04:46:10.057Z"
+ },
+ "CVE-2026-126385": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "n8n",
+  "cna_vendor": "n8n-io",
+  "cvss_score": 4.8,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+  "cvss_version": "4.0",
+  "date_published": "2026-11-13T09:35:58.422Z"
  },
  "CVE-2026-126443": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -49959,7 +50058,7 @@
   "date_published": "2026-11-30T17:39:27.112Z"
  },
  "CVE-2026-129244": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "geoserver",
   "cna_vendor": "geoserver",
   "cvss_score": 6.9,
@@ -50038,6 +50137,15 @@
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
   "cvss_version": "4.0",
   "date_published": "2026-11-17T19:47:59.407Z"
+ },
+ "CVE-2026-131530": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Cisco Secure Email",
+  "cna_vendor": "Cisco",
+  "cvss_score": 6.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "date_published": "2026-12-09T16:22:02.652Z"
  },
  "CVE-2026-131609": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -50309,6 +50417,15 @@
   "cvss_version": "3.1",
   "date_published": "2026-11-27T18:08:38.416Z"
  },
+ "CVE-2026-136117": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Solid Affiliate",
+  "cna_vendor": "Solid Plugins, LLC",
+  "cvss_score": 7.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cvss_version": "3.1",
+  "date_published": "2026-11-27T18:08:38.588Z"
+ },
  "CVE-2026-13639": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "DiskStation Manager (DSM)",
@@ -50543,6 +50660,15 @@
   "cvss_version": "4.0",
   "date_published": "2026-12-02T18:45:16.207Z"
  },
+ "CVE-2026-142155": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "CodeIgniter4",
+  "cna_vendor": "codeigniter4",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "date_published": "2026-12-02T14:37:44.403Z"
+ },
  "CVE-2026-142596": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "mongoose",
@@ -50570,6 +50696,15 @@
   "cvss_version": "3.1",
   "date_published": "2026-12-05T09:28:52.542Z"
  },
+ "CVE-2026-142748": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
+  "cna_vendor": "Microsoft",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+  "cvss_version": "3.1",
+  "date_published": "2026-12-08T17:59:34.908Z"
+ },
  "CVE-2026-14307": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "geotargetingwp",
@@ -50588,6 +50723,33 @@
   "cvss_version": "3.1",
   "date_published": "2026-09-09T08:28:22.843Z"
  },
+ "CVE-2026-144435": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "F5 AI Guardrails and Red Team",
+  "cna_vendor": "F5",
+  "cvss_score": 8.5,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "date_published": "2026-12-09T15:39:25.803Z"
+ },
+ "CVE-2026-145671": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "litellm",
+  "cna_vendor": "BerriAI",
+  "cvss_score": 8.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "date_published": "2026-12-06T00:16:25.666Z"
+ },
+ "CVE-2026-145672": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "litellm",
+  "cna_vendor": "BerriAI",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "cvss_version": "4.0",
+  "date_published": "2026-12-06T00:16:24.452Z"
+ },
  "CVE-2026-145673": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "litellm",
@@ -50605,6 +50767,33 @@
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C",
   "cvss_version": "3.1",
   "date_published": "2026-12-07T18:51:33.669Z"
+ },
+ "CVE-2026-145717": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "BIG-IP",
+  "cna_vendor": "F5",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "date_published": "2026-12-09T15:39:21.317Z"
+ },
+ "CVE-2026-147610": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "nuxt",
+  "cna_vendor": "nuxt",
+  "cvss_score": 6.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "date_published": "2026-12-08T23:23:49.949Z"
+ },
+ "CVE-2026-147684": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "litellm",
+  "cna_vendor": "BerriAI",
+  "cvss_score": 6.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "date_published": "2026-12-08T23:22:26.614Z"
  },
  "CVE-2026-14894": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -51705,7 +51894,7 @@
   "date_published": "2026-01-16T20:40:13.232Z"
  },
  "CVE-2026-23871": {
-  "checked_at": "2026-12-09T09:02:07.448120+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "WhatsApp Business for Android; WhatsApp for Android",
   "cna_vendor": "Facebook",
   "cvss_score": 3.5,
@@ -52234,6 +52423,15 @@
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "cvss_version": "3.1",
   "date_published": "2026-03-26T03:37:28.098Z"
+ },
+ "CVE-2026-29871": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "date_published": "2026-03-27T00:00:00.000Z"
  },
  "CVE-2026-3018": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -52848,7 +53046,7 @@
   "date_published": "2026-04-13T06:00:13.287Z"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53019,7 +53217,7 @@
   "date_published": "2026-06-24T22:41:04.777Z"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53109,7 +53307,7 @@
   "date_published": "2026-04-24T10:15:44.445Z"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -53756,6 +53954,15 @@
   "cvss_version": "4.0",
   "date_published": "2026-05-27T15:50:01.143Z"
  },
+ "CVE-2026-48048": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "xwiki-platform",
+  "cna_vendor": "xwiki",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "date_published": "2026-08-10T15:52:02.352Z"
+ },
  "CVE-2026-4815": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "Support Board",
@@ -54179,6 +54386,15 @@
   "cvss_version": "3.1",
   "date_published": "2026-07-15T20:06:23.604Z"
  },
+ "CVE-2026-52910": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Linux",
+  "cna_vendor": "Linux",
+  "cvss_score": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "date_published": "2026-06-19T14:43:33.952Z"
+ },
  "CVE-2026-5324": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
   "cna_product": "Brizy \u2013 Page Builder",
@@ -54430,6 +54646,15 @@
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cvss_version": "3.1",
   "date_published": "2026-08-28T17:22:07.633Z"
+ },
+ "CVE-2026-55676": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Malcolm",
+  "cna_vendor": "cisagov",
+  "cvss_score": 8.7,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "date_published": "2026-08-11T20:24:50.803Z"
  },
  "CVE-2026-55786": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -55008,7 +55233,7 @@
   "date_published": "2026-11-03T19:18:44.111Z"
  },
  "CVE-2026-63520": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -55089,7 +55314,7 @@
   "date_published": "2026-07-22T11:21:46.783Z"
  },
  "CVE-2026-65660": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -55314,7 +55539,7 @@
   "date_published": "2026-07-13T18:17:27.508Z"
  },
  "CVE-2026-68820": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7,
@@ -55350,7 +55575,7 @@
   "date_published": "2026-05-07T15:21:24.849Z"
  },
  "CVE-2026-69836": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "Microsoft Entra",
   "cna_vendor": "Microsoft",
   "cvss_score": 10,
@@ -55989,7 +56214,7 @@
   "date_published": "2026-05-14T05:30:29.145Z"
  },
  "CVE-2026-81963": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -56358,7 +56583,7 @@
   "date_published": "2026-09-12T02:46:31.624Z"
  },
  "CVE-2026-85880": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -56608,6 +56833,15 @@
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "cvss_version": "4.0",
   "date_published": "2026-10-04T02:35:35.525Z"
+ },
+ "CVE-2026-88960": {
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
+  "cna_product": "Grafana Enterprise; Grafana OSS",
+  "cna_vendor": "Grafana",
+  "cvss_score": 5.9,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "date_published": "2026-12-01T18:05:20.044Z"
  },
  "CVE-2026-88996": {
   "checked_at": "2026-12-09T05:32:39.218747+00:00",
@@ -57024,7 +57258,7 @@
   "date_published": "2026-09-30T12:27:45.550Z"
  },
  "CVE-2026-96951": {
-  "checked_at": "2026-12-09T05:32:39.218747+00:00",
+  "checked_at": "2026-12-10T02:08:14.827747+00:00",
   "cna_product": "Microsoft Edge (Chromium-based); Outlook.com; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
