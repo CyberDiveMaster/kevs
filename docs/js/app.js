@@ -594,6 +594,64 @@ function parseVectorComponents(vector) {
   return result;
 }
 
+// --- Trial columns: Attack type / Affected if ---
+// Both come ready-made in kevs.json, worked out by the keyword rules in
+// scripts/classify_cve.py from each CVE record's own wording. Nobody has
+// read the CVE, so both are offered as a trial, hidden by default, and
+// may be dropped again. To drop them: delete this block and the other
+// lines in this file marked "trial columns", the three fields build.py
+// adds to each row, and scripts/classify_cve.py.
+const TRIAL_NOTE = "Trial column: picked by keyword rules from the CVE's own description, not by a person -- expect mistakes.";
+const ATTACK_TYPE_TOOLTIP = "What the attacker gets, or one of four web techniques that go by their own name "
+  + "(XSS, CSRF, SQL injection, SSRF). When a description names several effects, the worst one is shown. " + TRIAL_NOTE;
+const AFFECTED_IF_TOOLTIP = "What has to be true of your own environment for this CVE to matter to you: something of yours "
+  + "is reachable over the network (and how), someone opens something, the attacker is already on the machine, or the flaw is in "
+  + 'a component built into your own application. "not stated" means the description does not say; "(likely)" marks an '
+  + "inference. " + TRIAL_NOTE;
+
+// Same labels, same order (worst first) as ATTACK_TYPES in classify_cve.py.
+const ATTACK_TYPE_SELECT_VALUES = {
+  "Code execution": "Code execution",
+  "Privilege escalation": "Privilege escalation",
+  "Auth bypass": "Auth bypass",
+  "File write / upload": "File write / upload",
+  "Path traversal": "Path traversal",
+  "SQL injection": "SQL injection",
+  "Information disclosure": "Information disclosure",
+  SSRF: "SSRF",
+  XSS: "XSS",
+  CSRF: "CSRF",
+  "Security feature bypass": "Security feature bypass",
+  Spoofing: "Spoofing",
+  "Denial of service": "Denial of service",
+  "Memory corruption": 'Memory corruption <span class="cvss-version-hint">effect not stated</span>',
+  [NONE_SENTINEL]: "(Not classified)",
+};
+
+// The Affected if cell shows a sentence; its filter works on the kind of
+// sentence, which build.py ships next to it as affected_if_kind. Keys and
+// labels as in AFFECTED_IF_KINDS in classify_cve.py.
+const AFFECTED_IF_KIND_SELECT_VALUES = {
+  web_mgmt: "Reachable: HTTP(S) · management interface",
+  web_user: "Reachable: HTTP(S) · user-facing",
+  web_unknown: "Reachable: HTTP(S) · side not stated",
+  net_service: "Reachable: other network service",
+  net_unknown: "Reachable: entry point not stated",
+  component: "Built with: component in your own application",
+  user_opens: "Someone opens: crafted page, link or file",
+  local: "Attacker already inside: local access",
+  [NONE_SENTINEL]: "(Not classified)",
+};
+
+// A row can be of two kinds at once ("management interface or user-facing
+// (login portal)"); build.py ships those as "web_mgmt+web_user", and the
+// row is kept when either is ticked.
+function affectedIfKindFilterFunc(headerValue, rowValue, rowData) {
+  if (!Array.isArray(headerValue) || headerValue.length === 0) return true;
+  const kinds = rowData.affected_if_kind ? String(rowData.affected_if_kind).split("+") : [NONE_SENTINEL];
+  return kinds.some((kind) => headerValue.includes(kind));
+}
+
 // --- Date range header filter, shared by Date Published / Active Since ---
 // A single readonly text input backed by a Flatpickr range-mode calendar --
 // click a start day then an end day, no typing.
@@ -756,9 +814,12 @@ const URL_STATE_PARAM = "s";
 // the link was made; without this, opening an older link would turn every
 // column added since then ON, because it isn't on that list. Links from
 // before `v` existed count as version 1.
-const URL_STATE_VERSION = 2;
+const URL_STATE_VERSION = 3;
 // field -> the first version whose links know the column. Unlisted = 1.
-const COLUMN_ADDED_IN_VERSION = Object.fromEntries(Object.keys(VECTOR_COLUMNS).map((field) => [field, 2]));
+const COLUMN_ADDED_IN_VERSION = {
+  ...Object.fromEntries(Object.keys(VECTOR_COLUMNS).map((field) => [field, 2])),
+  attack_type: 3, affected_if: 3, // trial columns
+};
 
 function parseStateFromURL() {
   try {
@@ -868,6 +929,24 @@ const columns = [
     sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
     formatter: truncateFormatter(50), tooltip: fullValueTooltip,
   },
+  // Trial columns -- see ATTACK_TYPE_SELECT_VALUES above. Kept at the end,
+  // next to the product they describe. Affected if has its width spelled
+  // out: a column that starts hidden is only as wide as its title when it
+  // is first shown, which would cut every sentence off after a few words.
+  {
+    title: "Attack type", field: "attack_type", visible: false,
+    sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
+    headerFilter: multiSelectHeaderFilter(ATTACK_TYPE_SELECT_VALUES, restoredFilters.attack_type),
+    headerFilterFunc: multiSelectFilterFunc, headerFilterEmptyCheck: presenceEmptyCheck,
+    formatter: naFormatter,
+  },
+  {
+    title: "Affected if", field: "affected_if", visible: false, width: 480,
+    sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
+    headerFilter: multiSelectHeaderFilter(AFFECTED_IF_KIND_SELECT_VALUES, restoredFilters.affected_if),
+    headerFilterFunc: affectedIfKindFilterFunc, headerFilterEmptyCheck: presenceEmptyCheck,
+    formatter: truncateFormatter(90), tooltip: fullValueTooltip,
+  },
 ];
 
 const table = new Tabulator("#kev-table", {
@@ -887,6 +966,11 @@ table.on("tableBuilt", () => {
   for (const [field, [, fullName]] of Object.entries(VECTOR_COLUMNS)) {
     const vectorTitleEl = table.getColumn(field).getElement().querySelector(".tabulator-col-title");
     if (vectorTitleEl) vectorTitleEl.title = `${fullName} -- from the same CVSS vector as CVSS Score`;
+  }
+  // Trial columns: say on hover what they are and where they come from.
+  for (const [field, tooltip] of [["attack_type", ATTACK_TYPE_TOOLTIP], ["affected_if", AFFECTED_IF_TOOLTIP]]) {
+    const trialTitleEl = table.getColumn(field).getElement().querySelector(".tabulator-col-title");
+    if (trialTitleEl) trialTitleEl.title = tooltip;
   }
 
   // "No data" (the placeholder set above) is meant for a genuinely empty
@@ -946,6 +1030,19 @@ table.on("tableBuilt", () => {
     checkbox.checked = col.isVisible();
     checkbox.addEventListener("change", () => {
       if (checkbox.checked) col.show(); else col.hide();
+      // A column switched on at the far end of a table wider than the
+      // window (the trial columns are) would otherwise appear off-screen,
+      // and ticking its box would seem to do nothing. Done by hand:
+      // Tabulator's own scrollToColumn() never settles on this table.
+      if (checkbox.checked) {
+        requestAnimationFrame(() => {
+          const holder = document.querySelector("#kev-table .tabulator-tableholder");
+          const header = col.getElement();
+          if (!holder || !header) return;
+          const rightEdge = header.offsetLeft + header.offsetWidth;
+          if (rightEdge > holder.scrollLeft + holder.clientWidth) holder.scrollLeft = rightEdge - holder.clientWidth;
+        });
+      }
       updateURLFromState();
     });
     label.appendChild(checkbox);

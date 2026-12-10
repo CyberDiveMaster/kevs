@@ -5,11 +5,23 @@ Vulnerabilities)カタログを横断し、いずれか1つにでも掲載され
 一覧で確認できる軽量ビューワー。サーバ不要(GitHub Actions + GitHub Pages +
 クライアントサイドJSのみ)。
 
-表示言語は英語(グローバル利用を想定)。CVE ID / Date Published / First
-Listed / Days / CVSS Score / AV・AC・AT・PR・UI / EPSS / 各カタログ掲載有無 /
-Vendor / Product でフィルタ・ソートできる。ツールバーの **Columns** ボタンで
-列の表示・非表示を切り替え可能(Days・AV/AC/AT/PR/UI・EPSSは既定で非表示)。
+表示言語は英語(グローバル利用を想定)。CVE ID / Date Published / Record
+Updated / First Listed / Days / CVSS Score / AV・AC・AT・PR・UI / EPSS /
+各カタログ掲載有無 /
+Vendor / Product / Attack type / Affected if でフィルタ・ソートできる。
+ツールバーの **Columns** ボタンで列の表示・非表示を切り替え可能(Record
+Updated・Days・AV/AC/AT/PR/UI・EPSS・Attack type・Affected ifは既定で
+非表示)。Attack typeと
+Affected ifは試行中の列で、精度しだいで取りやめる可能性がある(下の
+「試行中の列」を参照)。
 
+- **Record Updated**(既定で非表示): CVEレコードが最後に書き換えられた日
+  (レコードの `dateUpdated` 。CNAによる修正も、CISAなどADPによる追記も
+  含む)。CVSS Score・AV〜UI・Attack type・Affected ifは、このレコードを
+  読んで出しているので、その根拠がいつ時点のものかを示す。レコードは、
+  カタログに載った直後によく書き換えられる(2026-12-10に更新履歴で
+  数えたところ、直近30日に載った494行のうち97行が、載った翌日以降に
+  更新されていた。それより前に載った5,834行では123行)。
 - **Days**: Date Published(cve.org)からFirst Listed(現在含まれている
   カタログの中で一番早い掲載日)までの日数。カタログを除外すると
   First Listed同様に再計算される。マイナス値は、cve.orgの正式公開日より
@@ -28,6 +40,88 @@ Vendor / Product でフィルタ・ソートできる。ツールバーの **Col
   無い行が1行あり、その値を選べるようにするため。v2.0にはPR・UIが
   無いので、その行のPR・UIは空)。
 
+### 試行中の列: Attack type / Affected if
+
+どちらも、CVEレコードの題名・説明文・CWE・CVSSベクトルに**キーワードの
+規則**を当てて機械的に付けている(2026-12-10追加)。人がCVEを読んで
+判定したものではないので、誤りがある前提で使う。しばらく運用して精度を
+見て、良くなければ取りやめる。規則は `scripts/classify_cve.py` の1ファイルに
+まとめてあり、ビルドのたびに全行へ当て直すので、規則を直せば次の更新で
+全行に反映される(レコードの読み直しは要らない)。
+
+材料はCVEレコード(表のCVE IDのリンク先と同じもの)だけで、CISAや
+VulnCheckの説明文、NVD、ベンダーの告知は使っていない。Affected ifでは、
+表のVendor / Productの名前も見る。規則と、規則の中の一覧(Webで使う製品、
+機器のメーカー、CWEと種別の対応)は、このプロジェクトで作ったもので、
+外部の公式な分類に基づくものではない。
+
+- **Attack type**: 攻撃者が何を得るか。値は Code execution / Privilege
+  escalation / Auth bypass / File write / upload / Path traversal /
+  Information disclosure / Security feature bypass / Spoofing / Denial of
+  service / Memory corruption(メモリ破壊とだけ書かれ、結果が書かれて
+  いないもの)と、手口の名前で通っている SQL injection / SSRF / XSS / CSRF。
+  説明文に複数の結果が書かれているとき(「コード実行またはDoS」)は、重い方を
+  1つ出す。題名が結果や手口を言っていれば、題名を採る(長い説明文は、ついでに
+  別のことにも触れるため)。ただし、題名が入口(認証の回避、ファイルの
+  アップロード、パストラバーサル)で、説明文にコード実行まで書いてあれば
+  Code executionにする。題名が欠陥の名前だけのとき(「Improper Signature
+  Validation」など)は、説明文に書かれた結果で決める。言い回しで決まらない
+  ときだけCWEで補う。どちらでも決まらない行は「-」で、絞り込みでは
+  「(Not classified)」。
+  - 付いた割合: 6,328行中5,939行(93.9%)。
+  - 正しさ: 無作為の200件を1件ずつ読んで確かめたところ、最初の規則では
+    付いた190件のうち誤りが8件だった(正しいのは約96%)。見つかった誤りの型を
+    規則に反映したあとは、同じ200件で、付いた195件のうち誤りが3件(同じ
+    200件を見ながら直したので、甘い数字)。Oracleの定型文(欠陥の種類を
+    書かず、影響だけを書く)などは直しきれていない。
+- **Affected if**: そのCVEが自分の環境に関係するのはどういうときか。
+  「自分の何かがネットワークから届く」「誰かが何かを開く」「攻撃者がすでに
+  中にいる」「自作アプリに組み込んだ部品である」のどれかを、次の形の文で出す。
+  - `Reachable: HTTP(S) · management interface (router) (likely)`
+  - `Reachable: HTTP(S) · user-facing public site (WordPress plugin / theme)`
+  - `Reachable: HTTP(S) · side not stated`
+  - `Reachable: SNMP` / `Reachable: entry point not stated`
+  - `Built with: component in your own application`
+  - `Someone opens: crafted web page or link` / `Someone opens: crafted file`
+  - `Attacker already inside: local access`
+
+  絞り込みは文そのものではなく、文の種類(8種類と「(Not classified)」)を
+  チェックで選ぶ。
+  - 説明文に書いていないことは「not stated」と出す。推定は2種類だけで、
+    どちらにも「(likely)」を付ける: (1) ルーター・カメラ・プリンターなど
+    機器のWeb画面は管理画面とみなす、(2) 説明文にWebとは書いていないが、
+    製品がWebで使うものだと分かっている(SharePoint、TeamCityなど、規則の
+    中の一覧にある製品)。次の2つは、どちら側かを推定しない。
+    ファイアウォールやVPN装置は、利用者のログイン画面と管理画面の両方を
+    持つ。NASは、Web画面が1つで、管理者だけでなく一般の利用者もログインして
+    使う( `side not stated (NAS)` と出す)。
+  - XSSやCSRFのように利用者の操作が要るものは、文の末尾に
+    「needs a user click」を付ける。
+  - 説明文に、管理側と利用者のログイン入口の両方が入口として書いてある
+    ときは、`management interface or user-facing (login portal)` と出し、
+    どちらの絞り込みにも出す。説明文に貼られた参考リンクのURLは、Webか
+    どうかの根拠にしない。
+  - 内訳(6,328行): ネットワークから届くと成立する行が4,909行。そのうち
+    HTTP(S)が3,915行(管理側541、利用者側1,589、両方1、どちら側か書いて
+    いない1,784)、ほかのサービス名が分かる行が216行、入口が書いていない
+    行が778行。管理側541行のうち、説明文に明記があるのは106行で、残り
+    435行は機器であることからの推定。ポート番号は、説明文にほとんど書かれて
+    いないので出していない。
+  - 正しさ: 手作業で判定した200件(2026-12-08の試行)と突き合わせると、
+    種類まで同じが68%、規則が「書いていない」と答えて手の判定より粗い
+    だけのものが22%、食い違いが10%だった。食い違いの多くは、手の判定が
+    製品の知識やCISAの説明から推定していた行である。
+- **元になる文面**: 規則に当てる題名・説明文(先頭1,000文字まで)・CWEは、
+  CVEレコードを読むときに `data/cve_metadata_cache.json` へ一緒に保存して
+  いる。この3項目を持たない古いエントリは読み直しの対象になるので、追加後の
+  最初の実行は全件の読み直しになる(下の「読み直しの判断」を参照)。
+  キャッシュは約2.1MBから約4.8MBに、 `kevs.json` は約3.4MBから約4.2MBに
+  増える。
+- **やめるとき**: `scripts/classify_cve.py` を消し、 `build.py` の
+  「trial columns」と書いた行と行の3項目( `attack_type` / `affected_if` /
+  `affected_if_kind` )、 `fetch_cve_metadata.py` の3項目( `title` /
+  `description` / `cwes` )、 `app.js` の「trial columns」と書いた箇所を消す。
+
 ### フィルタ・ソート状態のURL共有
 
 フィルタ内容・ソート順・除外カタログ(×ボタン)・列の表示/非表示(Columns
@@ -41,9 +135,9 @@ Vendor / Product でフィルタ・ソートできる。ツールバーの **Col
 状態には版番号( `v` )を入れている。共有リンクの「非表示の列」の一覧は、
 そこに載っていない列をすべて表示する、という意味で復元されるため、
 そのままだと列を追加するたびに、古いリンクを開いた人にだけ新しい列が
-表示されてしまう。そこで、リンクが作られたあとに追加された列(現在は
-AV/AC/AT/PR/UI。`v` が無いリンクは版1として扱う)は、リンクの内容に
-かかわらず既定の表示(非表示)のままにしている。今後列を追加するときは
+表示されてしまう。そこで、リンクが作られたあとに追加された列(版2で
+AV/AC/AT/PR/UI、版3でRecord Updated・Attack type・Affected if。`v` が
+無いリンクは版1として扱う)は、リンクの内容にかかわらず既定の表示(非表示)のままにしている。今後列を追加するときは
 `app.js` の `URL_STATE_VERSION` を上げ、`COLUMN_ADDED_IN_VERSION` に
 その列を足す。
 
@@ -146,7 +240,9 @@ JSON全体が一致、未公開の2件はどちらも404)。乗り換えた理�
   実行できなかった等)は、履歴で確かめられないCVEをすべて読み直す。
   途中で打ち切られても、読み終えた分は次回に読み直さない。ベクトルを
   持たない古い形式のキャッシュからの移行(2026-12-09に済んだ)も、この
-  全件読み直しだった。
+  全件読み直しだった。キャッシュに持つ項目を増やしたとき(2026-12-10に、
+  試行中の列のための題名・説明文・CWEを追加)も、その次の実行が同じ
+  全件読み直しになる。
   全件読み直しの実測は2回(どちらも2026-12-09)。手元のPCでは全6,344件で
   約24分(1件あたり約0.23秒)、断られた応答は無かった。GitHub Actions上
   では、切り替え後の最初の実行で全6,345件を1回で読み終えた(EPSSの
@@ -244,7 +340,8 @@ CVSS Score(とAV〜UI)の右にEPSS列がある(FIRST.org、`epss.empiricalsecur
 1. **`.github/workflows/kev-sync.yml`**(3時間おき、GitHub Actionsが自動実行)
    `scripts/build.py` が4カタログすべてを取得 → 全体の和集合を取り、
    未キャッシュのCVEと、レコードが更新されたCVEをcvelistV5から読んで
-   補完 → 各CVEについて
+   補完 → 試行中の2列(Attack type / Affected if)を規則で付ける →
+   各CVEについて
    4カタログ中もっとも早い掲載日を `active_since` として算出 →
    `docs/data/kevs.json` / `meta.json` を書き出し → 差分があればコミット
    (これがそのままGitHub Pagesの更新になる)。

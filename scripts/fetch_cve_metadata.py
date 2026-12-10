@@ -42,9 +42,10 @@ lookup is gone.
 Results are cached in data/cve_metadata_cache.json (committed to the
 repo), so a normal run reads only the CVEs newly added to a KEV catalog
 plus the handful whose record changed since the last run. Reading every
-record again happens just twice: the first run after this module started
-keeping the vector, and any time the change log no longer reaches back to
-the last run (it keeps about 30 days).
+record again happens only on the first run after a field was added to
+what the cache keeps (the vector on 2026-12-09; title, description and
+CWEs for the trial columns on 2026-12-10), and any time the change log no
+longer reaches back to the last run (it keeps about 30 days).
 
 Lookups stop once CVE_METADATA_MAX_MINUTES have gone by; whatever is left
 waits for the next run, and what was read so far is still saved. Without
@@ -119,7 +120,19 @@ CVSS_KEYS_BY_VERSION = ["cvssV4_0", "cvssV3_1", "cvssV3_0", "cvssV2_0"]
 
 # Every field kept from a record. An entry missing one of these keys was
 # written before that field existed and is read again (see _needs_reread).
-RECORD_FIELDS = ("date_published", "cvss_score", "cvss_version", "cvss_vector", "cna_vendor", "cna_product")
+# title / description / cwes are only there for classify_cve.py (the
+# trial Attack type and Affected if columns): the wording is kept, not
+# the labels worked out from it, so that a change to the rules reaches
+# every row on the next build without reading a single record again.
+RECORD_FIELDS = ("date_published", "cvss_score", "cvss_version", "cvss_vector", "cna_vendor", "cna_product",
+                 "title", "description", "cwes")
+
+# A few records carry a whole commit message or advisory as their
+# description; the rules only look for a handful of phrases, which sit in
+# the opening sentences. Cut where the cache would otherwise grow for
+# nothing.
+DESCRIPTION_MAX_CHARS = 1000
+CWE_RE = re.compile(r"CWE-\d+")
 
 
 class _Throttled(Exception):
@@ -182,6 +195,21 @@ def _parse_record(record):
         if p and p not in products:
             products.append(p)
 
+    # The CNA's English description, and every CWE the CNA or an ADP
+    # (CISA's Vulnrichment adds one to many records) put on the record.
+    description = None
+    for entry in cna.get("descriptions", []) or []:
+        if str(entry.get("lang", "")).lower().startswith("en") and entry.get("value"):
+            description = " ".join(str(entry["value"]).split())[:DESCRIPTION_MAX_CHARS]
+            break
+    cwes = []
+    for container in [cna] + list(adp_list):
+        for problem_type in container.get("problemTypes", []) or []:
+            for entry in problem_type.get("descriptions", []) or []:
+                for cwe in CWE_RE.findall(f"{entry.get('cweId') or ''} {entry.get('description') or ''}"):
+                    if cwe not in cwes:
+                        cwes.append(cwe)
+
     return {
         "date_published": record.get("cveMetadata", {}).get("datePublished"),
         "cvss_score": cvss_score,
@@ -189,6 +217,9 @@ def _parse_record(record):
         "cvss_vector": cvss_vector,
         "cna_vendor": "; ".join(vendors) or None,
         "cna_product": "; ".join(products) or None,
+        "title": " ".join(str(cna["title"]).split()) if cna.get("title") else None,
+        "description": description,
+        "cwes": cwes or None,
     }
 
 

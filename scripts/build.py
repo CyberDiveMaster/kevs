@@ -16,6 +16,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
+import classify_cve  # trial columns (Attack type / Affected if)
 import fetch_cisa
 import fetch_circl
 import fetch_enisa
@@ -112,6 +113,12 @@ def main():
         vendor = vulncheck_entry.get("vendor") or meta.get("cna_vendor")
         product = vulncheck_entry.get("product") or meta.get("cna_product")
         epss_entry = epss_data.get(cve_id) or {}
+        # Trial columns: keyword rules over the record's own wording,
+        # worked out afresh on every build (see classify_cve.py). All
+        # three stay None for a CVE whose record is not published yet.
+        attack_type = classify_cve.attack_type(meta.get("title"), meta.get("description"), meta.get("cwes"))
+        affected_if_kind, affected_if = classify_cve.affected_if(
+            meta.get("title"), meta.get("description"), meta.get("cwes"), meta.get("cvss_vector"), vendor, product)
         rows.append({
             "cve_id": cve_id,
             "date_published": date_published,
@@ -130,6 +137,9 @@ def main():
             "epss_deltas": epss_entry.get("deltas") or {},
             "vendor": vendor,
             "product": product,
+            "attack_type": attack_type,
+            "affected_if": affected_if,
+            "affected_if_kind": affected_if_kind,
             "active_since": active_since,
             "days_to_active": days_to_active,
             "enisa_id": enisa_entry["enisa_id"] if enisa_entry else None,
