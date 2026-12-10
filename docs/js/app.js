@@ -1200,6 +1200,28 @@ document.getElementById("export-csv").addEventListener("click", () => {
   table.download("csv", "kevs-export.csv");
 });
 
+// A source build.py could not fetch for this build keeps what it had in
+// the previous one, so that one source being down does not stop the rest
+// from updating. "last updated" alone would then overstate how fresh that
+// source's part of the table is -- so each such source gets a line of its
+// own under it. Normally there is none (and a meta.json written before
+// 2026-12-10 has neither field).
+const SOURCE_LABELS = { cisa: "CISA", enisa: "ENISA", circl: "CIRCL", vulncheck: "VulnCheck", epss: "EPSS" };
+
+function showCarriedOverSources(meta) {
+  const fetchedAt = meta.fetched_at || {};
+  const status = document.getElementById("status");
+  for (const key of meta.carried_over || []) {
+    if (!SOURCE_LABELS[key]) continue;
+    const line = document.createElement("div");
+    line.className = "stale-source";
+    line.textContent = `${SOURCE_LABELS[key]} could not be fetched`
+      + (fetchedAt[key] ? ` — showing it as of ${fetchedAt[key]}` : " — showing what was fetched last");
+    line.title = "Sources not listed here are up to date. This one is picked up again by the first update that can fetch it.";
+    status.parentNode.appendChild(line);
+  }
+}
+
 // "no-cache" (not "no-store") -- forces a revalidation request every load
 // rather than trusting GitHub Pages' CDN cache headers blindly, but still
 // lets the server return a cheap 304 when the data hasn't changed.
@@ -1215,6 +1237,7 @@ fetch("data/meta.json", { cache: "no-cache" })
     const generatedAt = meta.generated_at.replace(/\.\d+(?=(Z|[+-]\d{2}:?\d{2})?$)/, "");
     document.getElementById("status").textContent =
       `${meta.cve_count.toLocaleString()} CVEs / last updated: ${generatedAt}`;
+    showCarriedOverSources(meta);
     totalRowCount = meta.cve_count;
     return fetch("data/kevs.json", { cache: "no-cache" });
   })

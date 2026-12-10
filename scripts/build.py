@@ -4,15 +4,21 @@ name its Vendor / Product from VulnCheck KEV (the CVE Program record only
 where VulnCheck has none), and export docs/data/kevs.json + meta.json for
 the static Tabulator viewer.
 
-Any single source failing raises and aborts the whole build (non-zero
-exit) rather than silently exporting a partial dataset -- a transient
-API outage should never make a CVE look like it "isn't listed" in a
-catalog it's actually in. The next scheduled run retries from scratch.
+A catalog that cannot be fetched keeps the entries it had in the previous
+build (see fetch_catalogs): a transient API outage must never make a CVE
+look like it "isn't listed" in a catalog it is actually in, and one
+source being down must not stop the others from updating -- which is
+what happened until 2026-12-10, when a failed fetch aborted the whole
+build. EPSS is treated the same way (see epss_scores). meta.json says
+which sources were carried over and since when, and the viewer shows it.
+The build still aborts when there is nothing to carry over, or when no
+catalog at all could be fetched.
 """
 import datetime
 import hashlib
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -56,16 +62,131 @@ def rules_fingerprint():
 
 
 def load_previous_build():
-    """({cve_id: row}, rules fingerprint) of the kevs.json this build is
-    about to replace; ({}, None) when there is none to read."""
+    """({cve_id: row}, meta.json as a dict) of the build this one is about
+    to replace; ({}, {}) when there is none to read."""
     try:
         with open(os.path.join(DOCS_DATA_DIR, "kevs.json"), "r", encoding="utf-8") as f:
             rows = json.load(f)
         with open(os.path.join(DOCS_DATA_DIR, "meta.json"), "r", encoding="utf-8") as f:
             meta = json.load(f)
     except (OSError, ValueError):
-        return {}, None
-    return {row["cve_id"]: row for row in rows if isinstance(row, dict) and row.get("cve_id")}, meta.get("rules")
+        return {}, {}
+    if not isinstance(rows, list) or not isinstance(meta, dict):
+        return {}, {}
+    return {row["cve_id"]: row for row in rows if isinstance(row, dict) and row.get("cve_id")}, meta
+
+
+# --- Catalogs: fetch each, and keep the previous build's entries for one
+# that cannot be fetched ---
+CATALOGS = (
+    ("cisa", "CISA KEV", fetch_cisa),
+    ("enisa", "ENISA EUVD", fetch_enisa),
+    ("circl", "CIRCL KEV", fetch_circl),
+    ("vulncheck", "VulnCheck KEV", fetch_vulncheck),
+)
+
+
+def previous_catalog(key, previous_rows):
+    """What this catalog's fetch() returned for the previous build, put
+    back together from that build's rows."""
+    if key == "cisa":
+        return {c: r["cisa_added"] for c, r in previous_rows.items() if r.get("cisa_added")}
+    if key == "enisa":
+        return {c: {"date_added": r["enisa_added"], "enisa_id": r.get("enisa_id")}
+                for c, r in previous_rows.items() if r.get("enisa_added")}
+    if key == "circl":
+        return {c: {"date_added": r["circl_added"], "entry_uuid": r.get("circl_entry_uuid")}
+                for c, r in previous_rows.items() if r.get("circl_added")}
+    # VulnCheck. A row's vendor / product are VulnCheck's wherever it had
+    # them (see main), so handing them back as VulnCheck's keeps them.
+    return {c: {"date_added": r["vulncheck_added"], "vendor": r.get("vendor"), "product": r.get("product")}
+            for c, r in previous_rows.items() if r.get("vulncheck_added")}
+
+
+def _error_text(exc):
+    """An error's own wording for the run's log, so a source that was
+    carried over can still be diagnosed from it (the traceback that used
+    to end the build is gone). Everything after a "?" in a URL is dropped:
+    VulnCheck's download link is pre-signed, and the signature is there.
+    Kept to one line, so that nothing in it can start a line of its own
+    (a line starting with "::" is a command to the workflow runner)."""
+    one_line = " ".join(str(exc).split())
+    return re.sub(r"\?[^\s'\")]*", "?...", one_line)[:600]
+
+
+def fetch_catalogs(previous_rows, previous_meta, now):
+    """Returns ({key: entries}, {key: when it was last fetched}, [keys
+    carried over from the previous build]).
+
+    A catalog counts as failed when its fetch raises -- or returns nothing
+    at all, since every one of them has had entries for as long as this
+    project has existed and an empty answer has only ever meant something
+    was wrong at the other end. A failed catalog keeps what the previous
+    build had for it, and the next run that can fetch it again simply uses
+    what it gets: nothing else has to be undone.
+
+    The warning names the kind of error only: workflow annotations are
+    readable by anyone, signed in or not. The error's wording goes to the
+    log instead (see _error_text)."""
+    fetched_at = dict(previous_meta.get("fetched_at") or {})
+    catalogs, carried_over = {}, []
+    for key, label, module in CATALOGS:
+        print(f"Fetching {label}...")
+        try:
+            entries = module.fetch()
+            if not entries:
+                raise RuntimeError("the catalog came back empty")
+            fetched_at[key] = now.isoformat()
+        except Exception as exc:  # noqa: BLE001 -- whatever went wrong, the answer is the same
+            entries = previous_catalog(key, previous_rows)
+            if not entries:
+                raise  # nothing to fall back on: better no build than one without this catalog
+            carried_over.append(key)
+            # A build from before this existed did not record it; its own
+            # time is when all four were last fetched.
+            fetched_at.setdefault(key, previous_meta.get("generated_at"))
+            print(f"  failed: {type(exc).__name__}: {_error_text(exc)}")
+            print(f"::warning::{label} could not be fetched ({type(exc).__name__}); "
+                  f"keeping its {len(entries)} entries as of {fetched_at[key]}")
+        print(f"  {len(entries)} CVEs")
+        catalogs[key] = entries
+    if len(carried_over) == len(CATALOGS):
+        raise SystemExit("No catalog could be fetched; leaving the published data as it is.")
+    return catalogs, fetched_at, carried_over
+
+
+def epss_scores(cve_ids, previous_meta, fetched_at, carried_over, now):
+    """EPSS scores for the rows. Adds to fetched_at / carried_over the same
+    way fetch_catalogs does for a catalog.
+
+    EPSS only changes once a day (FIRST.org publishes ~13:30 UTC), so the
+    bulk CSV is only downloaded on the workflow's dedicated daily schedule
+    and on manual runs (REFRESH_EPSS=true); every other run reuses what
+    was cached last. A download that fails keeps the cached scores instead
+    of stopping the build, and every run after it tries again until one
+    gets through -- not only tomorrow's."""
+    overdue = "epss" in (previous_meta.get("carried_over") or [])
+    if os.environ.get("REFRESH_EPSS") != "true" and not overdue:
+        epss_data = fetch_epss.load_cache(EPSS_CACHE_PATH)
+        print(f"Using cached EPSS scores ({len(epss_data)} CVEs, not refreshed this run)")
+        return epss_data
+    print("Refreshing EPSS scores + trend from FIRST.org (current + 1d/7d/30d)"
+          + (" -- the last refresh failed" if overdue else "") + "...")
+    try:
+        epss_data = fetch_epss.fetch_with_trends(cve_ids)
+        if not epss_data:
+            raise RuntimeError("the EPSS file had none of these CVEs")
+    except Exception as exc:  # noqa: BLE001 -- same as for a catalog
+        epss_data = fetch_epss.load_cache(EPSS_CACHE_PATH)
+        carried_over.append("epss")
+        print(f"  failed: {type(exc).__name__}: {_error_text(exc)}")
+        print(f"::warning::EPSS could not be refreshed ({type(exc).__name__}); "
+              f"keeping the {len(epss_data)} cached scores")
+        return epss_data
+    fetch_epss.save_cache(EPSS_CACHE_PATH, epss_data)
+    fetched_at["epss"] = now.isoformat()
+    print(f"  refreshed {len(epss_data)} CVEs")
+    return epss_data
 
 
 def mark_changes(rows, previous_rows, same_rules, today):
@@ -95,21 +216,13 @@ def mark_changes(rows, previous_rows, same_rules, today):
 
 
 def main():
-    print("Fetching CISA KEV...")
-    cisa = fetch_cisa.fetch()
-    print(f"  {len(cisa)} CVEs")
+    generated_at = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+    # The build this one replaces: what to keep for a catalog that cannot
+    # be fetched, and what the trial columns said last time.
+    previous_rows, previous_meta = load_previous_build()
 
-    print("Fetching ENISA EUVD...")
-    enisa = fetch_enisa.fetch()
-    print(f"  {len(enisa)} CVEs")
-
-    print("Fetching CIRCL KEV...")
-    circl = fetch_circl.fetch()
-    print(f"  {len(circl)} CVEs")
-
-    print("Fetching VulnCheck KEV...")
-    vulncheck = fetch_vulncheck.fetch()
-    print(f"  {len(vulncheck)} CVEs")
+    catalogs, fetched_at, carried_over = fetch_catalogs(previous_rows, previous_meta, generated_at)
+    cisa, enisa, circl, vulncheck = (catalogs[key] for key, _label, _module in CATALOGS)
 
     all_cve_ids = sorted(set(cisa) | set(enisa) | set(circl) | set(vulncheck))
     print(f"Union: {len(all_cve_ids)} unique CVEs")
@@ -128,18 +241,7 @@ def main():
     metadata, fetched = ensure_metadata(all_cve_ids, CACHE_PATH, CVELIST_SYNC_PATH)
     print(f"  read {fetched} record(s), {len(metadata)} cached total")
 
-    # EPSS only changes once/day (FIRST.org publishes ~13:30 UTC) -- only
-    # re-download the bulk CSV on the workflow's dedicated daily schedule
-    # (REFRESH_EPSS=true, 14:30 UTC); every other run just reuses whatever
-    # was cached last, since re-fetching hourly would gain nothing.
-    if os.environ.get("REFRESH_EPSS") == "true":
-        print("Refreshing EPSS scores + trend from FIRST.org (current + 1d/7d/30d)...")
-        epss_data = fetch_epss.fetch_with_trends(all_cve_ids)
-        fetch_epss.save_cache(EPSS_CACHE_PATH, epss_data)
-        print(f"  refreshed {len(epss_data)} CVEs")
-    else:
-        epss_data = fetch_epss.load_cache(EPSS_CACHE_PATH)
-        print(f"Using cached EPSS scores ({len(epss_data)} CVEs, not refreshed this run)")
+    epss_data = epss_scores(all_cve_ids, previous_meta, fetched_at, carried_over, generated_at)
 
     rows = []
     for cve_id in all_cve_ids:
@@ -209,11 +311,10 @@ def main():
             **catalog_dates,
         })
 
-    # "Changed recently" marks -- before the previous kevs.json is
-    # overwritten just below.
-    generated_at = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+    # "Changed recently" marks, against the build read at the top of main
+    # (its kevs.json is overwritten just below).
     rules = rules_fingerprint()
-    previous_rows, previous_rules = load_previous_build()
+    previous_rules = previous_meta.get("rules")
     marked = mark_changes(rows, previous_rows, previous_rules == rules, generated_at.date())
     print(f"Trial columns: {marked} value(s) changed since the previous build"
           + ("" if previous_rules == rules else " (rules differ from the previous build's, so nothing is marked)"))
@@ -232,6 +333,12 @@ def main():
             "circl": len(circl),
             "vulncheck": len(vulncheck),
         },
+        # When each source (the four catalogs, and "epss") was last
+        # actually fetched, and the ones this build could not fetch and
+        # shows as they were then (normally none). The viewer says so
+        # under "last updated".
+        "fetched_at": fetched_at,
+        "carried_over": carried_over,
     }
     with open(os.path.join(DOCS_DATA_DIR, "meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta_out, f, indent=1)

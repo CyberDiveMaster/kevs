@@ -40,6 +40,22 @@ header h1 {
   white-space: nowrap;
 }
 
+/* One line per source that could not be fetched for this build (see
+   showCarriedOverSources in app.js). Normally absent. Free to wrap, so a
+   narrow window is never made wider than #status already makes it. */
+.stale-source {
+  font-size: 0.85rem;
+  text-align: right;
+  color: #b85c00;
+  cursor: help;
+}
+
+@media (prefers-color-scheme: dark) {
+  .stale-source {
+    color: #f0a050;
+  }
+}
+
 /* Now lives in the footer (icon form), not the header (text form) --
    see the footer rules further below. */
 
