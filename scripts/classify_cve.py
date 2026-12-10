@@ -377,7 +377,11 @@ _OPENS_FILE = _rx(
     r"(open\w*|view\w*|preview\w*|process\w*|pars\w*|load\w*|extract\w*) (a |an |the )?(specially |maliciously )?(crafted|malicious)"
     r"|crafted (file|document|pdf|image|font|archive|media|video|audio|office|word|excel|rtf|swf|\.\w{2,4} file)"
     r"|malicious (file|document|attachment)|maliciously crafted (file|image|font|document|pdf|video|audio|message|photo)|user[- ]assisted")
-_CLICK_ATTACK = _rx(r"cross[- ]site (scripting|request forgery)|\bxss\b|\bcsrf\b|web script or html|open redirect")
+# Flaws that work through a person's browser, so somebody has to click.
+# The XSS / CSRF words count only when that is what the flaw is (see
+# affected_if): descriptions also mention them in passing.
+_XSS_OR_CSRF = _rx(r"cross[- ]site (scripting|request forgery)|\bxss\b|\bcsrf\b|web script or html")
+_OPEN_REDIRECT = _rx(r"open redirect")
 
 # Software that sits on a person's own machine or phone. Only asked when
 # the CVSS vector says a user has to do something and nothing else says
@@ -471,7 +475,13 @@ def affected_if(title, description, cwes, vector, vendor=None, product=None):
 
     # 5. A web interface: which side?
     http = "Reachable: HTTP(S) (likely)" if web_likely else "Reachable: HTTP(S)"
-    click = _NEEDS_CLICK if (needs_user or _CLICK_ATTACK.search(text)) else ""
+    # Somebody has to click: the CVSS vector says so, or the flaw itself is
+    # an XSS, a CSRF or an open redirect. The words alone are not enough --
+    # a missing authorisation check whose description adds "... lack ACL
+    # and CSRF checks" is exploited by sending the request directly.
+    worded_click = bool(_OPEN_REDIRECT.search(text)) or (
+        bool(_XSS_OR_CSRF.search(text)) and attack_type(title, description, cwes) in ("XSS", "CSRF"))
+    click = _NEEDS_CLICK if (needs_user or worded_click) else ""
     if site:
         return "web_user", f"{http} · user-facing public site ({site}){click}{adjacent}"
     is_device = (bool(_DEVICE.search(named)) and not _NOT_A_DEVICE.search(named)) or bool(_DEVICE_VENDORS.search(maker))

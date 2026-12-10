@@ -89,8 +89,11 @@ VulnCheckの説明文、NVD、ベンダーの告知は使っていない。Affec
     ファイアウォールやVPN装置は、利用者のログイン画面と管理画面の両方を
     持つ。NASは、Web画面が1つで、管理者だけでなく一般の利用者もログインして
     使う( `side not stated (NAS)` と出す)。
-  - XSSやCSRFのように利用者の操作が要るものは、文の末尾に
-    「needs a user click」を付ける。
+  - 利用者の操作が要るものは、文の末尾に「needs a user click」を付ける。
+    付けるのは、CVSSが「利用者の操作が要る」(UIがN以外)と言っているとき
+    と、欠陥そのものがXSS・CSRF(Attack typeがXSSかCSRF)またはopen
+    redirectのとき。説明文がXSSやCSRFに触れているだけ(権限チェックの
+    欠落の説明に「CSRFのチェックも無い」と添えてある、など)では付けない。
   - 説明文に、管理側と利用者のログイン入口の両方が入口として書いてある
     ときは、`management interface or user-facing (login portal)` と出し、
     どちらの絞り込みにも出す。説明文に貼られた参考リンクのURLは、Webか
