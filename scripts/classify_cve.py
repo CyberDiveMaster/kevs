@@ -64,7 +64,12 @@ ATTACK_TYPE_RULES = [
      r"|access control|gain (administrative |admin |unauthorized |full )access|forge\w* (a |an )?(session|cookie|token)"
      r"|password reset|account takeover|take over (any |arbitrary |an )?(user )?accounts?|log ?in as (any|an arbitrary|another|admin)"
      r"|without (proper )?authorization|unauthenticated (admin|administrative) access|authentication is not required"
-     r"|create (an? )?(new )?(admin|administrat\w+|arbitrary|rogue) (user|account)"),
+     r"|create (an? )?(new )?(admin|administrat\w+|arbitrary|rogue) (user|account)"
+     # A certificate is how the other end proves who it is: getting past
+     # its validation is getting past authentication (CWE-295 sits under
+     # CWE-287, Improper Authentication). A signature on data is another
+     # matter, and stays with Security feature bypass below.
+     r"|bypass\w* (the |of |a )?certificate (validation|verification|checks?)|certificate (validation|verification) bypass"),
     ("File write / upload",
      r"arbitrary file upload|upload\w* (of )?(arbitrary|malicious|dangerous|unrestricted|any) files?|(unrestricted|insecure) (file )?upload"
      r"|(over)?writ\w+ (to )?(arbitrary|any) files?|arbitrary file (write|creation|deletion|overwrite|delete)"
@@ -82,7 +87,7 @@ ATTACK_TYPE_RULES = [
      r"|retriev\w+ (the |arbitrary |sensitive )|credentials? (in|to) (plain|clear)|enumerate"),
     ("Security feature bypass",
      r"security feature bypass|bypass\w* (a |the |of |certain |intended )?(security|protection|restrictions?|sandbox|same[- ]origin|secure boot"
-     r"|mark of the web|smartscreen|signature|certificate|validation|verification|filter|captcha)|captcha bypass"),
+     r"|mark of the web|smartscreen|signature|validation|verification|filter|captcha)|captcha bypass"),
     ("Spoofing", r"spoof"),
     # A crash the description itself calls exploitable is worse than an outage.
     ("Memory corruption", r"exploitable (crash|memory corruption)|exploit heap corruption"),
@@ -98,8 +103,8 @@ ATTACK_TYPE_RULES = [(label, re.compile(pattern, re.I)) for label, pattern in AT
 # whose description goes on to say "to cause a denial of service" is a
 # denial of service.
 FLAW_NAME_RULES = [
-    ("Security feature bypass",
-     r"(improper|insufficient|missing) (signature|certificate) (verification|validation)|protection mechanism"),
+    ("Auth bypass", r"(improper|insufficient|missing|incorrect) certificate (\w+ )?(verification|validation)"),
+    ("Security feature bypass", r"(improper|insufficient|missing) signature (verification|validation)|protection mechanism"),
     ("Memory corruption",
      r"memory corruption|buffer overflow|use[- ]after[- ]free|out-of-bounds (write|access)|heap[- ]based|stack[- ]based|type confusion"
      r"|integer (overflow|underflow)|double free|buffer copy|untrusted pointer|corrupt\w* memory|race condition|out-of-bounds"),
@@ -123,12 +128,12 @@ for _label, _ids in {
     "SSRF": "918",
     "Path traversal": "22 23 35 36",
     "Information disclosure": "200 201 203 209 359 497 532 538 125 126 908 611",
-    "Auth bypass": "287 288 290 294 303 304 305 306 307 259 798 1390 284 285 862 863 639 425 732 276 264 384 613 640",
+    "Auth bypass": "287 288 290 294 295 296 297 299 303 304 305 306 307 259 798 1390 284 285 862 863 639 425 732 276 264 384 613 640",
     "Privilege escalation": "269 250 266 268 274 59 427 426",
     "File write / upload": "434 73",
     "Denial of service": "400 770 835 674 476 404 617 401 772",
     "Memory corruption": "119 120 121 122 787 416 415 843 190 191 824 788 129 131 680 822 823 825 362",
-    "Security feature bypass": "693 347 345 346 295 353",
+    "Security feature bypass": "693 347 345 346 353",
 }.items():
     for _id in _ids.split():
         CWE_ATTACK_TYPE["CWE-" + _id] = _label
