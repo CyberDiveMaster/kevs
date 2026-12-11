@@ -77026,6 +77026,36 @@
   "description": "The FunnelKit \u2013 Funnel Builder for WooCommerce Checkout plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'shipping_first_name' parameter in all versions up to, and including, 3.16.0.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.",
   "title": "FunnelKit <= 3.16.0.5 - Unauthenticated Stored Cross-Site Scripting via Order Fields (shipping/billing)"
  },
+ "CVE-2026-100284": {
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
+  "cna_product": "My Cloud OS 3; My Cloud OS 5",
+  "cna_vendor": "Western Digital",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-78"
+  ],
+  "date_published": "2026-12-10T17:05:06.668Z",
+  "date_updated": "2026-12-10T17:05:06.668Z",
+  "description": "Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi) of Western Digital My Cloud OS 3 firmware allow a remote, unauthenticated attacker to execute arbitrary commands with root privileges through crafted HTTP requests to the uid parameter of the cgi_SNMPv3_delete_one_record and cgi_get_SNMPv3_one_record commands, the ip parameter of the cgi_set_SNMP_v2 command, and the data parameter of the cgi_SNMPv3_modify_one_record and cgi_set_SNMPv3_one_record commands. My Cloud OS 3 is no longer supported.",
+  "title": "Unauthenticated OS command injection in snmp_mgr.cgi in Western Digital My Cloud OS 3"
+ },
+ "CVE-2026-100285": {
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
+  "cna_product": "My Cloud OS 3; My Cloud OS 5",
+  "cna_vendor": "Western Digital",
+  "cvss_score": 8.6,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-78"
+  ],
+  "date_published": "2026-12-10T17:06:42.601Z",
+  "date_updated": "2026-12-10T20:18:42.918Z",
+  "description": "Multiple OS command injection vulnerabilities in the USB backup page (/web/backups/usb_backup.php) of the Western Digital My Cloud OS 3 web interface allow a remote attacker with administrator access to execute arbitrary commands with root privileges through crafted HTTP POST requests to the taskname parameter of the create, modify, del, stop_jobs, go_jobs and go_restore actions, the category, backup_type and auto_start parameters of the create and modify actions, the old_taskname parameter of the modify action, and the restore_source parameter of the go_restore action. Where a separate authentication bypass is present, an unauthenticated attacker can exploit these vulnerabilities. My Cloud OS 3 is no longer supported.",
+  "title": "Authenticated OS command injection in usb_backup.php in Western Digital My Cloud OS 3"
+ },
  "CVE-2026-100382": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Mediawiki - ExternalData Extension",
@@ -77528,6 +77558,21 @@
   "date_updated": "2026-10-06T13:25:02.411Z",
   "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.652_B20230116. The impacted element is the function firmware_check of the file /cgi-bin/cstecgi.cgi of the component UploadFirmwareFile Handler. Such manipulation of the argument file_name leads to os command injection. The attack may be performed from remote.",
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
+ },
+ "CVE-2026-105519": {
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
+  "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
+  "cna_vendor": "Microsoft",
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-41"
+  ],
+  "date_published": "2026-12-10T19:17:29.320Z",
+  "date_updated": "2026-12-10T21:27:18.181Z",
+  "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+  "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
  },
  "CVE-2026-105740": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -80013,6 +80058,22 @@
   "description": "The URL Shortify plugin for WordPress is vulnerable to Open Redirect in all versions up to, and including, 1.12.1 due to insufficient validation on the 'redirect_to' parameter in the promotional dismissal handler. This makes it possible for unauthenticated attackers to redirect users to potentially malicious sites via a crafted link.",
   "title": "URL Shortify <= 1.12.1 - Unauthenticated Open Redirect via 'redirect_to' Parameter"
  },
+ "CVE-2026-128090": {
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
+  "cna_product": "PHP",
+  "cna_vendor": "PHP Group",
+  "cvss_score": 7.7,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-347",
+   "CWE-757"
+  ],
+  "date_published": "2026-11-19T14:42:56.007Z",
+  "date_updated": "2026-11-20T04:56:40.899Z",
+  "description": "PHAR OpenSSL signature bypass via algorithm downgrade. The Phar extension selects the signature verification method from the signature type stored in the archive, and only the OpenSSL types consult the separate .pubkey file holding the trusted public key. An attacker who can modify an OpenSSL-signed Phar archive, but not its public key file, can switch the signature type to a keyless hash such as SHA-256 with a recomputed digest, so the altered archive passes verification even with phar.require_hash enabled. An application that loads the archive may then execute attacker-controlled PHP code. Native, tar-based and zip-based phars are affected. This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.",
+  "title": "PHAR OpenSSL signature bypass via algorithm downgrade"
+ },
  "CVE-2026-1281": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Endpoint Manager Mobile",
@@ -80999,7 +81060,7 @@
   "title": "ARTEX 0.4.0 before 0.7.1 Credential Leak via Recording Proxy Keep-Alive Reuse"
  },
  "CVE-2026-139934": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
   "cna_product": "Azure API Management (APIM)",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -81009,7 +81070,7 @@
    "CWE-863"
   ],
   "date_published": "2026-12-03T23:20:54.796Z",
-  "date_updated": "2026-12-08T20:42:49.949Z",
+  "date_updated": "2026-12-10T21:27:31.377Z",
   "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
   "title": "Azure API Management Elevation of Privilege Vulnerability"
  },
@@ -81166,7 +81227,7 @@
   "title": "FireBox <= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover"
  },
  "CVE-2026-142748": {
-  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
   "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -81176,7 +81237,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-08T17:59:34.908Z",
-  "date_updated": "2026-12-10T14:02:55.050Z",
+  "date_updated": "2026-12-10T21:34:25.399Z",
   "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
   "title": ".NET Framework Remote Code Execution Vulnerability"
  },
@@ -81211,7 +81272,7 @@
   "title": "YITH WooCommerce Waitlist Premium <= 3.35.0 - Authenticated (Subscriber+) Privilege Escalation to Admin via wp_ajax_yith_wcwtl_add_user"
  },
  "CVE-2026-144435": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
   "cna_product": "F5 AI Guardrails and Red Team",
   "cna_vendor": "F5",
   "cvss_score": 8.5,
@@ -81221,8 +81282,8 @@
    "CWE-918"
   ],
   "date_published": "2026-12-09T15:39:25.803Z",
-  "date_updated": "2026-12-10T04:57:00.537Z",
-  "description": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
+  "date_updated": "2026-12-10T18:05:08.801Z",
+  "description": "Description: An authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
   "title": "F5 AI Guardrails and Red Team Vulnerability"
  },
  "CVE-2026-145671": {
@@ -81271,7 +81332,7 @@
   "title": "BerriAI LiteLLM before 1.88.6 File Read and RCE via /utils/transform_request"
  },
  "CVE-2026-145693": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
   "cna_product": "Microsoft Exchange Server Subscription Edition RTM",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.3,
@@ -81281,12 +81342,12 @@
    "CWE-79"
   ],
   "date_published": "2026-12-07T18:51:33.669Z",
-  "date_updated": "2026-12-08T20:42:59.358Z",
+  "date_updated": "2026-12-10T21:27:41.037Z",
   "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
  "CVE-2026-145705": {
-  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
   "cna_product": "Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.5,
@@ -81296,7 +81357,7 @@
    "CWE-125"
   ],
   "date_published": "2026-12-08T17:52:34.031Z",
-  "date_updated": "2026-12-08T20:42:34.787Z",
+  "date_updated": "2026-12-10T21:27:16.873Z",
   "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
   "title": "HTTP.sys Information Disclosure Vulnerability"
  },
@@ -85137,7 +85198,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85423,7 +85484,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85573,7 +85634,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-10T17:35:04.775660+00:00",
+  "checked_at": "2026-12-11T02:43:14.371608+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
