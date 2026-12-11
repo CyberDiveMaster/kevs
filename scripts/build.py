@@ -156,37 +156,46 @@ def fetch_catalogs(previous_rows, previous_meta, now):
 
 
 def epss_scores(cve_ids, previous_meta, fetched_at, carried_over, now):
-    """EPSS scores for the rows. Adds to fetched_at / carried_over the same
-    way fetch_catalogs does for a catalog.
+    """(EPSS scores for the rows, the day FIRST scored them for). Adds to
+    fetched_at / carried_over the same way fetch_catalogs does for a
+    catalog.
 
-    EPSS only changes once a day (FIRST.org publishes ~13:30 UTC), so the
-    bulk CSV is only downloaded on the workflow's dedicated daily schedule
-    and on manual runs (REFRESH_EPSS=true); every other run reuses what
-    was cached last. A download that fails keeps the cached scores instead
-    of stopping the build, and every run after it tries again until one
-    gets through -- not only tomorrow's."""
-    overdue = "epss" in (previous_meta.get("carried_over") or [])
-    if os.environ.get("REFRESH_EPSS") != "true" and not overdue:
-        epss_data = fetch_epss.load_cache(EPSS_CACHE_PATH)
-        print(f"Using cached EPSS scores ({len(epss_data)} CVEs, not refreshed this run)")
-        return epss_data
-    print("Refreshing EPSS scores + trend from FIRST.org (current + 1d/7d/30d)"
-          + (" -- the last refresh failed" if overdue else "") + "...")
+    FIRST.org publishes one file a day (~13:30 UTC). Every run downloads
+    it and reads its score date. When that is the day the cache was built
+    from, the cache is used as it is. When it is newer -- or the file
+    scores a CVE the cache has nothing for, such as one listed since --
+    the scores and their trend are worked out again, so a new day's scores
+    show up with the first run after FIRST publishes them. (Until
+    2026-12-11 only a dedicated daily schedule and manual runs looked; see
+    fetch_epss.py.)
+
+    A download that fails keeps the cached scores instead of stopping the
+    build, and the next run looks again."""
+    cached = fetch_epss.load_cache(EPSS_CACHE_PATH)
+    cached_date = previous_meta.get("epss_score_date")
+    print("Checking EPSS scores at FIRST.org...")
     try:
-        epss_data = fetch_epss.fetch_with_trends(cve_ids)
-        if not epss_data:
+        score_date, current = fetch_epss.fetch_current(cve_ids)
+        if not current:
             raise RuntimeError("the EPSS file had none of these CVEs")
+        not_cached = sum(1 for cve_id in current if cve_id not in cached)
+        if score_date is not None and score_date == cached_date and not not_cached:
+            fetched_at["epss"] = now.isoformat()
+            print(f"  still the scores of {score_date}: using the {len(cached)} cached")
+            return cached, cached_date
+        print(f"  scores of {score_date} (cached: {cached_date}), {not_cached} CVE(s) not in the cache: "
+              "working out the trend (1d/7d/30d before)...")
+        epss_data = fetch_epss.add_trends(current, score_date)
     except Exception as exc:  # noqa: BLE001 -- same as for a catalog
-        epss_data = fetch_epss.load_cache(EPSS_CACHE_PATH)
         carried_over.append("epss")
         print(f"  failed: {type(exc).__name__}: {_error_text(exc)}")
-        print(f"::warning::EPSS could not be refreshed ({type(exc).__name__}); "
-              f"keeping the {len(epss_data)} cached scores")
-        return epss_data
+        print(f"::warning::EPSS could not be fetched ({type(exc).__name__}); "
+              f"keeping the {len(cached)} cached scores" + (f" of {cached_date}" if cached_date else ""))
+        return cached, cached_date
     fetch_epss.save_cache(EPSS_CACHE_PATH, epss_data)
     fetched_at["epss"] = now.isoformat()
     print(f"  refreshed {len(epss_data)} CVEs")
-    return epss_data
+    return epss_data, score_date
 
 
 def mark_changes(rows, previous_rows, same_rules, today):
@@ -241,7 +250,7 @@ def main():
     metadata, fetched = ensure_metadata(all_cve_ids, CACHE_PATH, CVELIST_SYNC_PATH)
     print(f"  read {fetched} record(s), {len(metadata)} cached total")
 
-    epss_data = epss_scores(all_cve_ids, previous_meta, fetched_at, carried_over, generated_at)
+    epss_data, epss_score_date = epss_scores(all_cve_ids, previous_meta, fetched_at, carried_over, generated_at)
 
     rows = []
     for cve_id in all_cve_ids:
@@ -339,6 +348,10 @@ def main():
         # under "last updated".
         "fetched_at": fetched_at,
         "carried_over": carried_over,
+        # The day FIRST scored the EPSS values shown for. The next build
+        # compares it with FIRST's current file to tell whether there is
+        # anything newer to work out.
+        "epss_score_date": epss_score_date,
     }
     with open(os.path.join(DOCS_DATA_DIR, "meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta_out, f, indent=1)

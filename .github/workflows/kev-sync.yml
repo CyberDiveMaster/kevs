@@ -6,10 +6,14 @@ on:
     # (05:00 / 15:00 US Central) update cadence, and frequent enough to
     # capture VulnCheck's early-warning listings same-day.
     - cron: "0 */3 * * *"
-    # EPSS-refresh run -- 14:30 UTC, an hour after FIRST.org's own daily
-    # publish (~13:30 UTC). EPSS only changes once/day, so this is the
-    # only trigger that re-downloads it (see REFRESH_EPSS below); the
-    # rest of the build still runs same as any other scheduled trigger.
+    # One more run a day -- 14:30 UTC, an hour after FIRST.org publishes
+    # the day's EPSS scores (~13:30 UTC). Until 2026-12-11 this was the
+    # only scheduled run that re-downloaded EPSS, and GitHub started it
+    # 2 to 22 hours late. Now every run checks FIRST's file and takes the
+    # new scores when there are any (see epss_scores in scripts/build.py),
+    # so this is an ordinary run. It is kept because scheduled runs are
+    # often skipped: it was 12 of the 41 that ran in the two weeks to
+    # 2026-12-11.
     - cron: "30 14 * * *"
   workflow_dispatch: {}
 
@@ -60,9 +64,6 @@ jobs:
       - name: Build KEV dataset
         env:
           VULNCHECK_API_KEY: ${{ secrets.VULNCHECK_API_KEY }}
-          # True on the dedicated 14:30 UTC daily schedule, or any manual
-          # run (so a manual trigger can also force a fresh EPSS pull).
-          REFRESH_EPSS: ${{ github.event.schedule == '30 14 * * *' || github.event_name == 'workflow_dispatch' }}
         run: python scripts/build.py
 
       - name: Commit and push if changed
