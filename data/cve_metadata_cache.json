@@ -81162,7 +81162,7 @@
   "title": "Frangoteam FUXA Recipes API index.js authorization"
  },
  "CVE-2026-140097": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-12T07:10:27.834563+00:00",
   "cna_product": "vite; vite-plus",
   "cna_vendor": "vitejs",
   "cvss_score": 9.1,
@@ -81172,7 +81172,7 @@
    "CWE-116"
   ],
   "date_published": "2026-11-30T22:25:25.829Z",
-  "date_updated": "2026-12-11T21:03:17.670Z",
+  "date_updated": "2026-12-12T04:55:16.003Z",
   "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
   "title": "Vite: Remote code execution using `__vite-browser-external` virtual module"
  },
@@ -81523,7 +81523,7 @@
   "title": "Nuxt 3.0.0 before 4.7.0 Route Rules Bypass via Repeated or Encoded Slashes"
  },
  "CVE-2026-147680": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-12T07:10:27.834563+00:00",
   "cna_product": "litellm",
   "cna_vendor": "BerriAI",
   "cvss_score": 8.9,
@@ -81568,17 +81568,19 @@
   "title": "LiteLLM before 1.84.0 Credential Exposure via Spend Logs Header Storage"
  },
  "CVE-2026-148824": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_vector": null,
-  "cvss_version": null,
-  "cwes": null,
-  "date_published": null,
-  "date_updated": null,
-  "description": null,
-  "title": null
+  "checked_at": "2026-12-12T07:10:27.834563+00:00",
+  "cna_product": "AliNext \u2013 AliExpress Dropshipping Plugin for WooCommerce",
+  "cna_vendor": "ali2woo",
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-98"
+  ],
+  "date_published": "2026-12-12T03:26:49.200Z",
+  "date_updated": "2026-12-12T03:26:49.200Z",
+  "description": "The AliNext \u2013 AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. The vulnerable core/info endpoint is reachable without authentication because the dispatcher is registered on the public template_redirect hook and the core controller is enabled by default on all installations, requiring no special configuration to exploit.",
+  "title": "AliNext <= 3.7.6 - Unauthenticated Local File Inclusion via 'controller' Parameter"
  },
  "CVE-2026-14894": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
