@@ -77631,7 +77631,7 @@
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
  },
  "CVE-2026-105519": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-12T17:37:53.378706+00:00",
   "cna_product": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -77641,7 +77641,7 @@
    "CWE-41"
   ],
   "date_published": "2026-12-10T19:17:29.320Z",
-  "date_updated": "2026-12-11T20:51:03.427Z",
+  "date_updated": "2026-12-12T17:16:32.875Z",
   "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
  },
@@ -80782,6 +80782,22 @@
   "date_updated": "2026-11-25T15:05:31.004Z",
   "description": "Webmin through 2.670 contains an authentication bypass vulnerability in password_change.cgi that allows unauthenticated attackers to change passwords for accounts with empty stored hashes. When passwd_mode is 2, attackers can POST user, old, new1 and new2 with any old value to set a known password and gain access.",
   "title": "Webmin through 2.670 Authentication Bypass via password_change.cgi"
+ },
+ "CVE-2026-134882": {
+  "checked_at": "2026-12-12T17:37:53.378706+00:00",
+  "cna_product": "A7100RU",
+  "cna_vendor": "TOTOLINK",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-78",
+   "CWE-77"
+  ],
+  "date_published": "2026-11-23T08:30:19.060Z",
+  "date_updated": "2026-11-28T02:45:53.599Z",
+  "description": "A weakness has been identified in TOTOLINK A7100RU 7.4cu.2313_B20191024. This issue affects the function exportOvpn of the file /cgi-bin/cstecgi.cgi of the component CGI Handler. This manipulation of the argument Username causes os command injection. The attack is possible to be carried out remotely.",
+  "title": "TOTOLINK A7100RU CGI cstecgi.cgi exportOvpn os command injection"
  },
  "CVE-2026-1357": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -85374,7 +85390,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-12T17:37:53.378706+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85660,7 +85676,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-12T17:37:53.378706+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85810,7 +85826,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-12T17:37:53.378706+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
