@@ -77631,7 +77631,7 @@
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
  },
  "CVE-2026-105519": {
-  "checked_at": "2026-12-12T17:37:53.378706+00:00",
+  "checked_at": "2026-12-13T05:41:14.231179+00:00",
   "cna_product": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -81598,6 +81598,21 @@
   "description": "The AliNext \u2013 AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. The vulnerable core/info endpoint is reachable without authentication because the dispatcher is registered on the public template_redirect hook and the core controller is enabled by default on all installations, requiring no special configuration to exploit.",
   "title": "AliNext <= 3.7.6 - Unauthenticated Local File Inclusion via 'controller' Parameter"
  },
+ "CVE-2026-148857": {
+  "checked_at": "2026-12-13T05:41:14.231179+00:00",
+  "cna_product": "openemr",
+  "cna_vendor": "openemr",
+  "cvss_score": 7.1,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-12-09T17:16:47.832Z",
+  "date_updated": "2026-12-09T21:26:39.415Z",
+  "description": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in multi_patients_finder_ajax.php and multi_patients_finder.php that lets authenticated low-privilege users access patient data. Attackers lacking the patients/demo ACL can enumerate the full roster via by-name or by-id searches, then retrieve each patient's SSN, DOB, and phone via patient-by-id.",
+  "title": "OpenEMR before 8.6.0 Missing Authorization via multi_patients_finder_ajax.php"
+ },
  "CVE-2026-14894": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Super Forms \u2013 Drag & Drop Form Builder",
@@ -85390,7 +85405,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-12T17:37:53.378706+00:00",
+  "checked_at": "2026-12-13T05:41:14.231179+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85676,7 +85691,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-12T17:37:53.378706+00:00",
+  "checked_at": "2026-12-13T05:41:14.231179+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85826,7 +85841,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-12T17:37:53.378706+00:00",
+  "checked_at": "2026-12-13T05:41:14.231179+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
