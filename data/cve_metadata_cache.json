@@ -73635,6 +73635,21 @@
   "description": "Successful exploitation of the vulnerability could allow an unauthenticated attacker to upload arbitrary files to any location on the mail server, potentially enabling remote code execution.",
   "title": "Upload Arbitrary Files"
  },
+ "CVE-2025-52718": {
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "cna_product": "Alone",
+  "cna_vendor": "Beplusthemes",
+  "cvss_score": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-94"
+  ],
+  "date_published": "2025-07-04T11:17:56.975Z",
+  "date_updated": "2026-04-28T16:13:17.420Z",
+  "description": "Improper Control of Generation of Code ('Code Injection') vulnerability in Beplusthemes Alone alone allows Remote Code Inclusion.This issue affects Alone: from n/a through <= 7.8.2.",
+  "title": "WordPress Alone theme <= 7.8.2 - Arbitrary Code Execution Vulnerability"
+ },
  "CVE-2025-52834": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Homey",
@@ -77113,7 +77128,7 @@
   "title": "FunnelKit <= 3.16.0.5 - Unauthenticated Stored Cross-Site Scripting via Order Fields (shipping/billing)"
  },
  "CVE-2026-100284": {
-  "checked_at": "2026-12-11T02:43:14.371608+00:00",
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
   "cna_product": "My Cloud OS 3; My Cloud OS 5",
   "cna_vendor": "Western Digital",
   "cvss_score": 9.3,
@@ -77123,12 +77138,12 @@
    "CWE-78"
   ],
   "date_published": "2026-12-10T17:05:06.668Z",
-  "date_updated": "2026-12-10T17:05:06.668Z",
+  "date_updated": "2026-12-14T17:03:37.597Z",
   "description": "Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi) of Western Digital My Cloud OS 3 firmware allow a remote, unauthenticated attacker to execute arbitrary commands with root privileges through crafted HTTP requests to the uid parameter of the cgi_SNMPv3_delete_one_record and cgi_get_SNMPv3_one_record commands, the ip parameter of the cgi_set_SNMP_v2 command, and the data parameter of the cgi_SNMPv3_modify_one_record and cgi_set_SNMPv3_one_record commands. My Cloud OS 3 is no longer supported.",
   "title": "Unauthenticated OS command injection in snmp_mgr.cgi in Western Digital My Cloud OS 3"
  },
  "CVE-2026-100285": {
-  "checked_at": "2026-12-11T02:43:14.371608+00:00",
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
   "cna_product": "My Cloud OS 3; My Cloud OS 5",
   "cna_vendor": "Western Digital",
   "cvss_score": 8.6,
@@ -77138,7 +77153,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-10T17:06:42.601Z",
-  "date_updated": "2026-12-10T20:18:42.918Z",
+  "date_updated": "2026-12-14T17:04:39.030Z",
   "description": "Multiple OS command injection vulnerabilities in the USB backup page (/web/backups/usb_backup.php) of the Western Digital My Cloud OS 3 web interface allow a remote attacker with administrator access to execute arbitrary commands with root privileges through crafted HTTP POST requests to the taskname parameter of the create, modify, del, stop_jobs, go_jobs and go_restore actions, the category, backup_type and auto_start parameters of the create and modify actions, the old_taskname parameter of the modify action, and the restore_source parameter of the go_restore action. Where a separate authentication bypass is present, an unauthenticated attacker can exploit these vulnerabilities. My Cloud OS 3 is no longer supported.",
   "title": "Authenticated OS command injection in usb_backup.php in Western Digital My Cloud OS 3"
  },
@@ -77171,6 +77186,21 @@
   "date_updated": "2026-11-10T15:44:05.956Z",
   "description": "The Ultra Addons for Contact Form 7 plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 3.5.54 via the uacf7_wpcf7_mail_components function. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information. Exploitation requires the PDF Generator addon to be active and an administrator-configured PDF body template to be enabled for the targeted contact form.",
   "title": "Ultra Addons for Contact Form 7 <= 3.5.54 - Unauthenticated Arbitrary File Read via CF7 Field Value in mPDF WriteHTML SVG Parser"
+ },
+ "CVE-2026-100721": {
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "cna_product": "vm2",
+  "cna_vendor": "patriksimek",
+  "cvss_score": 9.5,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-863"
+  ],
+  "date_published": "2026-09-27T01:28:28.596Z",
+  "date_updated": "2026-09-28T16:51:10.611Z",
+  "description": "vm2 before 3.12.2 contains an authorization bypass in the NodeVM external-module resolver. When an embedder configures `require.external` with a custom resolver (and `context: 'host'`), `LegacyResolver.customResolve` in lib/resolver-compat.js records the resolved module directory in `this.externals` as `new RegExp('^' + escapeRegExp(resolvedPath))`, without requiring a path separator or end-of-string boundary. Untrusted guest code can therefore require the allowlisted module (e.g. `foo`) and then require the absolute path of a non-allowlisted sibling whose path merely shares the resolved prefix (e.g. `.../node_modules/foo2/index.js`); the sibling passes `isPathAllowedForModule` and is loaded through `hostRequire`, so its top-level code runs in the host process before the exports are wrapped with `vm.readonly`, resulting in a sandbox escape and arbitrary code execution in the host context.",
+  "title": "vm2 before 3.12.2 Authorization Bypass via Custom Resolver"
  },
  "CVE-2026-101767": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -78582,6 +78612,21 @@
   "date_updated": "2026-11-06T19:39:07.902Z",
   "description": "Incorrect authorization in the certificate-name matching of trapperkeeper-authorization, as used by Puppet Server, in the affected products, allows a client that holds a CA-signed certificate whose name extends or shortens an authorized hostname to be authorized as that host. This enables impersonation of other nodes and, in Puppet Enterprise, access to certificate-authority administration and remote command execution on managed nodes. Exploitation requires a certificate with a colliding name, which the certificate authority issues by approval or autosign.",
   "title": "Certificate Name Authorization Bypass"
+ },
+ "CVE-2026-115809": {
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "cna_product": "LuckyWP Table of Contents",
+  "cna_vendor": "theluckywp",
+  "cvss_score": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-12-10T06:41:16.162Z",
+  "date_updated": "2026-12-10T13:59:02.379Z",
+  "description": "The LuckyWP Table of Contents plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.1.14 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. WordPress's comment-content kses allowlist strips disallowed HTML tags but preserves HTML comments verbatim, meaning the forged marker survives storage in comment_content unchanged and is later decoded by the plugin's priority-9999 the_content filter without any subsequent sanitization pass.",
+  "title": "LuckyWP Table of Contents <= 2.1.14 - Unauthenticated Stored Cross-Site Scripting via Forged lwptocEncodedToc HTML Comment in Comment Content"
  },
  "CVE-2026-115886": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -80693,6 +80738,21 @@
   "description": "The webtoffee-cookie-consent WordPress plugin before 3.5.3 does not perform authorization checks on several of its REST API routes, allowing unauthenticated attackers to export and delete stored visitor consent records, create posts, and modify the webtoffee-cookie-consent WordPress plugin before 3.5.3's licensing state.",
   "title": "WebToffee Cookie Consent < 3.5.3 - Consent Log Disclosure/Deletion, Page Creation & License Deactivation via Unprotected REST Routes"
  },
+ "CVE-2026-133966": {
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "cna_product": "Elessi - WooCommerce AJAX WordPress Theme - RTL support",
+  "cna_vendor": "NasaTheme",
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-434"
+  ],
+  "date_published": "2026-12-10T17:31:28.819Z",
+  "date_updated": "2026-12-10T20:18:29.324Z",
+  "description": "The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.6.4.2 via the 'ns_image_upload' parameter parameter. This is due to the 'elessi_check_ico_ext' filter reclassifying any filename containing the substring '.ico' as a valid image, so files with executable extensions pass validation in the review upload handler. This makes it possible for unauthenticated attackers to execute code on the server. This is only exploitable when the theme's 'Support Upload ICO medias' option is enabled, which is off by default.",
+  "title": "Elessi - WooCommerce AJAX WordPress Theme - RTL support <= 6.6.4.2 - Unauthenticated Arbitrary File Upload via 'ns_image_upload' File Upload"
+ },
  "CVE-2026-133968": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "MONAI Label",
@@ -81101,6 +81161,21 @@
   "description": "A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENA_notify_init of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing a manipulation of the argument uri results in os command injection. It is possible to initiate the attack remotely. The exploit is now public and may be used.",
   "title": "TRENDnet TEW-751DR UPnP Event gena.php GENA_notify_init os command injection"
  },
+ "CVE-2026-138125": {
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "cna_product": "LuckyWP Table of Contents",
+  "cna_vendor": "LuckyWP",
+  "cvss_score": 7.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-12-05T12:09:11.766Z",
+  "date_updated": "2026-12-14T14:47:15.166Z",
+  "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in LuckyWP LuckyWP Table of Contents luckywp-table-of-contents allows Stored XSS.This issue affects LuckyWP Table of Contents: from n/a before 2.1.15.",
+  "title": "WordPress LuckyWP Table of Contents plugin < 2.1.15 - Cross Site Scripting (XSS) vulnerability"
+ },
  "CVE-2026-138294": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "gpac",
@@ -81115,6 +81190,22 @@
   "date_updated": "2026-11-30T17:33:09.027Z",
   "description": "GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs root by sending unnormalized request paths. Attackers can send GET or HEAD requests containing ../ or %2e%2e%2f sequences to read configuration files, TLS private keys, or credentials readable by the gpac process.",
   "title": "GPAC before 26.07.0 Path Traversal via httpout Server Filter"
+ },
+ "CVE-2026-138438": {
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "cna_product": "RackTables",
+  "cna_vendor": "n/a",
+  "cvss_score": 6.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:A",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-94",
+   "CWE-74"
+  ],
+  "date_published": "2026-11-30T16:15:19.841Z",
+  "date_updated": "2026-12-14T09:21:21.057Z",
+  "description": "A weakness has been identified in RackTables up to 0.22.0. This vulnerability affects the function init_config of the file wwwroot/inc/install.php of the component Installer. This manipulation of the argument mysql_username causes code injection. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "title": "RackTables Installer install.php init_config code injection"
  },
  "CVE-2026-138452": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -81177,7 +81268,7 @@
   "title": "ARTEX 0.4.0 before 0.7.1 Credential Leak via Recording Proxy Keep-Alive Reuse"
  },
  "CVE-2026-139934": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
   "cna_product": "Azure API Management (APIM)",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -81187,7 +81278,7 @@
    "CWE-863"
   ],
   "date_published": "2026-12-03T23:20:54.796Z",
-  "date_updated": "2026-12-11T20:51:16.653Z",
+  "date_updated": "2026-12-14T14:53:04.624Z",
   "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
   "title": "Azure API Management Elevation of Privilege Vulnerability"
  },
@@ -81208,7 +81299,7 @@
   "title": "Frangoteam FUXA Recipes API index.js authorization"
  },
  "CVE-2026-140097": {
-  "checked_at": "2026-12-12T07:10:27.834563+00:00",
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
   "cna_product": "vite; vite-plus",
   "cna_vendor": "vitejs",
   "cvss_score": 9.1,
@@ -81218,7 +81309,7 @@
    "CWE-116"
   ],
   "date_published": "2026-11-30T22:25:25.829Z",
-  "date_updated": "2026-12-12T04:55:16.003Z",
+  "date_updated": "2026-12-14T13:59:12.274Z",
   "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
   "title": "Vite: Remote code execution using `__vite-browser-external` virtual module"
  },
@@ -81312,6 +81403,21 @@
   "date_updated": "2026-12-02T23:05:41.915Z",
   "description": "A weakness has been identified in Frangoteam FUXA up to 1.3.5. This impacts the function getSanitizedSettings of the file server/api/index.js of the component API Settings Endpoint. This manipulation causes information disclosure. It is possible to initiate the attack remotely. Upgrading to version 1.3.6 will fix this issue. Patch name: 6438ff132f634f2f978c4230a79fd6b14067e5c6. The affected component should be upgraded.",
   "title": "Frangoteam FUXA API Settings Endpoint index.js getSanitizedSettings information disclosure"
+ },
+ "CVE-2026-142150": {
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "cna_product": "CodeIgniter4",
+  "cna_vendor": "codeigniter4",
+  "cvss_score": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-12-02T14:37:50.113Z",
+  "date_updated": "2026-12-05T02:48:02.814Z",
+  "description": "CodeIgniter4 before 4.7.6 contains an SQL injection vulnerability in Query::matchNamedBinds(), which substitutes named :name: bind placeholders across the entire SQL text, including values already escaped into string literals. Remote attackers who can inject a :name: placeholder into a subquery, union, escaped where()/having() string, deleteBatch() condition, or $db->query() fragment while controlling that bind's value can break out of the literal and execute arbitrary SQL.",
+  "title": "CodeIgniter4 before 4.7.6 SQL Injection via Named Bind Placeholders in Query Builder"
  },
  "CVE-2026-142155": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -83494,7 +83600,7 @@
   "title": "WordPress Modular DS plugin <= 2.5.2 - Privilege Escalation vulnerability"
  },
  "CVE-2026-23871": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
   "cna_product": "WhatsApp Business for Android; WhatsApp for Android",
   "cna_vendor": "Facebook",
   "cvss_score": 3.5,
@@ -83504,7 +83610,7 @@
    "CWE-918"
   ],
   "date_published": "2026-11-20T16:03:41.055Z",
-  "date_updated": "2026-12-10T04:55:41.865Z",
+  "date_updated": "2026-12-14T14:37:02.147Z",
   "description": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
   "title": null
  },
@@ -85056,6 +85162,21 @@
   "description": "CtrlPanel is open-source billing software for hosting providers. In versions 1.1.1 and prior, the web-based installer (public/installer/index.php) is vulnerable to unauthenticated Remote Code Execution (RCE) because it performs the install.lock check only after including and executing form handler files, leaving installer endpoints reachable on already-installed instances. The handlers also pass unsanitized user input directly into shell commands, allowing an attacker to submit crafted requests that execute arbitrary commands on the server. The vulnerability stems from two combined weaknesses: (1) premature form handler execution before the lock file gate, and (2) unsafe use of user input in shell command construction. This issue is reported to be actively exploited in the wild. The issue has been fixed in version 1.2.0.",
   "title": "CtrlPanel: Unauthenticated RCE using installer script"
  },
+ "CVE-2026-3424": {
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "cna_product": "kk Star Ratings \u2013 Rate Post & Collect User Feedbacks",
+  "cna_vendor": "properfraction",
+  "cvss_score": 5.3,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-94"
+  ],
+  "date_published": "2026-08-22T11:30:39.524Z",
+  "date_updated": "2026-08-26T17:49:29.945Z",
+  "description": "The The kk Star Ratings \u2013 Rate Post & Collect User Feedbacks plugin for WordPress is vulnerable to arbitrary shortcode execution in all versions up to, and including, 5.4.10.3. This is due to the software allowing users to execute an action that does not properly validate the 'payload' value before running do_shortcode. This makes it possible for unauthenticated attackers to execute arbitrary shortcodes.",
+  "title": "kk Star Ratings <= 5.4.10.3 - Unauthenticated Arbitrary Shortcode Execution via 'payload' Parameter"
+ },
  "CVE-2026-34411": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Appsmith",
@@ -85435,7 +85556,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-14T00:24:48.912843+00:00",
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85721,7 +85842,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-14T00:24:48.912843+00:00",
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85871,7 +85992,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-14T00:24:48.912843+00:00",
+  "checked_at": "2026-12-14T18:19:40.821671+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
