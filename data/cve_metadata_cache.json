@@ -92197,6 +92197,21 @@
   "description": "Unauthenticated Cross Site Scripting (XSS) in WPS Limit Login <= 1.5.9.3 versions.",
   "title": "WordPress WPS Limit Login plugin <= 1.5.9.3 - Cross Site Scripting (XSS) vulnerability"
  },
+ "CVE-2026-93680": {
+  "checked_at": "2026-12-14T05:14:37.410638+00:00",
+  "cna_product": "Langflow OSS",
+  "cna_vendor": "IBM",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-287"
+  ],
+  "date_published": "2026-10-29T15:18:37.766Z",
+  "date_updated": "2026-10-30T17:18:26.502Z",
+  "description": "IBM Langflow OSS 1.0.0 through 1.12.8 could allow a remote attacker to bypass security restrictions due to improper authentication.",
+  "title": "Langflow OSS is affected by multiple vulnerabilities"
+ },
  "CVE-2026-93836": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "WPC Product Bundles for WooCommerce",
