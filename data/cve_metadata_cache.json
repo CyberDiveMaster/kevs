@@ -50242,6 +50242,21 @@
   "description": "Microsoft Outlook Security Feature Bypass Vulnerability",
   "title": "Microsoft Outlook Security Feature Bypass Vulnerability"
  },
+ "CVE-2023-3533": {
+  "checked_at": "2026-12-14T00:24:48.912843+00:00",
+  "cna_product": "Chamilo",
+  "cna_vendor": "Chamilo",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-22"
+  ],
+  "date_published": "2023-11-28T07:06:43.738Z",
+  "date_updated": "2024-08-02T06:55:03.594Z",
+  "description": "Path traversal in file upload functionality in `/main/webservices/additional_webservices.php` in Chamilo LMS <= v1.11.20 allows unauthenticated attackers to perform stored cross-site scripting attacks and obtain remote code execution via arbitrary file write.",
+  "title": "Chamilo LMS Unauthenticated Remote Code Execution via Arbitrary File Write"
+ },
  "CVE-2023-3554": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "GZ Forum Script",
@@ -79934,6 +79949,21 @@
   "description": "The AutomatorWP Pro plugin for WordPress' webhook addon is vulnerable to authorization bypass in all versions up to, and including, 1.4.4. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to reset the password of any WordPress account, including administrators, resulting in full account takeover. This is only exploitable when an administrator has configured an automation pairing a Receive Webhook trigger \u2014 with an 'Is the user ID' field \u2014 to an Update-User action whose User ID field is left blank and whose Password field is mapped to the webhook password tag, which is a documented, supported plugin configuration.",
   "title": "AutomatorWP Pro Webhooks addon <= 1.4.4 - Missing Authorization to Unauthenticated Arbitrary User Password Reset / Account Takeover via Webhook with 'Is the user ID' Field"
  },
+ "CVE-2026-126380": {
+  "checked_at": "2026-12-14T00:24:48.912843+00:00",
+  "cna_product": "Vvveb",
+  "cna_vendor": "givanz",
+  "cvss_score": 9.4,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-434"
+  ],
+  "date_published": "2026-11-13T09:36:01.857Z",
+  "date_updated": "2026-11-13T20:30:48.952Z",
+  "description": "Vvveb before 1.0.9.0 contains a denylist bypass in system/traits/media.php where '.phar' is misconfigured with a leading dot, allowing authenticated administrators to upload .phar PHP files. Attackers can upload a GIF magic-byte polyglot webshell bypassing binary inspection and execute arbitrary OS commands as the web-server user.",
+  "title": "Vvveb before 1.0.9.0 RCE via .phar Extension Denylist Bypass in Media Upload"
+ },
  "CVE-2026-126385": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n8n",
@@ -85405,7 +85435,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-13T05:41:14.231179+00:00",
+  "checked_at": "2026-12-14T00:24:48.912843+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85691,7 +85721,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-13T05:41:14.231179+00:00",
+  "checked_at": "2026-12-14T00:24:48.912843+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85841,7 +85871,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-13T05:41:14.231179+00:00",
+  "checked_at": "2026-12-14T00:24:48.912843+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
