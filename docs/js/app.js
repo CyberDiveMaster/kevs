@@ -278,8 +278,9 @@ function catalogUnionFilter(rowData) {
 
 // Plain link-only column header (no exclude button, unlike
 // catalogTitleFormatter) -- just the title text itself linking out to a
-// reference page.
-function linkTitleFormatter(label, url) {
+// reference page. The link fills the whole title, so the column's hover
+// text (see COLUMN_HELP) has to sit on the link itself to be seen at all.
+function linkTitleFormatter(label, url, help) {
   return function () {
     const link = document.createElement("a");
     link.classList.add("header-link");
@@ -287,7 +288,7 @@ function linkTitleFormatter(label, url) {
     link.target = "_blank";
     link.rel = "noopener";
     link.textContent = label;
-    link.title = `About ${label}`;
+    link.title = help || `About ${label}`;
     link.addEventListener("click", (e) => e.stopPropagation());
     return link;
   };
@@ -530,15 +531,10 @@ function cvssSeverityFilterFunc(headerValue, rowValue) {
 // browser so each can be shown and filtered on its own. Same five
 // columns, hidden by default, as Vulnrichment Viewer.
 //
-// field -> [its key inside the vector, which doubles as the column title;
-// the metric's full name, for the header tooltip]
-const VECTOR_COLUMNS = {
-  cvss_av: ["AV", "Attack Vector"],
-  cvss_ac: ["AC", "Attack Complexity"],
-  cvss_at: ["AT", "Attack Requirements (CVSS v4.0 only)"],
-  cvss_pr: ["PR", "Privileges Required"],
-  cvss_ui: ["UI", "User Interaction"],
-};
+// field -> its key inside the vector, which doubles as the column title.
+// What each one stands for and what its values mean is in HELP_VECTOR,
+// further down.
+const VECTOR_COLUMNS = { cvss_av: "AV", cvss_ac: "AC", cvss_at: "AT", cvss_pr: "PR", cvss_ui: "UI" };
 
 // Value vocabularies are fixed by the CVSS spec. v3.x and v4.0 share
 // AV/AC/PR; UI differs (v3.x has N/R, v4.0 has N/P/A), so its select
@@ -834,9 +830,82 @@ function daysToActiveSorter(a, b, aRow, bRow, column, dir) {
   return av - bv;
 }
 
-const CVSS_VERSION_TOOLTIP =
-  "Shows the highest CVSS version available for that CVE (v4.0 > v3.1 > v3.0 > v2.0), " +
-  "from the CNA record or CISA's ADP enrichment.";
+// --- What each column is, shown when the mouse rests on its name ---
+// Set as native title attributes once the table is built (see tableBuilt
+// below), like every other hover text on this page. "\n" starts a new
+// line in the tooltip.
+//
+// Between the two "shared column help" marks is the wording for the
+// columns Vulnrichment Viewer has too. That page carries the same lines,
+// character for character: change them here, change them there.
+// >>> shared column help
+const HELP_CVE_ID = "The CVE identifier. Links to the CVE record on cve.org.";
+const HELP_DATE_PUBLISHED = "When the CVE record was published on cve.org.";
+const HELP_CVSS_SCORE = "CVSS base score: how severe the flaw is, from 0.0 to 10.0 "
+  + "(Critical 9.0-10.0, High 7.0-8.9, Medium 4.0-6.9, Low 0.1-3.9).\n"
+  + "Shows the highest CVSS version available for the CVE (v4.0 > v3.1 > v3.0 > v2.0). When both the CNA "
+  + "(usually the vendor) and an ADP such as CISA give a score at that version, the CNA's is used.";
+const HELP_VECTOR_SOURCE = "\nFrom the same CVSS vector as CVSS Score.";
+const HELP_VECTOR = {
+  AV: "Attack Vector (CVSS): from where the flaw can be exploited.\n"
+    + "N = Network: remotely, over the network\n"
+    + "A = Adjacent: only from the same local network (same subnet, Wi-Fi, Bluetooth)\n"
+    + "L = Local: from a session on the machine itself, or by getting a user to open a malicious file\n"
+    + "P = Physical: by touching the device" + HELP_VECTOR_SOURCE,
+  AC: "Attack Complexity (CVSS): whether the attack works at will, or needs something more.\n"
+    + "L = Low: no special conditions; the attacker can expect it to work every time\n"
+    + "H = High: depends on conditions the attacker does not control, or on getting past built-in protections"
+    + HELP_VECTOR_SOURCE,
+  AT: "Attack Requirements (CVSS v4.0 only): whether the attack depends on how the vulnerable system happens "
+    + "to be deployed or running.\n"
+    + "N = None: no such condition\n"
+    + "P = Present: needs one, for example winning a race condition or sitting on the network path\n"
+    + "No value when the score is CVSS v3.x or older." + HELP_VECTOR_SOURCE,
+  PR: "Privileges Required (CVSS): the access an attacker must already have before the attack.\n"
+    + "N = None: no account or login\n"
+    + "L = Low: an ordinary user account\n"
+    + "H = High: administrator-level access" + HELP_VECTOR_SOURCE,
+  UI: "User Interaction (CVSS): whether someone other than the attacker has to do something.\n"
+    + "N = None: nobody has to do anything\n"
+    + "R = Required: a user has to take some action (CVSS v3.x)\n"
+    + "P = Passive: a user only has to use the system as usual, such as viewing a page (CVSS v4.0)\n"
+    + "A = Active: a user has to do something specific, such as opening a file or dismissing a warning (CVSS v4.0)"
+    + HELP_VECTOR_SOURCE,
+};
+const HELP_EPSS = "EPSS (Exploit Prediction Scoring System, by FIRST.org): the estimated probability that the CVE "
+  + "will be exploited in the wild in the next 30 days.\n"
+  + "Updated daily. Each value links to FIRST.org's own data for that CVE.";
+const HELP_VENDOR = "The vendor of the affected product. Long values are cut short: rest the mouse on a cell to see all of it.\n"
+  + 'In the filter, | means "or": forti|cisco matches either.';
+const HELP_PRODUCT = "The affected product. Long values are cut short: rest the mouse on a cell to see all of it.\n"
+  + 'In the filter, | means "or": fortios|pan-os matches either.';
+// <<< shared column help
+
+// The two columns worked out on this page. Their cells show the same text
+// on hover (see the columns below). Vulnrichment Viewer has a Days column
+// too, but it counts to a different date (its Active Since), so the
+// wording there differs in exactly that.
+const HELP_FIRST_LISTED = "Earliest date this CVE was added to any catalog still included in the table -- "
+  + "excluding a catalog via its x button recalculates this";
+const HELP_DAYS = "Days from Date Published to First Listed -- how quickly this CVE was flagged as exploited after "
+  + "being published. Negative means a catalog listed it before cve.org's own publish date.";
+
+// field -> hover text of the column's name. The four catalog columns are
+// not in here: their names are links with a hover text of their own (see
+// catalogTitleFormatter).
+const COLUMN_HELP = {
+  cve_id: HELP_CVE_ID,
+  date_published: HELP_DATE_PUBLISHED,
+  active_since: HELP_FIRST_LISTED,
+  days_to_active: HELP_DAYS,
+  cvss_score: HELP_CVSS_SCORE,
+  ...Object.fromEntries(Object.entries(VECTOR_COLUMNS).map(([field, key]) => [field, HELP_VECTOR[key]])),
+  epss: HELP_EPSS,
+  vendor: HELP_VENDOR,
+  product: HELP_PRODUCT,
+  attack_type: ATTACK_TYPE_TOOLTIP, // trial columns
+  affected_if: AFFECTED_IF_TOOLTIP,
+};
 
 // --- Shareable-link state (filters/sort/excluded catalogs/hidden columns
 // packed into a single ?s= URL param) --- parsed once, synchronously,
@@ -893,14 +962,14 @@ const columns = [
     headerFilter: dateRangeHeaderFilter(restoredFilters.active_since), headerFilterFunc: activeSinceFilterFunc,
     headerFilterEmptyCheck: dateRangeEmptyCheck, headerFilterLiveFilter: false,
     formatter: activeSinceFormatter,
-    tooltip: () => "Earliest date this CVE was added to any catalog still included in the table -- excluding a catalog via its x button recalculates this",
+    tooltip: () => HELP_FIRST_LISTED,
   },
   {
     title: "Days", field: "days_to_active", sorter: daysToActiveSorter,
     visible: false,
     sorterParams: { alignEmptyValues: "bottom" },
     formatter: daysToActiveFormatter,
-    tooltip: () => "Days from Date Published to First Listed -- how quickly this CVE was flagged as exploited after being published. Negative means a catalog listed it before cve.org's own publish date.",
+    tooltip: () => HELP_DAYS,
   },
   {
     title: "CVSS Score", field: "cvss_score", sorter: "number",
@@ -910,7 +979,7 @@ const columns = [
     formatter: cvssScoreFormatter,
   },
   // AV, AC, AT, PR, UI -- kept right next to the score they belong to.
-  ...Object.entries(VECTOR_COLUMNS).map(([field, [key]]) => ({
+  ...Object.entries(VECTOR_COLUMNS).map(([field, key]) => ({
     title: key, field, visible: false,
     sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
     headerFilter: multiSelectHeaderFilter(VECTOR_SELECT_VALUES[key], restoredFilters[field]),
@@ -920,7 +989,7 @@ const columns = [
   {
     title: "EPSS", field: "epss", sorter: "number",
     visible: false,
-    titleFormatter: linkTitleFormatter("EPSS", "https://www.first.org/epss/"),
+    titleFormatter: linkTitleFormatter("EPSS", "https://www.first.org/epss/", HELP_EPSS),
     sorterParams: { alignEmptyValues: "bottom" },
     headerFilter: "input", headerFilterFunc: epssMinFilterFunc,
     headerFilterPlaceholder: "Min %", formatter: epssFormatter,
@@ -996,18 +1065,12 @@ const table = new Tabulator("#kev-table", {
 });
 
 table.on("tableBuilt", () => {
-  const titleEl = table.getColumn("cvss_score").getElement().querySelector(".tabulator-col-title");
-  if (titleEl) titleEl.title = CVSS_VERSION_TOOLTIP;
-  // The two-letter titles are the CVSS spec's own abbreviations; spell
-  // each one out on hover, the same native-title way as CVSS Score above.
-  for (const [field, [, fullName]] of Object.entries(VECTOR_COLUMNS)) {
-    const vectorTitleEl = table.getColumn(field).getElement().querySelector(".tabulator-col-title");
-    if (vectorTitleEl) vectorTitleEl.title = `${fullName} -- from the same CVSS vector as CVSS Score`;
-  }
-  // Trial columns: say on hover what they are and where they come from.
-  for (const [field, tooltip] of [["attack_type", ATTACK_TYPE_TOOLTIP], ["affected_if", AFFECTED_IF_TOOLTIP]]) {
-    const trialTitleEl = table.getColumn(field).getElement().querySelector(".tabulator-col-title");
-    if (trialTitleEl) trialTitleEl.title = tooltip;
+  // Say on hover what each column is: a native title on the column's name
+  // (see COLUMN_HELP). The EPSS name is a link that got the same text when
+  // it was made, because a link's own title is what the browser shows.
+  for (const [field, help] of Object.entries(COLUMN_HELP)) {
+    const helpTitleEl = table.getColumn(field).getElement().querySelector(".tabulator-col-title");
+    if (helpTitleEl) helpTitleEl.title = help;
   }
 
   // "No data" (the placeholder set above) is meant for a genuinely empty
@@ -1084,6 +1147,10 @@ table.on("tableBuilt", () => {
     });
     label.appendChild(checkbox);
     label.appendChild(document.createTextNode(" " + col.getDefinition().title));
+    // The same hover text as on the column's name: most of the columns
+    // with an abbreviation for a name start hidden, so this list is where
+    // a visitor first meets them.
+    if (COLUMN_HELP[field]) label.title = COLUMN_HELP[field];
     columnTogglePanel.appendChild(label);
   }
 });
@@ -1255,7 +1322,7 @@ fetch("data/meta.json", { cache: "no-cache" })
     // the vector has no such metric, e.g. AT in a v3.x one).
     for (const row of rows) {
       const components = parseVectorComponents(row.cvss_vector);
-      for (const [field, [key]] of Object.entries(VECTOR_COLUMNS)) {
+      for (const [field, key] of Object.entries(VECTOR_COLUMNS)) {
         row[field] = components[key] || null;
       }
     }

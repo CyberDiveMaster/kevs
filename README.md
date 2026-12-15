@@ -31,6 +31,24 @@ Affected ifは試行中の列で、精度しだいで取りやめる可能性が
   無い行が1行あり、その値を選べるようにするため。v2.0にはPR・UIが
   無いので、その行のPR・UIは空)。
 
+### カラム名の説明
+
+どのカラムも、名前にマウスを置くと、そのカラムが何かを説明する短い文が出る
+(ブラウザ標準のツールチップ。`app.js` の `COLUMN_HELP` を、表ができたあとに
+各カラム名の `title` 属性へ入れている)。Columns の一覧の各行にも同じ文を
+付けてある(既定で非表示のカラムは、まずそこで目にするため)。カタログの
+4列だけは別で、名前がそのカタログへのリンクになっており、リンク自身の
+説明(何を載せている列か)が出る。
+
+CVE ID / Date Published / CVSS Score / AV・AC・AT・PR・UI / EPSS / Vendor /
+Product は Vulnrichment Viewer にもあるカラムなので、説明文を2つのサイトで
+一字一句同じにしている。`app.js` の `// >>> shared column help` と
+`// <<< shared column help` の間がその文で、直すときは両方のリポジトリを
+同じに直す。Days は両方にあるが、数える先が違う(こちらは First Listed、
+Vulnrichment Viewer は Active Since)ので、書き出しをそろえたうえで別の文に
+している。CVSSの各値の説明は FIRST の仕様書(v3.1 / v4.0)、EPSSは FIRST の
+公式ページの定義を、短く言い直したもの。
+
 ### 試行中の列: Attack type / Affected if
 
 どちらも、CVEレコードの題名・説明文・CWE・CVSSベクトルに**キーワードの
