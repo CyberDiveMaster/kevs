@@ -1187,6 +1187,10 @@ setupShareLink("share-reddit", (url, text) =>
   `https://www.reddit.com/submit?url=${encodeURIComponent(url)}&title=${encodeURIComponent(text)}`);
 setupShareLink("share-whatsapp", (url, text) =>
   `https://wa.me/?text=${encodeURIComponent(text + " " + url)}`);
+// The link LINE documents for a share button with an icon of one's own:
+// https://developers.line.biz/en/docs/line-social-plugins/install-guide/using-line-share-buttons/
+setupShareLink("share-line", (url, text) =>
+  `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`);
 
 // No row cap here -- unlike Vulnrichment Viewer (~162k rows, where a cap
 // guards against accidentally exporting a huge file), this dataset is
