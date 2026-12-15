@@ -199,14 +199,36 @@ ANTERASロゴ、右に共有アイコンの行とその下に作者へのFeedbac
 画面の幅が 1000px 以下のときは、タイトル、説明文と件数・更新時刻、
 ロゴ(左)と共有・Feedback(右)、の順に段を分けて並べる。
 
-共有アイコンは X / LinkedIn / Reddit / WhatsApp / LINE の5つ(各社の
-ブランドカラー・形状のSVGをインライン埋め込み、外部アイコンCDNには
+共有アイコンは X / LinkedIn / Reddit / WhatsApp / LINE / Facebook の6つ
+(各社のブランドカラー・形状のSVGをインライン埋め込み、外部アイコンCDNには
 依存しない)。クリック時点の `location.href` を使うため、`?s=` が
 付いていればそのフィルタ・ソート状態ごと共有される。
 X/Reddit/WhatsApp/LINEは共有リンクのURLパラメータで本文サンプルも渡すが、
-LinkedInの共有エンドポイントはURL以外のパラメータを受け付けないため、
-`<head>` の `og:title` / `og:description` でLinkedInのスクレイパーに
+LinkedInとFacebookの共有リンクはURL以外のパラメータを受け付けないため、
+`<head>` の `og:title` / `og:description` で各社のスクレイパーに
 本文サンプルを渡している。
+
+Facebookは、公式ドキュメントにある2つの方法(Share Button と Share Dialog)が
+どちらもこのページに合わない。前者はFacebookのスクリプトをページに
+読み込む必要があり、後者は登録したアプリのIDが要る。そのため、どちらも
+要らない `https://www.facebook.com/sharer/sharer.php?u=` のリンクを使って
+いる(現行の公式ドキュメントには載っていないリンク。2026-12-15 に、
+ログインの画面まで進み、渡したURLが引き継がれることを確認した)。
+アイコンは、Metaのブランド資料
+( https://about.meta.com/brand/resources/facebook/logo/ )の「Facebook Blue に
+白の f。f は常に白で、透明にしない」に合わせ、f を切り抜いた青い形の下に
+白い丸を敷いている(そうしないと、ダークモードで f が暗い色になる)。
+
+共有されたときのプレビューに出る画像(`og:image`)は `docs/images/og-image.png`
+(1200×630。Facebookの資料が勧める 1.91:1)。このページの名前と説明文、
+表の4行(作った日の実際の値)を1枚に組んだもので、データが変わっても
+自動では作り直さない。4行は、次の条件に合う中でいちばん新しい行を
+1行ずつ選んだもの: 3つ以上のカタログに載っていて日付が違う行 /
+CISAとVulnCheckだけに載っていてVulnCheckが先の行 / ENISAにあってCISAに
+無い行 / CIRCLにあってCISAに無い行。名前や説明文を変えたとき、見出しの
+見た目を大きく変えたときは、画像も作り直す。
+X向けには `twitter:card` を `summary_large_image` にして、画像を横長のまま
+出すようにしている(画像が無かった間は `summary`)。
 
 LINEのアイコンは、LINEのデザインガイド
 ( https://developers.line.biz/en/docs/line-social-plugins/resources/design-guide/ )
