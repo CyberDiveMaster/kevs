@@ -71427,6 +71427,21 @@
   "description": "An SQL injection vulnerability exists in the Dahua Smart Cloud Gateway Registration Management Platform via the username parameter in the /index.php/User/doLogin endpoint. The application fails to properly sanitize user input, allowing unauthenticated attackers to inject arbitrary SQL statements and potentially disclose sensitive information. Exploitation evidence was observed by the Shadowserver Foundation on 2025-02-05 UTC.",
   "title": "Dahua Smart Cloud Gateway Registration Management Platform SQL Injection"
  },
+ "CVE-2025-34065": {
+  "checked_at": "2026-12-15T15:12:15.561820+00:00",
+  "cna_product": "IP camera, DVR, and NVR Devices",
+  "cna_vendor": "AVTECH",
+  "cvss_score": 6.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-290"
+  ],
+  "date_published": "2025-07-01T14:47:23.621Z",
+  "date_updated": "2026-04-07T14:09:18.570Z",
+  "description": "An authentication bypass vulnerability exists in AVTECH IP camera, DVR, and NVR devices\u2019 streamd web server. The strstr() function allows unauthenticated access to any request containing \"/nobody\" in the URL, bypassing login controls.",
+  "title": "AVTECH IP camera, DVR, and NVR Devices Authentication Bypass via /nobody URL Path"
+ },
  "CVE-2025-34067": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Integrated Security Management Platform",
@@ -79440,6 +79455,21 @@
   "description": "Joomla Extension - acymailing.com - Unauthenticated disclosure of mailing list metadata in AcyMailing 1.0.0 - 11.1.1 - An unauthenticated attacker can retrieve every mailing list of the site, including lists that are not publicly visible and lists restricted to an access level, together with their descriptions, access levels, owning user account and subscriber counts. The WordPress plugin is not affected.",
   "title": "Joomla Extension - acymailing.com - Unauthenticated disclosure of mailing list metadata in AcyMailing 1.0.0 - 11.1.1"
  },
+ "CVE-2026-120523": {
+  "checked_at": "2026-12-15T15:12:15.561820+00:00",
+  "cna_product": "UserPro - Community and User Profile WordPress Plugin",
+  "cna_vendor": "n/a",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-269"
+  ],
+  "date_published": "2026-12-15T06:44:56.420Z",
+  "date_updated": "2026-12-15T11:31:52.382Z",
+  "description": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the attacker-supplied `form_role` value in the `default_role()` function, where the only restriction is a single case-sensitive exact-match deny of the literal string `administrator`, allowing all other values \u2014 including capability-shaped strings \u2014 to be forwarded verbatim to `WP_User::set_role()`. This makes it possible for unauthenticated attackers to register a new WordPress account granted an arbitrary capability such as `create_users`, then leverage that capability via the WordPress REST API to create a full administrator account. The Facebook Connect fresh-user registration branch passes the raw `$_POST` array directly to `new_user()` without invoking the configured allow-list check, and t",
+  "title": "UserPro - Community and User Profile WordPress Plugin <= 5.1.17 - Unauthenticated Privilege Escalation to 'form_role' Parameter via Facebook Connect"
+ },
  "CVE-2026-120531": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Subscribe2 \u2013 Form, Email Subscribers & Newsletters",
@@ -80424,6 +80454,21 @@
   "date_updated": "2026-11-20T19:49:36.706Z",
   "description": "The rtMedia for WordPress, BuddyPress and bbPress plugin for WordPress is vulnerable to generic SQL Injection via the 'custom_fields' parameter in all versions up to, and including, 4.7.17 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The upload endpoint's only access control is a nonce check, and the 'rtmedia_upload_nonce' value is localized to every unauthenticated visitor on every front-end page via wp_enqueue_scripts, making it freely obtainable without an account.",
   "title": "rtMedia for WordPress, BuddyPress and bbPress <= 4.7.17 - Unauthenticated SQL Injection via 'custom_fields' Parameter"
+ },
+ "CVE-2026-128867": {
+  "checked_at": "2026-12-15T15:12:15.561820+00:00",
+  "cna_product": "Langflow OSS",
+  "cna_vendor": "IBM",
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-94"
+  ],
+  "date_published": "2026-12-03T02:28:31.419Z",
+  "date_updated": "2026-12-04T04:55:46.796Z",
+  "description": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was applied. An authenticated attacker without administrator rights could send a tool call with an additional, unexpected argument to run arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
+  "title": "Langflow OSS is affected by multiple vulnerabilities"
  },
  "CVE-2026-129073": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -81699,6 +81744,21 @@
   "description": "The YITH WooCommerce Waitlist Premium plugin for WordPress is vulnerable to Privilege Escalation in versions up to, and including, 3.35.0. This is due to the add_user_in_waiting_list() function registered on the wp_ajax_yith_wcwtl_add_user action being missing both a capability check and a nonce verification, and using parse_str() + extract() to import attacker-controlled variables from $_POST['params'] that are then passed to wp_create_user() and $user->set_role(). This makes it possible for authenticated attackers, with Subscriber-level access and above, to elevate their privileges to that of an administrator by creating a new user account and assigning it the administrator role.",
   "title": "YITH WooCommerce Waitlist Premium <= 3.35.0 - Authenticated (Subscriber+) Privilege Escalation to Admin via wp_ajax_yith_wcwtl_add_user"
  },
+ "CVE-2026-143965": {
+  "checked_at": "2026-12-15T15:12:15.561820+00:00",
+  "cna_product": "Track The Click",
+  "cna_vendor": "Track The Click",
+  "cvss_score": 5.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-12-03T14:06:08.147Z",
+  "date_updated": "2026-12-03T16:13:55.742Z",
+  "description": "Track The Click before 0.4.2 contains an unauthenticated stored cross-site scripting vulnerability that allows anonymous attackers to inject scripts by recording clicks with crafted target values. Attackers can submit a malicious URL to the public /track-the-click/v3/click REST route, executing JavaScript when administrators view statistics grouped by domain.",
+  "title": "Track The Click before 0.4.2 Unauthenticated Stored XSS via Domain Statistics"
+ },
  "CVE-2026-144346": {
   "checked_at": "2026-12-15T11:36:12.058529+00:00",
   "cna_product": "JetAppointment",
@@ -81820,7 +81880,7 @@
   "title": "BIG-IP APM vulnerability"
  },
  "CVE-2026-147577": {
-  "checked_at": "2026-12-15T11:36:12.058529+00:00",
+  "checked_at": "2026-12-15T15:12:15.561820+00:00",
   "cna_product": "FortiAnalyzer; FortiAnalyzer Cloud; FortiManager; FortiManager Cloud",
   "cna_vendor": "Fortinet",
   "cvss_score": 9.6,
@@ -81938,6 +81998,21 @@
   "date_updated": "2026-07-10T14:10:37.476Z",
   "description": "The Super Forms \u2013 Drag & Drop Form Builder plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.3.313 via the submit_form function. This is due to missing file type validation and the absence of any capability check on the submit_form nopriv AJAX handler, whose only barrier is a session nonce freely obtainable by unauthenticated visitors via a separate nopriv endpoint. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code execution possible. The nonce requirement is trivially bypassed because the super_create_nonce nopriv AJAX action allows any unauthenticated visitor to mint a valid sf_nonce and session cookie in a single prior request, reducing exploitation to two unauthenticated HTTP requests.",
   "title": "Super Forms <= 6.3.313 - Unauthenticated Arbitrary File Upload via 'data' Parameter (datauristring / value)"
+ },
+ "CVE-2026-149121": {
+  "checked_at": "2026-12-15T15:12:15.561820+00:00",
+  "cna_product": "GamiPress \u2013 Gamification plugin to reward points, badges & ranks in WordPress, now with AI",
+  "cna_vendor": "rubengc",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-12-11T08:29:19.825Z",
+  "date_updated": "2026-12-11T18:20:20.122Z",
+  "description": "The GamiPress \u2013 Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the 'filter[date_query][before][relation]' parameter in all versions up to, and including, 8.2.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The REST endpoint GET /wp/v2/gamipress-posts is accessible without authentication because its permission callback returns true for any non-edit context, and the X-WP-Total response header provides a reliable boolean oracle for blind extraction.",
+  "title": "GamiPress <= 8.2.3 - Unauthenticated SQL Injection via 'filter[date_query]' Parameter"
  },
  "CVE-2026-1492": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -82453,7 +82528,7 @@
   "title": "Tutor LMS <= 4.0.5 - Unauthenticated Remote Code Execution via 'template' and 'data' POST Parameters"
  },
  "CVE-2026-16795": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-15T15:12:15.561820+00:00",
   "cna_product": "Quiz Maker - Pro (Business); Quiz Maker Developer; Quiz Maker Agency",
   "cna_vendor": "AYS Pro Plugins",
   "cvss_score": 7.5,
@@ -82463,7 +82538,7 @@
    "CWE-89"
   ],
   "date_published": "2026-12-11T05:30:46.335Z",
-  "date_updated": "2026-12-11T05:30:46.335Z",
+  "date_updated": "2026-12-15T11:37:16.113Z",
   "description": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and including, 21.8.6 (Developer), and up to, and including, 31.8.6 (Agency) due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
   "title": "Quiz Maker Business, Developer, and Agency <= (Multiple Versions) - Unauthenticated SQL Injection via 'user_id' Parameter"
  },
