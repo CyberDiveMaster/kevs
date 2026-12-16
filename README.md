@@ -245,6 +245,17 @@ Facebook: `https://web.facebook.com/kenzomm` 。Facebookは 2026-12-16 に追加
 「このページを投稿する」ボタンと見分けられるようにしている。連絡先を
 足すときは、`#contact-links` の中にリンクを1つ足す。
 
+見出しのアイコン(共有6つとFeedbackの行の2つ)は、大きさを `style.css` だけで
+なく、HTMLの属性( `width` / `height` )でも持たせている。GitHub Pages は
+各ファイルをブラウザーに10分間覚えさせる( `Cache-Control: max-age=600` )ので、
+公開の直後は、前から見ていた人の画面で、新しい `index.html` と前の
+`style.css` (またはその逆)が組み合わさることがある。2026-12-16 に、
+Feedbackの行の id を変えて公開した直後、この組み合わせで大きさの指定が
+効かず、マークが幅 257px に広がった(大きさを持たないSVGは、入れ物
+いっぱいに広がる)。属性があれば、どの版の `style.css` が届いても大きさは
+変わらない。id やクラス名を変えるときは、前の版のファイルと組み合わせても
+崩れないことを確かめてから公開する。
+
 真ん中には Macnica ANTERAS
 ( https://www.macnica.co.jp/go/anteras-asm-en.html )
 へのロゴリンクを設置。ロゴの下には小さく
