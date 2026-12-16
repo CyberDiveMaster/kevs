@@ -15561,6 +15561,19 @@
   "description": "An issue was discovered in caddy (for TYPO3) before 7.2.10. The vulnerability exists due to insufficient filtration of user-supplied data in the \"paymillToken\" HTTP POST parameter passed to the \"caddy/Resources/Public/JavaScript/e-payment/paymill/api/php/payment.php\" URL. An attacker could execute arbitrary HTML and script code in a browser in the context of the vulnerable website.",
   "title": null
  },
+ "CVE-2017-5982": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2017-02-28T00:00:00.000Z",
+  "date_updated": "2024-08-05T15:18:49.421Z",
+  "description": "Directory traversal vulnerability in the Chorus2 2.4.2 add-on for Kodi allows remote attackers to read arbitrary files via a %2E%2E%252e (encoded dot dot slash) in the image path, as demonstrated by image/image%3A%2F%2F%2e%2e%252fetc%252fpasswd.",
+  "title": null
+ },
  "CVE-2017-6077": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n/a",
@@ -20356,6 +20369,19 @@
   "description": "In Apache HTTP Server 2.4 releases 2.4.17 to 2.4.38, with MPM event, worker or prefork, code executing in less-privileged child processes or threads (including scripts executed by an in-process scripting interpreter) could execute arbitrary code with the privileges of the parent process (usually root) by manipulating the scoreboard. Non-Unix systems are not affected.",
   "title": null
  },
+ "CVE-2019-0221": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "Apache Tomcat",
+  "cna_vendor": "Apache",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2019-05-28T21:01:28.000Z",
+  "date_updated": "2026-11-02T17:29:08.489Z",
+  "description": "The SSI printenv command in Apache Tomcat 9.0.0.M1 to 9.0.0.17, 8.5.0 to 8.5.39 and 7.0.0 to 7.0.93 echoes user provided data without escaping and is, therefore, vulnerable to XSS. SSI is disabled by default. The printenv command is intended for debugging and is unlikely to be present in a production website.",
+  "title": null
+ },
  "CVE-2019-0230": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Apache Struts",
@@ -21085,6 +21111,19 @@
   "date_published": "2019-06-03T19:44:10.000Z",
   "date_updated": "2024-08-04T22:48:09.145Z",
   "description": "Stored XSS was discovered in Carel pCOWeb prior to B1.2.4, as demonstrated by the config/pw_snmp.html \"System contact\" field.",
+  "title": null
+ },
+ "CVE-2019-11409": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2019-06-17T18:02:23.000Z",
+  "date_updated": "2024-08-04T22:55:40.800Z",
+  "description": "app/operator_panel/exec.php in the Operator Panel module in FusionPBX 4.4.3 suffers from a command injection vulnerability due to a lack of input validation that allows authenticated non-administrative attackers to execute commands on the host. This can further lead to remote code execution when combined with an XSS vulnerability also present in the FusionPBX Operator Panel module.",
   "title": null
  },
  "CVE-2019-11447": {
@@ -22653,6 +22692,19 @@
   "date_published": "2019-11-21T17:51:14.000Z",
   "date_updated": "2026-02-03T17:20:23.937Z",
   "description": "Sangoma FreePBX 115.0.16.26 and below, 14.0.13.11 and below, 13.0.197.13 and below have Incorrect Access Control.",
+  "title": null
+ },
+ "CVE-2019-19207": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2019-11-21T21:06:57.000Z",
+  "date_updated": "2024-08-05T02:09:39.407Z",
+  "description": "rConfig 3.9.2 allows devices.php?searchColumn= SQL injection.",
   "title": null
  },
  "CVE-2019-19356": {
@@ -25195,6 +25247,19 @@
   "description": "rConfig 3.9.4 and previous versions has unauthenticated compliancepolicies.inc.php SQL injection. Because, by default, nodes' passwords are stored in cleartext, this vulnerability leads to lateral movement, granting an attacker access to monitored network devices.",
   "title": null
  },
+ "CVE-2020-10547": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2020-06-04T03:24:41.000Z",
+  "date_updated": "2024-08-04T11:06:09.460Z",
+  "description": "rConfig 3.9.4 and previous versions has unauthenticated compliancepolicyelements.inc.php SQL injection. Because, by default, nodes' passwords are stored in cleartext, this vulnerability leads to lateral movement, granting an attacker access to monitored network devices.",
+  "title": null
+ },
  "CVE-2020-10548": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n/a",
@@ -26799,6 +26864,19 @@
   "date_published": "2021-02-03T16:55:18.000Z",
   "date_updated": "2024-08-04T14:00:48.826Z",
   "description": "Apache Shiro before 1.7.1, when using Apache Shiro with Spring, a specially crafted HTTP request may cause an authentication bypass.",
+  "title": null
+ },
+ "CVE-2020-17526": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "Apache Airflow",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2020-12-21T16:45:13.000Z",
+  "date_updated": "2026-11-27T12:56:07.229Z",
+  "description": "Incorrect Session Validation in Apache Airflow Webserver versions prior to 1.10.14 with default config allows a malicious airflow user on site A where they log in normally, to access unauthorized Airflow Webserver on Site B through the session from Site A. This does not affect users who have changed the default value for `[webserver] secret_key` config.",
   "title": null
  },
  "CVE-2020-17530": {
@@ -40675,6 +40753,21 @@
   "description": "A command injection vulnerability in the API of the Wavlink WL-WN531P3 router, version M31G3.V5030.201204, allows an attacker to achieve unauthorized remote code execution via a malicious POST request through /cgi-bin/adm.cgi.",
   "title": null
  },
+ "CVE-2022-23944": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "Apache ShenYu (incubating)",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2022-01-25T13:00:24.000Z",
+  "date_updated": "2024-08-03T03:59:23.263Z",
+  "description": "User can access /plugin api without authentication. This issue affected Apache ShenYu 2.4.0 and 2.4.1.",
+  "title": "Apache ShenYu 2.4.1 Improper access control"
+ },
  "CVE-2022-23961": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n/a",
@@ -52463,6 +52556,19 @@
   "description": "KNX devices that use KNX Connection Authorization and support Option 1 are, depending on the implementation, vulnerable to being locked and users being unable to reset them to gain access to the device. The BCU key feature on the devices can be used to create a password for the device, but this password can often not be reset without entering the current password. If the device is configured to interface with a network, an attacker with access to that network could interface with the KNX installation, purge all devices without additional security options enabled, and set a BCU key, locking the device. Even if a device is not connected to a network, an attacker with physical access to the device could also exploit this vulnerability in the same way.",
   "title": null
  },
+ "CVE-2023-43472": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2023-12-05T00:00:00.000Z",
+  "date_updated": "2024-08-02T19:44:42.214Z",
+  "description": "An issue in MLFlow versions 2.8.1 and before allows a remote attacker to obtain sensitive information via a crafted request to REST API.",
+  "title": null
+ },
  "CVE-2023-43478": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Smart Modem Gen 2 (Arcadyan LH1000)",
@@ -58991,6 +59097,21 @@
   "date_updated": "2024-08-27T17:44:14.450Z",
   "description": "An issue discovered in Telesquare TLR-2005Ksh 1.0.0 and 1.1.4 allows attackers to run arbitrary system commands via the Cmd parameter.",
   "title": null
+ },
+ "CVE-2024-2928": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "mlflow/mlflow",
+  "cna_vendor": "mlflow",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.0",
+  "cwes": [
+   "CWE-29"
+  ],
+  "date_published": "2024-06-06T18:29:54.973Z",
+  "date_updated": "2024-08-01T19:32:42.225Z",
+  "description": "A Local File Inclusion (LFI) vulnerability was identified in mlflow/mlflow, specifically in version 2.9.2, which was fixed in version 2.11.3. This vulnerability arises from the application's failure to properly validate URI fragments for directory traversal sequences such as '../'. An attacker can exploit this flaw by manipulating the fragment part of the URI to read arbitrary files on the local file system, including sensitive files like '/etc/passwd'. The vulnerability is a bypass to a previous patch that only addressed similar manipulation within the URI's query string, highlighting the need for comprehensive validation of all parts of a URI to prevent LFI attacks.",
+  "title": "Local File Inclusion (LFI) via URI Fragment Parsing in mlflow/mlflow"
  },
  "CVE-2024-29291": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -75890,6 +76011,21 @@
   "description": "Zimbra Collaboration (ZCS) 10 before 10.0.18 and 10.1 before 10.1.13 allows Classic UI stored XSS via Cascading Style Sheets (CSS) @import directives in an HTML e-mail message.",
   "title": null
  },
+ "CVE-2025-66516": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "Apache Tika core; Apache Tika parsers; Apache Tika PDF parser module",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 8.4,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-611"
+  ],
+  "date_published": "2025-12-04T16:17:24.980Z",
+  "date_updated": "2026-02-26T16:57:34.060Z",
+  "description": "Critical XXE in Apache Tika tika-core (1.13-3.2.1), tika-pdf-module (2.0.0-3.2.1) and tika-parsers (1.13-1.28.5) modules on all platforms allows an attacker to carry out XML External Entity injection via a crafted XFA file inside of a PDF. This CVE covers the same vulnerability as in CVE-2025-54988. However, this CVE expands the scope of affected packages in two ways. First, while the entrypoint for the vulnerability was the tika-parser-pdf-module as reported in CVE-2025-54988, the vulnerability and its fix were in tika-core. Users who upgraded the tika-parser-pdf-module but did not upgrade tika-core to >= 3.2.2 would still be vulnerable. Second, the original report failed to mention that in the 1.x Tika releases, the PDFParser was in the \"org.apache.tika:tika-parsers\" module.",
+  "title": "Apache Tika core, Apache Tika parsers, Apache Tika PDF parser module: Update to CVE-2025-54988 to expand scope of artifacts affected"
+ },
  "CVE-2025-66533": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "GiveWP",
@@ -77154,6 +77290,21 @@
   "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS\u00ae software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). The security risk posed by this issue is partially minimized if you secure access to the management interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1 and the User-ID\u2122 Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail (also known as Captive Portal) by restricting access to only truste",
   "title": "PAN-OS: Improper Signature Validation Vulnerability"
  },
+ "CVE-2026-0561": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "Shield: Blocks Bots, Protects Users, and Prevents Security Breaches",
+  "cna_vendor": "paultgoodchild",
+  "cvss_score": 6.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-02-19T04:36:23.952Z",
+  "date_updated": "2026-04-08T17:23:26.711Z",
+  "description": "The Shield Security plugin for WordPress is vulnerable to Reflected Cross-Site Scripting via the 'message' parameter in all versions up to, and including, 21.0.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that execute if they can successfully trick a user into performing an action such as clicking on a link.",
+  "title": "Shield Security <= 21.0.8 - Unauthenticated Reflected Cross-Site Scripting via 'message' Parameter"
+ },
  "CVE-2026-0625": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "DSL-2640B; DSL-2740R; DSL-2780B; DSL-526B; DSL-2640T; DSL-500; DSL-500G; DSL-502G; DIR-905L; DIR-600; DIR-608; DIR-610; DIR-611; DIR-615; DNS-320; DNS-325; DNS-345",
@@ -77318,7 +77469,7 @@
   "title": "FunnelKit <= 3.16.0.5 - Unauthenticated Stored Cross-Site Scripting via Order Fields (shipping/billing)"
  },
  "CVE-2026-100284": {
-  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "My Cloud OS 3; My Cloud OS 5",
   "cna_vendor": "Western Digital",
   "cvss_score": 9.3,
@@ -77328,7 +77479,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-10T17:05:06.668Z",
-  "date_updated": "2026-12-14T17:03:37.597Z",
+  "date_updated": "2026-12-15T18:46:06.474Z",
   "description": "Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi) of Western Digital My Cloud OS 3 firmware allow a remote, unauthenticated attacker to execute arbitrary commands with root privileges through crafted HTTP requests to the uid parameter of the cgi_SNMPv3_delete_one_record and cgi_get_SNMPv3_one_record commands, the ip parameter of the cgi_set_SNMP_v2 command, and the data parameter of the cgi_SNMPv3_modify_one_record and cgi_set_SNMPv3_one_record commands. My Cloud OS 3 is no longer supported.",
   "title": "Unauthenticated OS command injection in snmp_mgr.cgi in Western Digital My Cloud OS 3"
  },
@@ -77866,7 +78017,7 @@
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
  },
  "CVE-2026-105519": {
-  "checked_at": "2026-12-15T11:36:12.058529+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -77876,7 +78027,7 @@
    "CWE-41"
   ],
   "date_published": "2026-12-10T19:17:29.320Z",
-  "date_updated": "2026-12-14T19:36:36.792Z",
+  "date_updated": "2026-12-15T23:09:53.737Z",
   "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
  },
@@ -79761,6 +79912,21 @@
   "description": "The WP Duplicate WordPress plugin through 1.1.11 does not properly verify a request authentication value and does not validate the path or type of uploaded files, making it possible for unauthenticated attackers to write arbitrary files to the server and achieve remote code execution. This vulnerability is being actively exploited in the wild.",
   "title": "WP Duplicate <= 1.1.11 - Unauthenticated Arbitrary File Upload via Authentication Bypass"
  },
+ "CVE-2026-123807": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "signalk-server; resources-provider",
+  "cna_vendor": "SignalK; @signalk",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-22"
+  ],
+  "date_published": "2026-11-09T20:39:48.711Z",
+  "date_updated": "2026-11-10T16:10:14.568Z",
+  "description": "Signal K Server is a server application that runs on a central hub in a boat. From 2.0.0 until 2.34.0 for Signal K Server and from 1.0.0 until 1.5.3 for @signalk/resources-provider, the v2 REST route GET /signalk/v2/api/resources/:resourceType/:resourceId accepts an unsafe resourceId that can escape the intended resource directory. The route passes the attacker-controlled resourceId through src/api/resources/index.ts to FileStore.getResource() in packages/resources-provider-plugin/src/filestorage.ts without adequate path containment, allowing arbitrary JSON files reachable by the server to be read. Related PUT and DELETE resource operations can write or delete files outside the storage root. Deployments with allow_readonly enabled permit anonymous reads, while other deployments require a readonly user token. Reading security.json exposes the HS256 JWT signing secret and password hashes, allowing an attacker to forge an administrator token. Administrative access to POST /skServer/provid",
+  "title": "Signal K Server: Unauthenticated path traversal in resources-provider v2 API leads to JWT secret disclosure, admin impersonation and remote code execution"
+ },
  "CVE-2026-123890": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "VMware vCenter; Telco Cloud Platform; Telco Cloud Infrastructure",
@@ -79774,6 +79940,21 @@
   "date_published": "2026-11-19T14:02:38.017Z",
   "date_updated": "2026-11-21T04:55:21.214Z",
   "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Affected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5). Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).",
+  "title": "vCenter authentication-bypass vulnerability"
+ },
+ "CVE-2026-123903": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "VMware vCenter Server; VMware Cloud Foundation; VMware Telco Cloud Platform; VMware Telco Cloud Infrastructure",
+  "cna_vendor": "VMware",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-287"
+  ],
+  "date_published": "2026-11-26T10:08:04.976Z",
+  "date_updated": "2026-12-16T04:55:20.483Z",
+  "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco Cloud Platform 5.1.x: fixed in KB463501 VMware Telco Cloud Platform 5.2: fixed in KB463501 VMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
   "title": "vCenter authentication-bypass vulnerability"
  },
  "CVE-2026-124002": {
@@ -79869,7 +80050,7 @@
   "title": "Dixell/Copeland XWEB EVO Authentication Bypass via users.lua"
  },
  "CVE-2026-124194": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft 365 Apps for Enterprise; Microsoft Office LTSC 2021; Microsoft Office LTSC 2024",
   "cna_vendor": "Microsoft",
   "cvss_score": 6.5,
@@ -79879,7 +80060,7 @@
    "CWE-356"
   ],
   "date_published": "2026-11-10T18:22:22.493Z",
-  "date_updated": "2026-12-11T17:34:08.254Z",
+  "date_updated": "2026-12-15T23:08:13.834Z",
   "description": "Product ui does not warn user of unsafe actions in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Outlook Spoofing Vulnerability"
  },
@@ -81396,6 +81577,19 @@
   "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in LuckyWP LuckyWP Table of Contents luckywp-table-of-contents allows Stored XSS.This issue affects LuckyWP Table of Contents: from n/a before 2.1.15.",
   "title": "WordPress LuckyWP Table of Contents plugin < 2.1.15 - Cross Site Scripting (XSS) vulnerability"
  },
+ "CVE-2026-138269": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": null,
+  "cna_vendor": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": null,
+  "date_updated": null,
+  "description": null,
+  "title": null
+ },
  "CVE-2026-138294": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "gpac",
@@ -81488,7 +81682,7 @@
   "title": "BaaRai ARTEX 0.4.0 before 0.7.1 Credential Leak via Recording Proxy Keep-Alive Reuse"
  },
  "CVE-2026-139934": {
-  "checked_at": "2026-12-14T18:19:40.821671+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Azure API Management (APIM)",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -81498,7 +81692,7 @@
    "CWE-863"
   ],
   "date_published": "2026-12-03T23:20:54.796Z",
-  "date_updated": "2026-12-14T14:53:04.624Z",
+  "date_updated": "2026-12-15T23:10:06.857Z",
   "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
   "title": "Azure API Management Elevation of Privilege Vulnerability"
  },
@@ -81593,8 +81787,23 @@
   "description": "Deserialization of Untrusted Data vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Object Injection.This issue affects Quiz And Survey Master: from n/a before 11.3.3.",
   "title": "WordPress Quiz And Survey Master plugin < 11.3.3 - PHP Object Injection vulnerability"
  },
+ "CVE-2026-141110": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "NetScaler SVM",
+  "cna_vendor": "Citrix",
+  "cvss_score": 9.4,
+  "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-287"
+  ],
+  "date_published": "2026-12-10T14:00:55.155Z",
+  "date_updated": "2026-12-15T04:55:32.247Z",
+  "description": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+  "title": "An unauthenticated attacker can bypass authentication controls to access restricted resources on the appliance"
+ },
  "CVE-2026-141170": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Magnolia DX Core and Magnolia CMS Community Edition",
   "cna_vendor": "Magnolia International Ltd.",
   "cvss_score": 9.8,
@@ -81604,7 +81813,7 @@
    "CWE-1336"
   ],
   "date_published": "2026-12-11T10:28:41.207Z",
-  "date_updated": "2026-12-11T10:28:41.207Z",
+  "date_updated": "2026-12-15T15:49:01.792Z",
   "description": "Server-side template injection in the FreeMarker-based e-mail rendering of Magnolia DX Core and Magnolia CMS Community Edition allows an unauthenticated remote attacker to execute arbitrary code on the server by submitting crafted input through public forms or the public user registration function. This issue affects Magnolia 6.2 before 6.2.78-sp1, 6.3 before 6.3.28-sp1 and 6.4 before 6.4.11-sp1.",
   "title": "Critical mail rendering vulnerability in Magnolia DX Core and Magnolia CMS Community Edition"
  },
@@ -81623,6 +81832,22 @@
   "date_updated": "2026-12-02T23:05:41.915Z",
   "description": "A weakness has been identified in Frangoteam FUXA up to 1.3.5. This impacts the function getSanitizedSettings of the file server/api/index.js of the component API Settings Endpoint. This manipulation causes information disclosure. It is possible to initiate the attack remotely. Upgrading to version 1.3.6 will fix this issue. Patch name: 6438ff132f634f2f978c4230a79fd6b14067e5c6. The affected component should be upgraded.",
   "title": "Frangoteam FUXA API Settings Endpoint index.js getSanitizedSettings information disclosure"
+ },
+ "CVE-2026-142119": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "OnlyOffice Workspace",
+  "cna_vendor": "OnlyOffice",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-345",
+   "CWE-502"
+  ],
+  "date_published": "2026-12-07T08:32:33.944Z",
+  "date_updated": "2026-12-16T04:55:21.688Z",
+  "description": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+  "title": "Unauthenticated Remote Code Execution Through ASP.NET ViewState"
  },
  "CVE-2026-142150": {
   "checked_at": "2026-12-14T18:19:40.821671+00:00",
@@ -81700,7 +81925,7 @@
   "title": "FireBox <= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover"
  },
  "CVE-2026-142748": {
-  "checked_at": "2026-12-15T11:36:12.058529+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -81710,7 +81935,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-08T17:59:34.908Z",
-  "date_updated": "2026-12-14T19:58:27.948Z",
+  "date_updated": "2026-12-15T23:16:54.692Z",
   "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
   "title": ".NET Framework Remote Code Execution Vulnerability"
  },
@@ -81758,6 +81983,21 @@
   "date_updated": "2026-12-03T16:13:55.742Z",
   "description": "Track The Click before 0.4.2 contains an unauthenticated stored cross-site scripting vulnerability that allows anonymous attackers to inject scripts by recording clicks with crafted target values. Attackers can submit a malicious URL to the public /track-the-click/v3/click REST route, executing JavaScript when administrators view statistics grouped by domain.",
   "title": "Track The Click before 0.4.2 Unauthenticated Stored XSS via Domain Statistics"
+ },
+ "CVE-2026-144060": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "Save as PDF",
+  "cna_vendor": "Pdfcrowd Dev Team",
+  "cvss_score": 9.9,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-434"
+  ],
+  "date_published": "2026-12-09T15:08:56.112Z",
+  "date_updated": "2026-12-15T20:59:45.158Z",
+  "description": "Unrestricted Upload of File with Dangerous Type vulnerability in Pdfcrowd Dev Team Save as PDF save-as-pdf-by-pdfcrowd allows Using Malicious Files.This issue affects Save as PDF: from n/a before 5.0.1.",
+  "title": "WordPress Save as PDF plugin < 5.0.1 - Arbitrary File Upload vulnerability"
  },
  "CVE-2026-144346": {
   "checked_at": "2026-12-15T11:36:12.058529+00:00",
@@ -81835,7 +82075,7 @@
   "title": "BerriAI LiteLLM before 1.88.6 File Read and RCE via /utils/transform_request"
  },
  "CVE-2026-145693": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft Exchange Server Subscription Edition RTM",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.3,
@@ -81845,12 +82085,12 @@
    "CWE-79"
   ],
   "date_published": "2026-12-07T18:51:33.669Z",
-  "date_updated": "2026-12-11T20:51:26.202Z",
+  "date_updated": "2026-12-15T23:10:16.430Z",
   "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
  "CVE-2026-145705": {
-  "checked_at": "2026-12-15T11:36:12.058529+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.5,
@@ -81860,12 +82100,12 @@
    "CWE-125"
   ],
   "date_published": "2026-12-08T17:52:34.031Z",
-  "date_updated": "2026-12-14T19:58:29.189Z",
+  "date_updated": "2026-12-15T23:09:52.429Z",
   "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
   "title": "HTTP.sys Information Disclosure Vulnerability"
  },
  "CVE-2026-145717": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "BIG-IP",
   "cna_vendor": "F5",
   "cvss_score": 9.3,
@@ -81875,8 +82115,8 @@
    "CWE-95"
   ],
   "date_published": "2026-12-09T15:39:21.317Z",
-  "date_updated": "2026-12-10T04:57:01.538Z",
-  "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+  "date_updated": "2026-12-16T01:11:55.676Z",
+  "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
   "title": "BIG-IP APM vulnerability"
  },
  "CVE-2026-147577": {
@@ -83594,6 +83834,21 @@
   "description": "This High severity Path Traversal (Arbitrary Read/Write) vulnerability known as CVE-2026-21606 was introduced in versions 10.3.26 and 11.3.12. This Path Traversal (Arbitrary Read/Write) vulnerability, with a CVSS Score of 8.7 and a CVSS Vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N allows an unauthenticated attacker to disclose protected resources outside declared resource directories, which has high impact to confidentiality, no impact to integrity, no impact to availability, and requires no user interaction. Atlassian recommends that Jira Software Data Center customers upgrade to the latest version. If you are unable to do so, upgrade your instance to one of the specified supported fixed versions: Jira Software Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13 Jira Software Data Center 10.3: Upgrade to a release greater than or equal to 10.3.27 See the release notes (https://confluence.atlassian.com/jirasoftware/jira-software-data-cen",
   "title": null
  },
+ "CVE-2026-21628": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "Astroid Template Framework",
+  "cna_vendor": "astroidframe.work",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/AU:Y",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-434"
+  ],
+  "date_published": "2026-03-05T09:24:47.789Z",
+  "date_updated": "2026-03-05T14:30:16.055Z",
+  "description": "A improperly secured file management feature allows uploads of dangerous data types for unauthenticated users, leading to remote code execution.",
+  "title": "Extension - astroidframe.work - Unauthenticated Remote Code Execution in Astroid Framework 2.0.0 - 3.3.10 for Joomla"
+ },
  "CVE-2026-21643": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "FortiClientEMS",
@@ -84164,6 +84419,21 @@
   "date_updated": "2026-02-09T19:31:50.964Z",
   "description": "Fortinet FortiOS through 7.6.6 allows attackers to decrypt LDAP credentials stored in device configuration files, as exploited in the wild from 2025-12-16 through 2026 (by default, the encryption key is the same across all customers' installations). NOTE: the Supplier's position is that the instance of CWE-1394 is not a vulnerability because customers \"are supposed to enable\" a non-default option that eliminates the weakness. However, that non-default option can disrupt functionality as shown in the \"Managing FortiGates with private data encryption\" document, and is therefore intentionally not a default option.",
   "title": null
+ },
+ "CVE-2026-25856": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "openbullet2",
+  "cna_vendor": "openbullet",
+  "cvss_score": 8.7,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-94"
+  ],
+  "date_published": "2026-06-08T16:50:42.870Z",
+  "date_updated": "2026-07-14T15:53:51.493Z",
+  "description": "OpenBullet2 through version 0.3.2 contains an authenticated remote code execution vulnerability that allows authenticated users to execute arbitrary C# code on the server host by creating or modifying job configurations. Attackers can leverage the plain C# execution mode, which lacks reference filtering or API restrictions, to access the file system, spawn processes, and invoke arbitrary .NET APIs as the process user.",
+  "title": "OpenBullet2 0.3.2 Authenticated RCE via Job Configuration Interface"
  },
  "CVE-2026-25895": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -85806,7 +86076,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-15T11:36:12.058529+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -86092,7 +86362,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-15T11:36:12.058529+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -86242,7 +86512,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-15T11:36:12.058529+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -86302,7 +86572,7 @@
   "title": "HT Mega < 3.0.7 \u2013 Unauthenticated PII Disclosure"
  },
  "CVE-2026-41089": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2022, 23H2 Edition (Server Core installation); Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -86312,22 +86582,22 @@
    "CWE-121"
   ],
   "date_published": "2026-05-12T16:58:50.091Z",
-  "date_updated": "2026-11-30T17:32:06.486Z",
+  "date_updated": "2026-12-15T22:57:27.628Z",
   "description": "Stack-based buffer overflow in Windows Netlogon allows an unauthorized attacker to execute code over a network.",
   "title": "Windows Netlogon Remote Code Execution Vulnerability"
  },
  "CVE-2026-41091": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft Malware Protection Engine",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
   "cvss_version": "3.1",
   "cwes": [
    "CWE-59"
   ],
   "date_published": "2026-05-20T13:09:13.634Z",
-  "date_updated": "2026-11-30T17:32:45.146Z",
+  "date_updated": "2026-12-15T22:58:04.983Z",
   "description": "Improper link resolution before file access ('link following') in Microsoft Defender allows an authorized attacker to elevate privileges locally.",
   "title": "Microsoft Defender Elevation of Privilege Vulnerability"
  },
@@ -86361,6 +86631,21 @@
   "date_updated": "2026-11-20T19:33:31.593Z",
   "description": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
   "title": "iControl REST vulnerability"
+ },
+ "CVE-2026-41268": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "Flowise",
+  "cna_vendor": "FlowiseAI",
+  "cvss_score": 7.7,
+  "cvss_vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
+  "cvss_version": "3.0",
+  "cwes": [
+   "CWE-20"
+  ],
+  "date_published": "2026-04-23T19:13:36.220Z",
+  "date_updated": "2026-04-23T20:19:47.223Z",
+  "description": "Flowise is a drag & drop user interface to build a customized large language model flow. Prior to 3.1.0, Flowise is vulnerable to a critical unauthenticated remote command execution (RCE) vulnerability. It can be exploited via a parameter override bypass using the FILE-STORAGE:: keyword combined with a NODE_OPTIONS environment variable injection. This allows for the execution of arbitrary system commands with root privileges within the containerized Flowise instance, requiring only a single HTTP request and no authentication or knowledge of the instance. This vulnerability is fixed in 3.1.0.",
+  "title": "Flowise: Flowise Parameter Override Bypass Remote Command Execution"
  },
  "CVE-2026-41492": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -86697,7 +86982,7 @@
   "title": "Arelle < 2.39.10 Unauthenticated RCE via /rest/configure"
  },
  "CVE-2026-42897": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft Exchange Server 2016 Cumulative Update 23; Microsoft Exchange Server 2019 Cumulative Update 14; Microsoft Exchange Server 2019 Cumulative Update 15; Microsoft Exchange Server Subscription Edition RTM",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -86707,7 +86992,7 @@
    "CWE-79"
   ],
   "date_published": "2026-05-14T17:00:36.515Z",
-  "date_updated": "2026-11-30T17:32:16.962Z",
+  "date_updated": "2026-12-15T22:57:37.810Z",
   "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
@@ -87066,7 +87351,7 @@
   "title": "WordPress Gift Cards For WooCommerce Pro plugin <= 4.2.6 - Arbitrary File Upload vulnerability"
  },
  "CVE-2026-45498": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft Defender Antimalware Platform",
   "cna_vendor": "Microsoft",
   "cvss_score": 4,
@@ -87076,7 +87361,7 @@
    "CWE-400"
   ],
   "date_published": "2026-05-20T13:09:12.903Z",
-  "date_updated": "2026-11-30T17:32:17.830Z",
+  "date_updated": "2026-12-15T22:57:38.673Z",
   "description": "Uncontrolled resource consumption in Microsoft Defender allows an unauthorized attacker to deny service locally.",
   "title": "Microsoft Defender Denial of Service Vulnerability"
  },
@@ -87096,7 +87381,7 @@
   "title": "Windows Collaborative Translation Framework (CTFMON) Elevation of Privilege Vulnerability"
  },
  "CVE-2026-45659": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -87106,7 +87391,7 @@
    "CWE-502"
   ],
   "date_published": "2026-05-22T22:04:33.517Z",
-  "date_updated": "2026-11-30T17:32:44.699Z",
+  "date_updated": "2026-12-15T22:58:04.549Z",
   "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Remote Code Execution Vulnerability"
  },
@@ -87890,7 +88175,7 @@
   "title": "Langflow - Path Traversal Arbitrary File Write via upload_user_file"
  },
  "CVE-2026-50522": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -87900,7 +88185,7 @@
    "CWE-502"
   ],
   "date_published": "2026-07-14T17:05:27.656Z",
-  "date_updated": "2026-11-19T22:16:24.390Z",
+  "date_updated": "2026-12-15T22:58:48.179Z",
   "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Remote Code Execution Vulnerability"
  },
@@ -88244,7 +88529,7 @@
   "title": "SiYuan: Path Traversal via Double URL Encoding in /assets/*path (publish mode arbitrary file\u2500read)"
  },
  "CVE-2026-54121": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -88254,7 +88539,7 @@
    "CWE-285"
   ],
   "date_published": "2026-07-14T17:08:20.916Z",
-  "date_updated": "2026-11-19T22:18:35.850Z",
+  "date_updated": "2026-12-15T23:01:05.141Z",
   "description": "Improper authorization in Active Directory Certificate Services (AD CS) allows an authorized attacker to elevate privileges over a network.",
   "title": "Active Directory Certificate Services Elevation of Privilege Vulnerability"
  },
@@ -88413,7 +88698,7 @@
   "title": "WordPress Filter & Grids plugin <= 3.11.5 - SQL Injection vulnerability"
  },
  "CVE-2026-55040": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.1,
@@ -88423,7 +88708,7 @@
    "CWE-1390"
   ],
   "date_published": "2026-07-14T17:09:00.641Z",
-  "date_updated": "2026-11-19T22:19:06.538Z",
+  "date_updated": "2026-12-15T23:01:38.881Z",
   "description": "Weak authentication in Microsoft Office SharePoint allows an unauthorized attacker to bypass a security feature over a network.",
   "title": "Microsoft SharePoint Server Security Feature Bypass Vulnerability"
  },
@@ -88628,7 +88913,7 @@
   "title": "WordPress Advance Product Search plugin <= 1.4.4 - SQL Injection vulnerability"
  },
  "CVE-2026-56155": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -88638,12 +88923,12 @@
    "CWE-1220"
   ],
   "date_published": "2026-07-14T17:05:11.702Z",
-  "date_updated": "2026-11-19T22:16:12.292Z",
+  "date_updated": "2026-12-15T22:58:35.033Z",
   "description": "Insufficient granularity of access control in Active Directory Federation Services (AD FS) allows an authorized attacker to elevate privileges locally.",
   "title": "Active Directory Federation Services Elevation of Privilege Vulnerability"
  },
  "CVE-2026-56164": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 5.3,
@@ -88653,7 +88938,7 @@
    "CWE-306"
   ],
   "date_published": "2026-07-14T17:05:12.313Z",
-  "date_updated": "2026-11-19T22:16:12.728Z",
+  "date_updated": "2026-12-15T22:58:35.566Z",
   "description": "Missing authentication for critical function in Microsoft Office SharePoint allows an unauthorized attacker to elevate privileges over a network.",
   "title": "Microsoft SharePoint Server Elevation of Privilege Vulnerability"
  },
@@ -89035,7 +89320,7 @@
   "title": "Blocksy Companion Pro < 2.1.47 Unauthenticated File Upload via save_attachments"
  },
  "CVE-2026-58644": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -89045,7 +89330,7 @@
    "CWE-502"
   ],
   "date_published": "2026-07-14T17:05:37.431Z",
-  "date_updated": "2026-11-19T22:16:30.866Z",
+  "date_updated": "2026-12-15T22:58:54.686Z",
   "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Remote Code Execution Vulnerability"
  },
@@ -89125,6 +89410,21 @@
   "date_updated": "2026-11-14T14:43:53.626Z",
   "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in BuddyBoss Buddyboss Platform buddyboss-platform allows Blind SQL Injection.This issue affects Buddyboss Platform: from n/a through 3.0.5.",
   "title": "WordPress Buddyboss Platform plugin <= 3.0.5 - SQL Injection vulnerability"
+ },
+ "CVE-2026-59526": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "MapSVG",
+  "cna_vendor": "PT Norther Lights Production",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-07-23T11:18:18.903Z",
+  "date_updated": "2026-12-15T17:04:47.464Z",
+  "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in PT Norther Lights Production MapSVG mapsvg allows Blind SQL Injection.This issue affects MapSVG: from n/a through 8.14.0.",
+  "title": "WordPress MapSVG plugin <= 8.14.0 - SQL Injection vulnerability"
  },
  "CVE-2026-59553": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -89523,7 +89823,7 @@
   "title": "fastapi-code-generator: Import-time RCE via route path -> unescaped @app.get('...') decorator"
  },
  "CVE-2026-63520": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -89533,7 +89833,7 @@
    "CWE-20"
   ],
   "date_published": "2026-08-11T17:03:31.370Z",
-  "date_updated": "2026-12-09T16:48:31.951Z",
+  "date_updated": "2026-12-15T22:58:36.671Z",
   "description": "Improper input validation in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Server Remote Code Execution Vulnerability"
  },
@@ -89673,7 +89973,7 @@
   "title": "Traefik before v2.11.52 Authentication Bypass via ReplacePathRegex"
  },
  "CVE-2026-65660": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -89683,7 +89983,7 @@
    "CWE-94"
   ],
   "date_published": "2026-08-11T17:04:55.666Z",
-  "date_updated": "2026-12-09T16:49:42.128Z",
+  "date_updated": "2026-12-15T22:59:43.825Z",
   "description": "Improper control of generation of code ('code injection') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Server Remote Code Execution Vulnerability"
  },
@@ -90049,7 +90349,7 @@
   "title": "Sandbox Escape in ServiceNow AI Platform"
  },
  "CVE-2026-68820": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7,
@@ -90059,7 +90359,7 @@
    "CWE-416"
   ],
   "date_published": "2026-08-11T17:05:15.930Z",
-  "date_updated": "2026-12-09T16:49:59.388Z",
+  "date_updated": "2026-12-15T23:00:01.458Z",
   "description": "Use after free in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
   "title": "Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability"
  },
@@ -90109,7 +90409,7 @@
   "title": null
  },
  "CVE-2026-69836": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft Entra",
   "cna_vendor": "Microsoft",
   "cvss_score": 10,
@@ -90119,7 +90419,7 @@
    "CWE-502"
   ],
   "date_published": "2026-08-20T21:43:12.611Z",
-  "date_updated": "2026-12-09T16:48:38.644Z",
+  "date_updated": "2026-12-15T22:58:44.422Z",
   "description": "Deserialization of untrusted data in Microsoft Entra ID allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Entra ID Remote Code Execution Vulnerability"
  },
@@ -90801,6 +91101,23 @@
   "description": "The extension passes the raw value of a form field configured as \"This field contains the name of the sender\" directly into a Fluid View as template source, without any sanitization, and renders it. An anonymous, unauthenticated user can submit Fluid template syntax in that field to execute arbitrary Fluid ViewHelpers leading to disclosure of server configuration, environment variables and application source, and potentially remote code execution. Exploitation requires only that a form field is configured as the sender_name field, a common and default-adjacent Powermail configuration. No authentication or user interaction beyond a normal form submission is required. This vulnerability is reported to be actively exploited in the wild.",
   "title": "Server-Side Template Injection in extension \"powermail\" (powermail)"
  },
+ "CVE-2026-77244": {
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "cna_product": "mcp-atlassian",
+  "cna_vendor": "sooperset",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-287",
+   "CWE-303",
+   "CWE-862"
+  ],
+  "date_published": "2026-09-22T17:49:38.296Z",
+  "date_updated": "2026-09-23T14:38:20.138Z",
+  "description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to 0.22.0, the HTTP transport accepts requests without a verified user identity and downstream fetcher construction falls back to the operator's globally configured Jira or Confluence credentials. A network client that can reach the MCP endpoint can invoke Atlassian tools as the operator, including read and write operations available to that account. The advisory traces the vulnerable input and processing flow through UserTokenMiddleware, AtlassianOpaqueTokenVerifier, _get_fetcher, and streamable-http, which identify the affected entry points, controls, and code paths. This issue is fixed in version 0.22.0.",
+  "title": "[mcp-atlassian] Authentication bypass in HTTP transport: AtlassianOpaqueTokenVerifier accepts any non-empty token"
+ },
  "CVE-2026-77610": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "SemanticMediaWiki",
@@ -91178,7 +91495,7 @@
   "title": "Burst Statistics 3.4.0 - 3.4.1.1 - Authentication Bypass to Admin Account Takeover"
  },
  "CVE-2026-81963": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -91189,7 +91506,7 @@
    "CWE-284"
   ],
   "date_published": "2026-09-08T17:19:13.121Z",
-  "date_updated": "2026-12-09T16:54:54.632Z",
+  "date_updated": "2026-12-15T23:07:00.345Z",
   "description": "Improper link resolution before file access ('link following') in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
   "title": "Windows Update Stack Elevation of Privilege Vulnerability"
  },
@@ -91813,7 +92130,7 @@
   "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in GitLab"
  },
  "CVE-2026-85880": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -91824,7 +92141,7 @@
    "CWE-908"
   ],
   "date_published": "2026-09-08T17:14:21.465Z",
-  "date_updated": "2026-12-09T16:51:04.372Z",
+  "date_updated": "2026-12-15T23:03:05.964Z",
   "description": "Heap-based buffer overflow in Windows ALPC allows an authorized attacker to elevate privileges locally.",
   "title": "Windows Advanced Local Procedure Call (ALPC) Elevation of Privilege Vulnerability"
  },
@@ -92974,7 +93291,7 @@
   "title": "WordPress GiveWP plugin <= 4.16.9 - Sensitive Data Exposure vulnerability"
  },
  "CVE-2026-96951": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T07:06:28.783912+00:00",
   "cna_product": "Microsoft Edge (Chromium-based); Outlook.com; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -92984,7 +93301,7 @@
    "CWE-77"
   ],
   "date_published": "2026-10-13T19:01:26.801Z",
-  "date_updated": "2026-12-09T16:55:38.231Z",
+  "date_updated": "2026-12-15T23:10:57.730Z",
   "description": "Improper neutralization of special elements used in a command ('command injection') in Windows Shell allows an unauthorized attacker to bypass a security feature over a network.",
   "title": "Windows Shell Security Feature Bypass Vulnerability"
  },
