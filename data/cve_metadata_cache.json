@@ -30140,6 +30140,21 @@
   "description": "Pi-hole Web v4.3.2 (aka AdminLTE) allows Remote Code Execution by privileged dashboard users via a crafted DHCP static lease.",
   "title": null
  },
+ "CVE-2020-8863": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "Multiple Routers",
+  "cna_vendor": "D-Link",
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.0",
+  "cwes": [
+   "CWE-303"
+  ],
+  "date_published": "2020-03-23T20:25:23.000Z",
+  "date_updated": "2024-08-04T10:12:10.996Z",
+  "description": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of D-Link DIR-867, DIR-878, and DIR-882 routers with firmware 1.10B04. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of HNAP login requests. The issue results from the lack of proper implementation of the authentication algorithm. An attacker can leverage this vulnerability to escalate privileges and execute code in the context of the router. Was ZDI-CAN-9470.",
+  "title": null
+ },
  "CVE-2020-8949": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n/a",
@@ -38698,7 +38713,7 @@
   "title": "Ad Inserter < 2.7.10 - Reflected Cross-Site Scripting"
  },
  "CVE-2022-0342": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "USG/ZyWALL series firmware; USG FLEX series firmware; ATP series firmware; VPN series firmware; NSG series firmware",
   "cna_vendor": "Zyxel",
   "cvss_score": 9.8,
@@ -38708,7 +38723,7 @@
    "CWE-287"
   ],
   "date_published": "2022-03-28T12:05:11.000Z",
-  "date_updated": "2024-08-02T23:25:40.167Z",
+  "date_updated": "2026-12-16T18:41:47.745Z",
   "description": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.",
   "title": null
  },
@@ -41733,6 +41748,21 @@
   "description": "The socket connection handler in aswArPot.sys in the Avast and AVG Windows Anti Rootkit driver before 22.1 allows local attackers to execute arbitrary code in kernel mode or cause a denial of service (memory corruption and OS crash) due to a double fetch vulnerability at aswArPot+0xbb94.",
   "title": null
  },
+ "CVE-2022-26771": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "watchOS",
+  "cna_vendor": "Apple",
+  "cvss_score": 8.4,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-787"
+  ],
+  "date_published": "2022-05-26T19:26:34.000Z",
+  "date_updated": "2026-12-16T18:40:47.900Z",
+  "description": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges.",
+  "title": null
+ },
  "CVE-2022-26809": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Windows 10 Version 1809; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows 10 Version 1909; Windows 10 Version 21H1; Windows Server 2022; Windows 10 Version 20H2; Windows Server version 20H2; Windows 11 version 21H2; Windows 10 Version 21H2; Windows 10 Version 1507; Windows 10 Version 1607; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows 7; Windows 7 Service Pack 1; Windows 8.1; Windows Server 2008 Service Pack 2; Windows Server 2008 Service Pack 2 (Server Core installation); Windows Server 2008  Service Pack 2; Windows Server 2008 R2 Service Pack 1; Windows Server 2008 R2 Service Pack 1 (Server Core installation); Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation)",
@@ -43031,6 +43061,21 @@
   "date_updated": "2025-05-06T15:43:16.746Z",
   "description": "The WordPress Classifieds Plugin WordPress plugin before 4.3 does not properly sanitise and escape some parameters before using them in a SQL statement via an AJAX action available to unauthenticated users and when a specific premium module is active, leading to a SQL injection",
   "title": "AWP Classifieds Plugin < 4.3 - Unauthenticated SQLi"
+ },
+ "CVE-2022-32793": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "macOS; tvOS; watchOS",
+  "cna_vendor": "Apple",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-787"
+  ],
+  "date_published": "2022-08-24T00:00:00.000Z",
+  "date_updated": "2026-12-16T18:40:47.750Z",
+  "description": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.",
+  "title": null
  },
  "CVE-2022-32893": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -52834,7 +52879,7 @@
   "title": "D-Link DAR-8000-10 sys1.php os command injection"
  },
  "CVE-2023-45648": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "Apache Tomcat",
   "cna_vendor": "Apache Software Foundation",
   "cvss_score": 5.3,
@@ -52844,7 +52889,7 @@
    "CWE-20"
   ],
   "date_published": "2023-10-10T18:38:34.097Z",
-  "date_updated": "2025-10-29T12:00:47.484Z",
+  "date_updated": "2026-12-16T18:41:28.123Z",
   "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially crafted, invalid trailer header could cause Tomcat to treat a single request as multiple requests leading to the possibility of request smuggling when behind a reverse proxy. Older, EOL versions may also be affected. Users are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
   "title": "Apache Tomcat: Trailer header parsing too lenient"
  },
@@ -58184,7 +58229,7 @@
   "title": "WordPress Bricks Theme <= 1.9.6 - Unauthenticated Remote Code Execution (RCE) vulnerability"
  },
  "CVE-2024-25608": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "Portal; DXP",
   "cna_vendor": "Liferay",
   "cvss_score": 6.1,
@@ -58194,7 +58239,7 @@
    "CWE-601"
   ],
   "date_published": "2024-02-20T09:26:10.743Z",
-  "date_updated": "2024-08-01T23:44:09.704Z",
+  "date_updated": "2026-12-16T18:41:08.653Z",
   "description": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect.",
   "title": null
  },
@@ -59713,6 +59758,21 @@
   "description": "Unrestricted Upload of File with Dangerous Type vulnerability in J.N. Breetvelt a.K.A. OpaJaap WP Photo Album Plus.This issue affects WP Photo Album Plus: from n/a through 8.7.01.001.",
   "title": "WordPress WP Photo Album Plus plugin <= 8.7.01.001 - Unauth. Arbitrary File Upload vulnerability"
  },
+ "CVE-2024-3157": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "Chrome",
+  "cna_vendor": "Google",
+  "cvss_score": 8.3,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-787"
+  ],
+  "date_published": "2024-04-10T18:41:38.145Z",
+  "date_updated": "2026-12-16T18:40:48.044Z",
+  "description": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)",
+  "title": null
+ },
  "CVE-2024-31750": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n/a",
@@ -61006,7 +61066,7 @@
   "title": "WordPress GiveWP plugin <= 3.14.1 - Unauthenticated PHP Object Injection vulnerability"
  },
  "CVE-2024-37152": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "argo-cd",
   "cna_vendor": "argoproj",
   "cvss_score": 5.3,
@@ -61017,7 +61077,7 @@
    "CWE-306"
   ],
   "date_published": "2024-06-06T15:33:29.843Z",
-  "date_updated": "2024-08-02T03:50:55.946Z",
+  "date_updated": "2026-12-16T18:41:17.208Z",
   "description": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. The vulnerability allows unauthorized access to the sensitive settings exposed by /api/v1/settings endpoint without authentication. All sensitive settings are hidden except passwordPattern. This vulnerability is fixed in 2.11.3, 2.10.12, and 2.9.17.",
   "title": "Unauthenticated Access to sensitive settings in Argo CD"
  },
@@ -61668,7 +61728,7 @@
   "title": "CodiMD - Missing Image Access Controls and Unauthorized Image Access"
  },
  "CVE-2024-38474": {
-  "checked_at": "2026-12-12T02:03:37.509673+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "Apache HTTP Server",
   "cna_vendor": "Apache Software Foundation",
   "cvss_score": 8.1,
@@ -61678,7 +61738,7 @@
    "CWE-116"
   ],
   "date_published": "2024-07-01T18:14:47.004Z",
-  "date_updated": "2026-12-11T16:32:09.725Z",
+  "date_updated": "2026-12-16T18:41:00.356Z",
   "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in directories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI. Users are recommended to upgrade to version 2.4.60, which fixes this issue. Some RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
   "title": "Apache HTTP Server weakness with encoded question marks in backreferences"
  },
@@ -66405,6 +66465,21 @@
   "description": "An OS command injection vulnerability in Palo Alto Networks Expedition allows an unauthenticated attacker to run arbitrary OS commands as root in Expedition, resulting in disclosure of usernames, cleartext passwords, device configurations, and device API keys of PAN-OS firewalls.",
   "title": "Expedition: Unauthenticated OS Command Injection Vulnerability Leads to Firewall Credential Disclosure"
  },
+ "CVE-2024-9464": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "Expedition",
+  "cna_vendor": "Palo Alto Networks",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:N/SA:N/AU:N/R:U/V:C/RE:H/U:Amber",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-78"
+  ],
+  "date_published": "2024-10-09T17:03:33.904Z",
+  "date_updated": "2024-10-18T15:40:20.097Z",
+  "description": "An OS command injection vulnerability in Palo Alto Networks Expedition allows an authenticated attacker to run arbitrary OS commands as root in Expedition, resulting in disclosure of usernames, cleartext passwords, device configurations, and device API keys of PAN-OS firewalls.",
+  "title": "Expedition: Authenticated OS Command Injection Vulnerability Leads to Firewall Admin Credential Disclosure"
+ },
  "CVE-2024-9465": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Expedition",
@@ -70248,7 +70323,7 @@
   "title": "XWiki allows unregistered users to access private pages information through REST endpoint"
  },
  "CVE-2025-29927": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "next.js",
   "cna_vendor": "vercel",
   "cvss_score": 9.1,
@@ -70258,7 +70333,7 @@
    "CWE-285"
   ],
   "date_published": "2025-03-21T14:34:49.570Z",
-  "date_updated": "2025-04-08T15:17:05.315Z",
+  "date_updated": "2026-12-16T18:40:48.326Z",
   "description": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.",
   "title": "Authorization Bypass in Next.js Middleware"
  },
@@ -72295,7 +72370,7 @@
   "title": "Wangshen SecGate 3600 g=log_export_file path traversal"
  },
  "CVE-2025-4123": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "Grafana",
   "cna_vendor": "Grafana",
   "cvss_score": 7.6,
@@ -72306,7 +72381,7 @@
    "CWE-601"
   ],
   "date_published": "2025-05-22T07:44:09.491Z",
-  "date_updated": "2026-04-29T19:56:35.801Z",
+  "date_updated": "2026-12-16T18:40:49.379Z",
   "description": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. If the Grafana Image Renderer plugin is installed, it is possible to exploit the open redirect to achieve a full read SSRF. The default Content-Security-Policy (CSP) in Grafana will block the XSS though the `connect-src` directive.",
   "title": null
  },
@@ -72719,7 +72794,7 @@
   "title": null
  },
  "CVE-2025-4388": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "Portal; DXP",
   "cna_vendor": "Liferay",
   "cvss_score": 6.9,
@@ -72729,7 +72804,7 @@
    "CWE-79"
   ],
   "date_published": "2025-05-06T18:01:18.908Z",
-  "date_updated": "2025-05-06T19:38:35.218Z",
+  "date_updated": "2026-12-16T18:40:49.565Z",
   "description": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web.",
   "title": null
  },
@@ -72854,7 +72929,7 @@
   "title": null
  },
  "CVE-2025-4576": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "Portal; DXP",
   "cna_vendor": "Liferay",
   "cvss_score": 6.9,
@@ -72864,7 +72939,7 @@
    "CWE-79"
   ],
   "date_published": "2025-08-08T15:42:34.497Z",
-  "date_updated": "2025-08-08T16:07:00.233Z",
+  "date_updated": "2026-12-16T18:40:49.207Z",
   "description": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.133, and Liferay DXP 2025.Q1.0 through 2025.Q1.4 ,2024.Q4.0 through 2024.Q4.7, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.15, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/blogs/blogs-web/src/main/resources/META-INF/resources/blogs/entry_cover_image_caption.jsp",
   "title": null
  },
@@ -72959,7 +73034,7 @@
   "title": null
  },
  "CVE-2025-46337": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "ADOdb",
   "cna_vendor": "ADOdb",
   "cvss_score": 10,
@@ -72969,7 +73044,7 @@
    "CWE-89"
   ],
   "date_published": "2025-05-01T17:20:10.658Z",
-  "date_updated": "2025-05-26T18:03:45.346Z",
+  "date_updated": "2026-12-16T18:40:51.885Z",
   "description": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.",
   "title": "SQL injection in ADOdb PostgreSQL driver pg_insert_id() method"
  },
@@ -74339,7 +74414,7 @@
   "title": "Adobe Commerce | Improper Input Validation (CWE-20)"
  },
  "CVE-2025-54249": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "Adobe Experience Manager",
   "cna_vendor": "Adobe",
   "cvss_score": 6.5,
@@ -74349,7 +74424,7 @@
    "CWE-918"
   ],
   "date_published": "2025-09-09T16:36:26.875Z",
-  "date_updated": "2025-09-09T17:09:21.959Z",
+  "date_updated": "2026-12-16T18:40:49.049Z",
   "description": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowing unauthorized read access.",
   "title": "Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)"
  },
@@ -78106,6 +78181,21 @@
   "description": "SiteGuard Server Edition contains an OS command injection vulnerability, which may allow an attacker to execute arbitrary OS commands with root or SYSTEM privileges on the system running the affected product.",
   "title": null
  },
+ "CVE-2026-107105": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "Trellix HX Console",
+  "cna_vendor": "Trellix",
+  "cvss_score": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-288"
+  ],
+  "date_published": "2026-12-14T19:31:07.098Z",
+  "date_updated": "2026-12-15T15:31:35.734Z",
+  "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+  "title": null
+ },
  "CVE-2026-107328": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Langflow OSS",
@@ -79531,6 +79621,21 @@
   "description": "WordPress Core is vulnerable to Remote Code Execution in versions 4.7 through 7.1.3. This is due to predictable, web-accessible staging paths used during full-package core upgrades. This makes it possible for unauthenticated attackers to execute code on the server during the upgrade window.",
   "title": "WordPress Core 4.7.0 - 7.1.3 - Unauthenticated Upgrade-Window Staged-Installer Remote Code Execution"
  },
+ "CVE-2026-120017": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+  "cna_vendor": "SAP_SE",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-347"
+  ],
+  "date_published": "2026-11-10T00:43:09.084Z",
+  "date_updated": "2026-12-16T18:40:48.186Z",
+  "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
+  "title": "Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)"
+ },
  "CVE-2026-120043": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Affiliate Program Suite \u2014 SliceWP Affiliates",
@@ -79575,6 +79680,21 @@
   "date_updated": "2026-11-05T19:09:21.936Z",
   "description": "Sogou Input Method for Windows contains a vulnerability in the configuration retrieval mechanism of its SGTool.exe component. The application retrieves configuration data over unencrypted HTTP connections, allowing an attacker capable of manipulating network traffic to replace legitimate server responses with malicious configurations. An attacker can exploit this vulnerability to instruct SGTool.exe to download attacker-controlled files to arbitrary locations, including paths used by legitimate application components. This can result in arbitrary code execution when the downloaded files are subsequently executed or loaded by the application.",
   "title": "Insecure HTTP configuration retrieval in Sogou Input Method allows arbitrary code execution"
+ },
+ "CVE-2026-120442": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "ape-volo-admin",
+  "cna_vendor": "xianhc",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-1394"
+  ],
+  "date_published": "2026-11-02T14:29:03.407Z",
+  "date_updated": "2026-11-05T21:39:20.223Z",
+  "description": "ape-volo-admin before 3.6.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge administrator tokens using a hardcoded JWT signing key in appsettings.json. Attackers can sign tokens offline with the jti claim set to the seeded administrator id to gain full API control over users, roles, permissions and data.",
+  "title": "ape-volo-admin before 3.6.1 Hardcoded JWT Signing Key Authentication Bypass"
  },
  "CVE-2026-120446": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -79956,6 +80076,21 @@
   "date_updated": "2026-12-16T04:55:20.483Z",
   "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco Cloud Platform 5.1.x: fixed in KB463501 VMware Telco Cloud Platform 5.2: fixed in KB463501 VMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
   "title": "vCenter authentication-bypass vulnerability"
+ },
+ "CVE-2026-123910": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "VMware ESX; VMware Cloud Foundation; VMware Telco Cloud Platform",
+  "cna_vendor": "VMware",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-787"
+  ],
+  "date_published": "2026-11-26T10:08:19.251Z",
+  "date_updated": "2026-12-01T11:32:15.796Z",
+  "description": "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735 VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133 VMware ESX 8.0: fixed in ESXi80U3m-25926933 VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco Cloud Platform 5.1.x: fixed in KB463501",
+  "title": "ESX heap out-of-bounds write vulnerability"
  },
  "CVE-2026-124002": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -80823,6 +80958,21 @@
   "description": "Flowise 3.1.3 through 3.1.4 contains an information disclosure vulnerability that allows unauthenticated attackers to read MCP server bearer tokens via the GET /api/v1/public-chatflows/:id handler. Attackers can use the leaked mcpServerConfig token on the POST /api/v1/mcp/:chatflowId route to invoke chatflows, bypassing API key protection and consuming the owner's model quota.",
   "title": "Flowise 3.1.3 through 3.1.4 MCP Server Token Disclosure via Public Chatflow Endpoint"
  },
+ "CVE-2026-131524": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software; Cisco Secure Firewall Threat Defense (FTD) Software",
+  "cna_vendor": "Cisco",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-122"
+  ],
+  "date_published": "2026-12-16T16:22:30.168Z",
+  "date_updated": "2026-12-16T18:42:34.227Z",
+  "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+  "title": "Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability"
+ },
  "CVE-2026-131530": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Cisco Secure Email",
@@ -81578,7 +81728,7 @@
   "title": "WordPress LuckyWP Table of Contents plugin < 2.1.15 - Cross Site Scripting (XSS) vulnerability"
  },
  "CVE-2026-138269": {
-  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -81650,6 +81800,21 @@
   "date_updated": "2026-12-07T08:40:25.036Z",
   "description": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows PHP Local File Inclusion.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.23.",
   "title": "WordPress VikBooking Hotel Booking Engine & PMS plugin < 1.8.23 - Local File Inclusion vulnerability"
+ },
+ "CVE-2026-138524": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "Prevent Direct Access",
+  "cna_vendor": "WP Folio Team",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-22"
+  ],
+  "date_published": "2026-12-11T09:09:28.190Z",
+  "date_updated": "2026-12-16T07:00:54.460Z",
+  "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Folio Team Prevent Direct Access prevent-direct-access allows Path Traversal.This issue affects Prevent Direct Access: from n/a before 2.8.9.3.",
+  "title": "WordPress Prevent Direct Access plugin < 2.8.9.3 - Arbitrary File Download vulnerability"
  },
  "CVE-2026-138540": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -81878,6 +82043,21 @@
   "date_updated": "2026-12-02T15:52:09.569Z",
   "description": "CodeIgniter4 before 4.7.5 has an upload validation bypass: the is_image and mime_in rules accept filenames whose trailing dots conceal a PHP extension, and these rules and ext_in accept a PHP extension before the final image extension. Attackers can upload such files to achieve remote code execution when applications keep client-supplied filenames in a web directory that executes PHP.",
   "title": "CodeIgniter4 before 4.7.5 Upload Validation Bypass via Trailing Dots and PHP Extensions"
+ },
+ "CVE-2026-142383": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "FortiWeb",
+  "cna_vendor": "Fortinet",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-22"
+  ],
+  "date_published": "2026-12-09T21:58:39.772Z",
+  "date_updated": "2026-12-16T18:41:56.932Z",
+  "description": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+  "title": null
  },
  "CVE-2026-142596": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -82768,8 +82948,8 @@
   "title": "Tutor LMS <= 4.0.5 - Unauthenticated Remote Code Execution via 'template' and 'data' POST Parameters"
  },
  "CVE-2026-16795": {
-  "checked_at": "2026-12-15T15:12:15.561820+00:00",
-  "cna_product": "Quiz Maker - Pro (Business); Quiz Maker Developer; Quiz Maker Agency",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "Quiz Maker - Pro (Business); Quiz Maker - Pro (Developer); Quiz Maker - Pro (Agency)",
   "cna_vendor": "AYS Pro Plugins",
   "cvss_score": 7.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
@@ -82778,7 +82958,7 @@
    "CWE-89"
   ],
   "date_published": "2026-12-11T05:30:46.335Z",
-  "date_updated": "2026-12-15T11:37:16.113Z",
+  "date_updated": "2026-12-16T17:56:37.452Z",
   "description": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and including, 21.8.6 (Developer), and up to, and including, 31.8.6 (Agency) due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
   "title": "Quiz Maker Business, Developer, and Agency <= (Multiple Versions) - Unauthenticated SQL Injection via 'user_id' Parameter"
  },
@@ -86076,7 +86256,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -86362,7 +86542,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -86512,7 +86692,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-16T07:06:28.783912+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -86618,7 +86798,7 @@
   "title": "Rclone: Unauthenticated options/set allows runtime auth bypass, leading to sensitive operations and command execution"
  },
  "CVE-2026-41225": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "BIG-IP",
   "cna_vendor": "F5",
   "cvss_score": 8.6,
@@ -86628,7 +86808,7 @@
    "CWE-648"
   ],
   "date_published": "2026-05-13T14:12:37.945Z",
-  "date_updated": "2026-11-20T19:33:31.593Z",
+  "date_updated": "2026-12-16T18:40:48.905Z",
   "description": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
   "title": "iControl REST vulnerability"
  },
@@ -86814,6 +86994,22 @@
   "date_updated": "2026-05-01T18:22:51.500Z",
   "description": "mod_sql in ProFTPD before 1.3.9a allows remote attackers to execute arbitrary code via a username, in scenarios where there is logging of USER requests with an expansion such as %U, and the SQL backend allows commands (e.g., COPY TO PROGRAM).",
   "title": null
+ },
+ "CVE-2026-42203": {
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
+  "cna_product": "litellm",
+  "cna_vendor": "BerriAI",
+  "cvss_score": 8.6,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-1336",
+   "CWE-94"
+  ],
+  "date_published": "2026-05-08T03:36:58.648Z",
+  "date_updated": "2026-07-15T00:58:06.313Z",
+  "description": "LiteLLM is a proxy server (AI Gateway) to call LLM APIs in OpenAI (or native) format. From version 1.80.5 to before version 1.83.7, the POST /prompts/test endpoint accepted user-supplied prompt templates and rendered them without sandboxing. A crafted template could run arbitrary code inside the LiteLLM Proxy process. The endpoint only checks that the caller presents a valid proxy API key, so any authenticated user could reach it. Depending on how the proxy is deployed, this could expose secrets in the process environment (such as provider API keys or database credentials) and allow commands to be run on the host. This issue has been patched in version 1.83.7.",
+  "title": "LiteLLM: Server-Side Template Injection in /prompts/test endpoint"
  },
  "CVE-2026-42208": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -89183,7 +89379,7 @@
   "title": "WordPress MailOptin plugin <= 1.2.77.3 - Privilege Escalation vulnerability"
  },
  "CVE-2026-58072": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "Service Provider Console",
   "cna_vendor": "Veeam",
   "cvss_score": 9,
@@ -89193,12 +89389,12 @@
    "CWE-22"
   ],
   "date_published": "2026-08-04T15:56:03.652Z",
-  "date_updated": "2026-08-05T03:57:05.326Z",
+  "date_updated": "2026-12-16T18:40:48.618Z",
   "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
   "title": null
  },
  "CVE-2026-58073": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "Service Provider Console",
   "cna_vendor": "Veeam",
   "cvss_score": 9.5,
@@ -89208,7 +89404,7 @@
    "CWE-288"
   ],
   "date_published": "2026-08-04T15:56:03.546Z",
-  "date_updated": "2026-08-05T03:57:08.825Z",
+  "date_updated": "2026-12-16T18:40:48.765Z",
   "description": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
   "title": null
  },
@@ -92296,7 +92492,7 @@
   "title": "CVE-2026-86793"
  },
  "CVE-2026-86934": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-16T19:14:33.986009+00:00",
   "cna_product": "FileMaker Server",
   "cna_vendor": "Claris",
   "cvss_score": 9.1,
@@ -92306,7 +92502,7 @@
    "CWE-639"
   ],
   "date_published": "2026-09-23T17:20:20.178Z",
-  "date_updated": "2026-09-24T14:40:04.774Z",
+  "date_updated": "2026-12-16T18:40:48.479Z",
   "description": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3.",
   "title": null
  },
