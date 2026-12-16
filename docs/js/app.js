@@ -1265,10 +1265,11 @@ setupShareLink("share-line", (url, text) =>
 setupShareLink("share-facebook", (url) =>
   `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`);
 
-// No row cap here -- unlike Vulnrichment Viewer (~162k rows, where a cap
-// guards against accidentally exporting a huge file), this dataset is
-// the union of 4 KEV catalogs, only ~5,000-6,000 rows total, so even a
-// fully unfiltered export is a small, fast CSV.
+// No row cap: this dataset is the union of 4 KEV catalogs, about 6,400
+// rows in all (2026-12), so even a fully unfiltered export is a small,
+// fast CSV. (Vulnrichment Viewer, about 240,000 rows, had a 5,000-row cap
+// until 2026-12-16. It has none now either; its button says "Exporting…"
+// while the file is built, which there takes seconds.)
 const exportStatus = document.getElementById("export-status");
 
 document.getElementById("export-csv").addEventListener("click", () => {
