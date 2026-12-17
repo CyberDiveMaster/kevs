@@ -11285,6 +11285,19 @@
   "description": "SQL injection vulnerability in Joomla! 3.2 before 3.4.4 allows remote attackers to execute arbitrary SQL commands via unspecified vectors, a different vulnerability than CVE-2015-7297.",
   "title": null
  },
+ "CVE-2015-8103": {
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2015-11-25T20:00:00.000Z",
+  "date_updated": "2024-08-06T08:13:31.034Z",
+  "description": "The Jenkins CLI subsystem in Jenkins before 1.638 and LTS before 1.625.2 allows remote attackers to execute arbitrary code via a crafted serialized Java object, related to a problematic webapps/ROOT/WEB-INF/lib/commons-collections-*.jar file and the \"Groovy variant in 'ysoserial'\".",
+  "title": null
+ },
  "CVE-2015-8351": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n/a",
@@ -46247,6 +46260,22 @@
   "date_updated": "2026-11-18T16:30:14.810Z",
   "description": "SLiMS Senayan Library Management System 9.4.0 before 9.4.2 contains a reflected cross-site scripting vulnerability in the destination parameter of /index.php?p=member, which is echoed unmodified into the login form action attribute. Unauthenticated attackers can craft a malicious destination value to inject script and hijack PHPSESSID sessions of victims who access the link. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "SLiMS 9.4.0 < 9.4.2 Reflected XSS via member login destination parameter"
+ },
+ "CVE-2022-51036": {
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
+  "cna_product": "Landray Office Automation (OA)",
+  "cna_vendor": "Shenzhen Landray Software Co., Ltd.",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-94",
+   "CWE-306"
+  ],
+  "date_published": "2026-12-17T19:05:50.343Z",
+  "date_updated": "2026-12-17T19:05:50.343Z",
+  "description": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-06-26 (UTC).",
+  "title": "Landray OA Unauthenticated Remote Code Execution via treexml.tmpl"
  },
  "CVE-2023-0037": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -81228,6 +81257,21 @@
   "description": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
   "title": null
  },
+ "CVE-2026-133146": {
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
+  "cna_product": "PingAM",
+  "cna_vendor": "Ping Identity",
+  "cvss_score": 9.5,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-184"
+  ],
+  "date_published": "2026-12-17T16:05:59.261Z",
+  "date_updated": "2026-12-17T21:01:45.982Z",
+  "description": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+  "title": "Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments"
+ },
  "CVE-2026-133275": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "MiCollab",
@@ -82675,7 +82719,7 @@
   "title": "User Registration & Membership <= 5.1.2 - Unauthenticated Privilege Escalation via Membership Registration"
  },
  "CVE-2026-149344": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
   "cna_product": "Regular Labs Library extension for Joomla",
   "cna_vendor": "regularlabs.com",
   "cvss_score": 9.2,
@@ -82685,7 +82729,7 @@
    "CWE-98"
   ],
   "date_published": "2026-12-17T10:53:50.388Z",
-  "date_updated": "2026-12-17T10:53:50.388Z",
+  "date_updated": "2026-12-17T20:40:32.141Z",
   "description": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039 - The AJAX handler of the system plugin included a field file whose name was taken from the request without filtering, allowing path traversal to arbitrary local PHP files. Depending on the server setup, for example an available pearcmd.php, this could be used to execute code. The issue has been exploited in the wild. The Joomla 3 version of the library is end of life and no fix is available.",
   "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
  },
@@ -82766,7 +82810,7 @@
   "title": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection"
  },
  "CVE-2026-151754": {
-  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
   "cna_product": "Email Security Gateway (ESG)",
   "cna_vendor": "Barracuda Networks",
   "cvss_score": 9.2,
@@ -82777,7 +82821,7 @@
    "CWE-306"
   ],
   "date_published": "2026-12-16T19:30:00.509Z",
-  "date_updated": "2026-12-17T18:50:48.369Z",
+  "date_updated": "2026-12-17T20:58:23.556Z",
   "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
   "title": "Unauthenticated Command Execution via Mail Log Interpretation in Barracuda Email Security Gateway"
  },
@@ -82812,7 +82856,7 @@
   "title": "Paymob for WooCommerce < 4.1.9 - Unauthenticated SQL Injection via Paymob Callback Pixel Lookup"
  },
  "CVE-2026-152070": {
-  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
   "cna_product": "Acronis Backup plugin for cPanel & WHM",
   "cna_vendor": "Acronis",
   "cvss_score": 8.8,
@@ -82827,7 +82871,7 @@
   "title": null
  },
  "CVE-2026-152079": {
-  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
   "cna_product": "Acronis Backup plugin for cPanel & WHM",
   "cna_vendor": "Acronis",
   "cvss_score": 8.8,
@@ -82837,7 +82881,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-17T14:56:53.480Z",
-  "date_updated": "2026-12-17T14:56:53.480Z",
+  "date_updated": "2026-12-17T21:22:23.760Z",
   "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
   "title": null
  },
@@ -82947,17 +82991,19 @@
   "title": null
  },
  "CVE-2026-154269": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_vector": null,
-  "cvss_version": null,
-  "cwes": null,
-  "date_published": null,
-  "date_updated": null,
-  "description": null,
-  "title": null
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
+  "cna_product": "Drupal core",
+  "cna_vendor": "Drupal",
+  "cvss_score": 5.3,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-863"
+  ],
+  "date_published": "2026-12-17T20:24:33.512Z",
+  "date_updated": "2026-12-17T20:58:23.888Z",
+  "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+  "title": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020"
  },
  "CVE-2026-15459": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -88806,6 +88852,21 @@
   "description": "langflow-ai langflow v1.9.3 is affected by: Code Injection. The impact is: execute arbitrary code (remote). The component is: src/backend/base/langflow/api/v1/validate.py:validate-post_validate_code-a-real-authenticated-http-post-to-api-v1. The attack vector is: Attack surface: HTTP or browser-backed service path. A public-facing route accepts raw Python source and forwards it into a server-side compile/exec validation path without any visible entitlement guard. \u00b6\u00b6 A weakness has been identified in langflow-ai langflow up to 1.9.3. langflow contains a code injection vulnerability in validate-post_validate_code-a-real-authenticated-http-post-to-api-v1 (src/backend/base/langflow/api/v1/validate.py:13). An authenticated attacker can execute arbitrary Python code on the server by submitting malicious code to the /api/v1/validate/code endpoint, which directly executes user-supplied code without sandboxing or security controls.",
   "title": null
  },
+ "CVE-2026-51936": {
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
+  "cna_product": "SQLCipher",
+  "cna_vendor": "Zetetic",
+  "cvss_score": 2.1,
+  "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:L",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-09-30T00:19:30.222Z",
+  "date_updated": "2026-10-02T12:47:39.325Z",
+  "description": "Zetetic SQLCipher before 4.15.0 allows SQL injection. The sqlcipher_export convenience function can be used to copy the contents of one attached database into another. It is most often used to convert between plaintext and encrypted databases. It needs to do dynamic schema manipulation, and thus the function temporarily clears defensive restrictions during operation. A vulnerability in the handling of the source database name parameter made it possible for a caller to supply a crafted source name, which could execute statements that defensive mode would otherwise block. This could allow direct modifications to the sqlite_schema table and database corruption. SQLCipher 4.15.0 now strictly validates the source database name and prevents the bypass.",
+  "title": null
+ },
  "CVE-2026-51990": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n/a",
@@ -91235,6 +91296,21 @@
   "description": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is protected only by an MD5 token computed from request-supplied values, which an attacker can forge. The sid (spool_id) parameter is then concatenated without sanitization into SQL queries against the spool table, and the endpoint's OK or Failed response acts as a boolean oracle. Attackers can extract operator and administrator credentials, gateway and SIP secrets, call records and contact lists.",
   "title": "ICTBroadcast before 7.3.01 Unauthenticated SQL Injection via response.php"
  },
+ "CVE-2026-73690": {
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
+  "cna_product": "ICTBroadcast",
+  "cna_vendor": "ICT Innovations",
+  "cvss_score": 8.6,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-94"
+  ],
+  "date_published": "2026-12-16T14:13:59.195Z",
+  "date_updated": "2026-12-17T17:19:52.186Z",
+  "description": "ICTBroadcast before 7.3.01 contains a PHP code injection vulnerability in node.php and trunk.php that allows authenticated administrators to execute arbitrary PHP code. The multi-select flag fields gateway_flag and server_flag in node.php and service_flag in trunk.php are expected to hold numeric bitmask values, but the submitted values are joined and passed to eval() without validation. Attackers can execute code as the asterisk service user, and because the product ships a sudoers entry granting that user passwordless sudo for systemctl, asterisk and init scripts, can escalate to root.",
+  "title": "ICTBroadcast before 7.3.01 Authenticated PHP Code Injection via eval() in node.php and trunk.php"
+ },
  "CVE-2026-73691": {
   "checked_at": "2026-12-17T19:12:39.083746+00:00",
   "cna_product": "ICTBroadcast",
@@ -91946,7 +92022,7 @@
   "title": "Various Newfold Plugins Various Versions - Unauthenticated Authentication Bypass via Bearer Token Validation with Empty Secret"
  },
  "CVE-2026-80325": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
   "cna_product": "PingIDM",
   "cna_vendor": "Ping Identity",
   "cvss_score": 9.3,
@@ -91956,12 +92032,12 @@
    "CWE-732"
   ],
   "date_published": "2026-12-02T20:46:50.669Z",
-  "date_updated": "2026-12-05T04:55:35.102Z",
+  "date_updated": "2026-12-17T20:13:22.921Z",
   "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
   "title": "Incorrect Permission Assignment for Policy Objects"
  },
  "CVE-2026-80326": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T21:42:26.498544+00:00",
   "cna_product": "PingIDM",
   "cna_vendor": "Ping Identity",
   "cvss_score": 9.3,
@@ -91971,7 +92047,7 @@
    "CWE-281"
   ],
   "date_published": "2026-12-02T20:48:10.053Z",
-  "date_updated": "2026-12-05T04:55:36.112Z",
+  "date_updated": "2026-12-17T20:13:41.909Z",
   "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
   "title": "Improper Preservation of Permissions for Managed Object Fields"
  },
