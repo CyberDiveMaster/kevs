@@ -67623,6 +67623,21 @@
   "description": "The Tablesome Table \u2013 Contact Form DB \u2013 WPForms, CF7, Gravity, Forminator, Fluent plugin for WordPress is vulnerable to unauthorized access of data that leads to privilege escalation due to a missing capability check on the get_table_data() function in versions 0.5.4 to 1.2.1. This makes it possible for authenticated attackers, with Subscriber-level access and above, to retrieve plugin table data that can expose email log information. Attackers can leverage this on sites where the table log is enabled in order to trigger a password reset and obtain the reset key.",
   "title": "Tablesome Table \u2013 Contact Form DB \u2013 WPForms, CF7, Gravity, Forminator, Fluent 0.5.4 - 1.2.1 - Missing Authorization to Authenticated (Subscriber+) Information Exposure and Privilege Escalation"
  },
+ "CVE-2025-12934": {
+  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "cna_product": "Beaver Builder Page Builder \u2013 Drag and Drop Website Builder",
+  "cna_vendor": "beaverbuilder",
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2025-12-23T09:20:01.516Z",
+  "date_updated": "2026-04-08T17:18:40.037Z",
+  "description": "The Beaver Builder \u2013 WordPress Page Builder plugin for WordPress is vulnerable to unauthorized access and modification of data due to a missing capability check on the 'duplicate_wpml_layout' function in all versions up to, and including, 2.9.4.1. This makes it possible for authenticated attackers, with Subscriber-level access and above, to update arbitrary posts with the content of other existing posts, potentially exposing private and password-protected content and deleting any content that is not saved in revisions or backups. Posts must have been created with Beaver Builder to be copied or updated.",
+  "title": "Beaver Builder \u2013 WordPress Page Builder <= 2.9.4.1 - Missing Authorization to Authenticated (Subscriber+) Arbitrary Post Update"
+ },
  "CVE-2025-12937": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "ACF Flexible Layouts Manager",
@@ -80259,8 +80274,23 @@
   "description": "XWEB EVO 5.6.2 through 5.8.8 contains an authentication bypass vulnerability that allows unauthenticated attackers to set the password of any account flagged must-reset-at-next-login by exploiting missing session validation in the users.lua update_password action. Attackers can reset the password of newly onboarded operator accounts, clearing the password_expiration flag and gaining an immediately usable authenticated foothold on the system. This product line reached it's end of service date in March 2026.",
   "title": "Dixell/Copeland XWEB EVO Authentication Bypass via users.lua"
  },
+ "CVE-2026-124075": {
+  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "cna_product": "Country and State Selection Addon for Gravity Forms",
+  "cna_vendor": "coder426",
+  "cvss_score": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-12-17T03:03:17.364Z",
+  "date_updated": "2026-12-17T11:49:18.586Z",
+  "description": "The Country and State Selection Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'input_<id>.1 and input_<id>.2' parameter in all versions up to, and including, 1.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.",
+  "title": "Country and State Selection Addon for Gravity Forms <= 1.3 - Unauthenticated Stored Cross-Site Scripting via 'input_<id>.1' and 'input_<id>.2' (country/state) Fields of the countrywisestate Field"
+ },
  "CVE-2026-124194": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "checked_at": "2026-12-17T19:12:39.083746+00:00",
   "cna_product": "Microsoft 365 Apps for Enterprise; Microsoft Office LTSC 2021; Microsoft Office LTSC 2024",
   "cna_vendor": "Microsoft",
   "cvss_score": 6.5,
@@ -82719,6 +82749,38 @@
   "description": "The giftware WordPress plugin before 4.2.10 does not validate the type of uploaded files in one of its upload paths, allowing unauthenticated users to upload arbitrary files, including PHP code, which can lead to remote code execution.",
   "title": "Gift Cards For WooCommerce Pro < 4.2.10 - Unauthenticated Arbitrary File Upload"
  },
+ "CVE-2026-151070": {
+  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "cna_product": "PHP",
+  "cna_vendor": "PHP Group",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-89",
+   "CWE-116"
+  ],
+  "date_published": "2026-12-17T14:16:58.016Z",
+  "date_updated": "2026-12-17T17:15:33.236Z",
+  "description": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection. The MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that PHP adds in front of a following quote. On a connection that uses the gb18030 character set, an attacker who controls a string that is escaped with mysqli_real_escape_string() or PDO::quote(), or bound to a PDO_MySQL emulated prepared statement (the default), can end the string literal and inject SQL, which can expose or modify data in the database. Statements prepared on the server and other connection character sets are not affected. This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+  "title": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection"
+ },
+ "CVE-2026-151754": {
+  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "cna_product": "Email Security Gateway (ESG)",
+  "cna_vendor": "Barracuda Networks",
+  "cvss_score": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-78",
+   "CWE-306"
+  ],
+  "date_published": "2026-12-16T19:30:00.509Z",
+  "date_updated": "2026-12-17T18:50:48.369Z",
+  "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+  "title": "Unauthenticated Command Execution via Mail Log Interpretation in Barracuda Email Security Gateway"
+ },
  "CVE-2026-15180": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Tracking Code Manager",
@@ -82748,6 +82810,36 @@
   "date_updated": "2026-08-14T15:40:20.932Z",
   "description": "The Paymob for WooCommerce WordPress plugin before 4.1.9 does not properly sanitise a client-supplied identifier before using it in a SQL query within its public, unauthenticated payment callback, and performs this query before verifying the payment provider's HMAC signature. This allows unauthenticated attackers to perform SQL injection and read arbitrary data from the database \u2014 including user credentials and other secrets \u2014 through both in-band (reflected) and time-based blind extraction.",
   "title": "Paymob for WooCommerce < 4.1.9 - Unauthenticated SQL Injection via Paymob Callback Pixel Lookup"
+ },
+ "CVE-2026-152070": {
+  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "cna_product": "Acronis Backup plugin for cPanel & WHM",
+  "cna_vendor": "Acronis",
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.0",
+  "cwes": [
+   "CWE-863"
+  ],
+  "date_published": "2026-12-17T14:59:32.537Z",
+  "date_updated": "2026-12-17T18:36:12.582Z",
+  "description": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+  "title": null
+ },
+ "CVE-2026-152079": {
+  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "cna_product": "Acronis Backup plugin for cPanel & WHM",
+  "cna_vendor": "Acronis",
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.0",
+  "cwes": [
+   "CWE-78"
+  ],
+  "date_published": "2026-12-17T14:56:53.480Z",
+  "date_updated": "2026-12-17T14:56:53.480Z",
+  "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+  "title": null
  },
  "CVE-2026-15272": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -90707,6 +90799,21 @@
   "description": "Unauthenticated Arbitrary File Upload in Type Hub <= 2.0.6 versions.",
   "title": "WordPress Type Hub plugin <= 2.0.6 - Arbitrary File Upload vulnerability"
  },
+ "CVE-2026-66710": {
+  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "cna_product": "e2pdf",
+  "cna_vendor": "E2Pdf.com",
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-98"
+  ],
+  "date_published": "2026-08-06T14:28:10.941Z",
+  "date_updated": "2026-12-17T17:37:29.071Z",
+  "description": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in E2Pdf.com e2pdf e2pdf allows PHP Local File Inclusion.This issue affects e2pdf: from n/a through 1.32.40.",
+  "title": "WordPress e2pdf plugin <= 1.32.40 - Local File Inclusion vulnerability"
+ },
  "CVE-2026-6692": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Slider Revolution",
@@ -91127,6 +91234,21 @@
   "date_updated": "2026-12-16T14:13:21.699Z",
   "description": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is protected only by an MD5 token computed from request-supplied values, which an attacker can forge. The sid (spool_id) parameter is then concatenated without sanitization into SQL queries against the spool table, and the endpoint's OK or Failed response acts as a boolean oracle. Attackers can extract operator and administrator credentials, gateway and SIP secrets, call records and contact lists.",
   "title": "ICTBroadcast before 7.3.01 Unauthenticated SQL Injection via response.php"
+ },
+ "CVE-2026-73691": {
+  "checked_at": "2026-12-17T19:12:39.083746+00:00",
+  "cna_product": "ICTBroadcast",
+  "cna_vendor": "ICT Innovations",
+  "cvss_score": 8.6,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-78"
+  ],
+  "date_published": "2026-12-16T14:14:31.105Z",
+  "date_updated": "2026-12-16T21:27:51.520Z",
+  "description": "ICTBroadcast before 7.3.01 contains an OS command injection vulnerability that allows authenticated administrators to execute arbitrary operating system commands. The campaign_id parameter of the campaign log viewer in log.php (action campaign_view) is placed without sanitization into a shell_exec() command, and the command output is reflected in the response. Similar unsanitized request values, including target_group and contact_group_id, reach shell commands in contact.php, contact_group.php and document.php. Attackers can execute commands as the asterisk service user and escalate to root through the passwordless sudo entry the product ships.",
+  "title": "ICTBroadcast before 7.3.01 Authenticated OS Command Injection via log.php campaign_id"
  },
  "CVE-2026-73695": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
