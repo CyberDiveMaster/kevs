@@ -7038,7 +7038,7 @@
   "title": null
  },
  "CVE-2013-0808": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -12143,7 +12143,7 @@
   "title": null
  },
  "CVE-2016-200017": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -14593,7 +14593,7 @@
   "title": null
  },
  "CVE-2017-16238": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -20096,7 +20096,7 @@
   "title": null
  },
  "CVE-2018-8616": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -23461,7 +23461,7 @@
   "title": null
  },
  "CVE-2019-3369": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -30551,7 +30551,7 @@
   "title": null
  },
  "CVE-2021-0027": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -46624,7 +46624,7 @@
   "title": null
  },
  "CVE-2023-1434": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -64798,6 +64798,21 @@
   "description": "Astro is a web framework for content-driven websites. A bug in the build process allows any unauthenticated user to read parts of the server source code. During build, along with client assets such as css and font files, the sourcemap files **for the server code** are moved to a publicly-accessible folder. Any outside party can read them with an unauthorized HTTP GET request to the same server hosting the rest of the website. While some server files are hashed, making their access obscure, the files corresponding to the file system router (those in `src/pages`) are predictably named. For example. the sourcemap file for `src/pages/index.astro` gets named `dist/client/pages/index.astro.mjs.map`. This vulnerability is the root cause of issue #12703, which links to a simple stackblitz project demonstrating the vulnerability. Upon build, notice the contents of the `dist/client` (referred to as `config.build.client` in astro code) folder. All astro servers make the folder in question accessi",
   "title": "Server source code is exposed to the public if sourcemaps are enabled"
  },
+ "CVE-2024-56211": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "Userpro",
+  "cna_vendor": "DeluxeThemes",
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2024-12-31T10:03:12.435Z",
+  "date_updated": "2026-12-17T07:20:21.217Z",
+  "description": "Missing Authorization vulnerability in DeluxeThemes Userpro userpro.This issue affects Userpro: from n/a through 5.1.9.",
+  "title": "WordPress UserPro plugin <= 5.1.9 - Authenticated Arbitrary User Meta Update vulnerability"
+ },
  "CVE-2024-56337": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Apache Tomcat",
@@ -72615,7 +72630,7 @@
   "title": "SourceCodester/oretnom23 Stock Management System Login.php sql injection"
  },
  "CVE-2025-42884": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": "SAP NetWeaver Enterprise Portal",
   "cna_vendor": "SAP_SE",
   "cvss_score": 6.5,
@@ -72625,7 +72640,7 @@
    "CWE-943"
   ],
   "date_published": "2025-11-11T00:14:02.774Z",
-  "date_updated": "2026-11-21T04:55:22.428Z",
+  "date_updated": "2026-12-17T15:50:37.561Z",
   "description": "SAP NetWeaver Enterprise Portal allows an unauthenticated attacker to inject JNDI environment properties or pass a URL used during JNDI lookup operations, enabling access to an unintended JNDI provider.\ufffdThis could further lead to disclosure or modification of information about the server. There is no impact on availability.",
   "title": "JNDI Injection vulnerability in SAP NetWeaver Enterprise Portal"
  },
@@ -78137,7 +78152,7 @@
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
  },
  "CVE-2026-105519": {
-  "checked_at": "2026-12-17T09:08:41.652856+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -78147,7 +78162,7 @@
    "CWE-41"
   ],
   "date_published": "2026-12-10T19:17:29.320Z",
-  "date_updated": "2026-12-17T01:02:21.081Z",
+  "date_updated": "2026-12-17T10:28:30.174Z",
   "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
  },
@@ -78224,6 +78239,21 @@
   "date_published": "2026-10-14T04:45:07.678Z",
   "date_updated": "2026-10-21T03:56:27.300Z",
   "description": "SiteGuard Server Edition contains an OS command injection vulnerability, which may allow an attacker to execute arbitrary OS commands with root or SYSTEM privileges on the system running the affected product.",
+  "title": null
+ },
+ "CVE-2026-107101": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "Trellix HX Console",
+  "cna_vendor": "Trellix",
+  "cvss_score": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-290"
+  ],
+  "date_published": "2026-12-14T19:34:50.574Z",
+  "date_updated": "2026-12-15T15:31:22.832Z",
+  "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
   "title": null
  },
  "CVE-2026-107105": {
@@ -78982,7 +79012,7 @@
   "title": null
  },
  "CVE-2026-114938": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": "Oracle Java SE; Oracle GraalVM for JDK; Oracle GraalVM Enterprise Edition",
   "cna_vendor": "Oracle Corporation",
   "cvss_score": 8.1,
@@ -78992,7 +79022,7 @@
    "CWE-122"
   ],
   "date_published": "2026-11-17T21:32:03.183Z",
-  "date_updated": "2026-12-08T12:59:52.463Z",
+  "date_updated": "2026-12-17T15:49:24.184Z",
   "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Successful attacks of this vulnerability can result in takeover of Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Note: This vulnerability can only be exploited by supplying data to APIs in the specified Component without using Untrusted Java Web Start applications or Untrusted Java applets, such as through a web service. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts). CVS",
   "title": null
  },
@@ -79667,7 +79697,7 @@
   "title": "WordPress Core 4.7.0 - 7.1.3 - Unauthenticated Upgrade-Window Staged-Installer Remote Code Execution"
  },
  "CVE-2026-120017": {
-  "checked_at": "2026-12-17T09:08:41.652856+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
   "cna_vendor": "SAP_SE",
   "cvss_score": 10,
@@ -79677,7 +79707,7 @@
    "CWE-347"
   ],
   "date_published": "2026-11-10T00:43:09.084Z",
-  "date_updated": "2026-12-17T04:55:48.991Z",
+  "date_updated": "2026-12-17T15:55:31.640Z",
   "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
   "title": "Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)"
  },
@@ -80230,7 +80260,7 @@
   "title": "Dixell/Copeland XWEB EVO Authentication Bypass via users.lua"
  },
  "CVE-2026-124194": {
-  "checked_at": "2026-12-16T22:16:27.662976+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": "Microsoft 365 Apps for Enterprise; Microsoft Office LTSC 2021; Microsoft Office LTSC 2024",
   "cna_vendor": "Microsoft",
   "cvss_score": 6.5,
@@ -80240,7 +80270,7 @@
    "CWE-356"
   ],
   "date_published": "2026-11-10T18:22:22.493Z",
-  "date_updated": "2026-12-16T20:08:30.523Z",
+  "date_updated": "2026-12-17T16:45:54.210Z",
   "description": "Product ui does not warn user of unsafe actions in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Outlook Spoofing Vulnerability"
  },
@@ -81289,6 +81319,21 @@
   "description": "XO (Xen Orchestra) is a solution to visualize, manage, backup and delegate your XCP-ng (or XenServer) infrastructure. Prior to 6.9.2 and 6.10.1, REST cookie parsing turns authenticationToken=j:%7B%7D into {}. REST authentication passes that object to the XO token provider without requiring a string. The token collection treats {} as an unfiltered lookup and returns its first token; the provider authenticates as that token's owner if it is unexpired. The authenticated /rest/v0/users/me/authentication_tokens route then returns reusable login token IDs. This vulnerability is actively exploited in the wild. This vulnerability is fixed in 6.9.2 and 6.10.1.",
   "title": "Xen Orchestra: Empty-object login token"
  },
+ "CVE-2026-13355": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "Meta Box Frontend Submission",
+  "cna_vendor": "Meta Box",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-269"
+  ],
+  "date_published": "2026-09-22T04:27:37.491Z",
+  "date_updated": "2026-09-22T10:25:33.585Z",
+  "description": "The Meta Box AIO plugin for WordPress is vulnerable to Privilege Escalation to Administrator in versions up to, and including, 3.11.0. This is due to a chained flaw: the populate_via_query_string() function in the mb-frontend-submission component unconditionally overrides the form's target object_id from the GET parameter 'rwmb_frontend_field_object_id' without any authorization check, and Form::process() lacks the user_can_edit() check present in render(), allowing unauthenticated attackers to overwrite the post_content of any page with an arbitrary shortcode via wp_update_post(); the mb-user-profile component then directly trusts the 'role' and 'auto_login' shortcode attributes in the injected [mb_user_profile_register] shortcode with no role validation. This makes it possible for unauthenticated attackers to elevate their privileges to Administrator. The standalone plugins Meta Box Frontend Submission (in versions up to 4.5.6) and Meta Box User Profile (versions up to 3.11.0) are al",
+  "title": "Meta Box AIO <= 3.11.0 And Standalone Plugin Extensions - Unauthenticated Privilege Escalation to Administrator to 'rwmb_frontend_field_object_id' Parameter"
+ },
  "CVE-2026-133555": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "db_connection",
@@ -81392,6 +81437,21 @@
   "date_published": "2026-01-29T21:33:11.768Z",
   "date_updated": "2026-04-09T03:55:54.081Z",
   "description": "A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution.",
+  "title": null
+ },
+ "CVE-2026-13403": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "Trellix HX Console",
+  "cna_vendor": "Trellix",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-918"
+  ],
+  "date_published": "2026-12-14T19:30:02.692Z",
+  "date_updated": "2026-12-15T15:42:45.258Z",
+  "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
   "title": null
  },
  "CVE-2026-13423": {
@@ -81499,6 +81559,21 @@
   "date_updated": "2026-11-28T02:45:53.599Z",
   "description": "A weakness has been identified in TOTOLINK A7100RU 7.4cu.2313_B20191024. This issue affects the function exportOvpn of the file /cgi-bin/cstecgi.cgi of the component CGI Handler. This manipulation of the argument Username causes os command injection. The attack is possible to be carried out remotely.",
   "title": "TOTOLINK A7100RU CGI cstecgi.cgi exportOvpn os command injection"
+ },
+ "CVE-2026-135648": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "User Frontend \u2013 Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submission",
+  "cna_vendor": "wedevs",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-269"
+  ],
+  "date_published": "2026-12-16T03:29:13.188Z",
+  "date_updated": "2026-12-16T15:21:46.085Z",
+  "description": "The User Frontend \u2013 Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 4.3.15 This is due to an asymmetry between the protected-shortcode guard in the `submit_post` function \u2014 which uses `wpuf_normalize_for_shortcode_check()` to perform a literal `stripos()` search for `[wpuf-registration` \u2014 and the save path, which additionally calls `strip_shortcodes()` before persisting content via `wp_insert_post()`; a nested `post_content` payload such as `[wpuf-reg[caption]istration role=\"editor\"]` bypasses the guard's literal match, whereupon `strip_shortcodes()` collapses it into a live `[wpuf-registration role=\"editor\"]` shortcode that is stored and rendered unimpeded because the render-time safety net `wpuf_modify_shortcodes()` is never triggered (the frontend submission path does not write the `_edit_last` post meta",
+  "title": "User Frontend <= 4.3.15 - Unauthenticated Privilege Escalation via Account Takeover to Nested Shortcode in 'post_content' Parameter"
  },
  "CVE-2026-1357": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -81788,7 +81863,7 @@
   "title": "WordPress LuckyWP Table of Contents plugin < 2.1.15 - Cross Site Scripting (XSS) vulnerability"
  },
  "CVE-2026-138269": {
-  "checked_at": "2026-12-17T09:08:41.652856+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -82165,7 +82240,7 @@
   "title": "FireBox <= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover"
  },
  "CVE-2026-142748": {
-  "checked_at": "2026-12-17T09:08:41.652856+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -82175,7 +82250,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-08T17:59:34.908Z",
-  "date_updated": "2026-12-17T01:09:19.128Z",
+  "date_updated": "2026-12-17T10:28:31.417Z",
   "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
   "title": ".NET Framework Remote Code Execution Vulnerability"
  },
@@ -82238,6 +82313,21 @@
   "date_updated": "2026-12-15T20:59:45.158Z",
   "description": "Unrestricted Upload of File with Dangerous Type vulnerability in Pdfcrowd Dev Team Save as PDF save-as-pdf-by-pdfcrowd allows Using Malicious Files.This issue affects Save as PDF: from n/a before 5.0.1.",
   "title": "WordPress Save as PDF plugin < 5.0.1 - Arbitrary File Upload vulnerability"
+ },
+ "CVE-2026-144233": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "rabbitmq-server",
+  "cna_vendor": "rabbitmq",
+  "cvss_score": 9.1,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-306"
+  ],
+  "date_published": "2026-12-03T15:58:13.040Z",
+  "date_updated": "2026-12-03T16:12:08.944Z",
+  "description": "RabbitMQ rabbitmq-server 4.2.9 before 4.2.13, 4.3.3 before 4.3.8, and 4.4.0 before 4.4.1 lacks caller authentication on the management plugin's /js/oidc-oauth/token-endpoint proxy, which relays requests to the OAuth2 provider with the broker's client secret. Unauthenticated attackers can POST client_credentials or password grants with chosen scopes to mint JWTs accepted by the management API and AMQP 0-9-1 listener.",
+  "title": "RabbitMQ 4.4.0 Authentication Bypass via OAuth2 Token-Endpoint Proxy"
  },
  "CVE-2026-144346": {
   "checked_at": "2026-12-15T11:36:12.058529+00:00",
@@ -82330,7 +82420,7 @@
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
  "CVE-2026-145705": {
-  "checked_at": "2026-12-17T09:08:41.652856+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": "Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.5,
@@ -82340,7 +82430,7 @@
    "CWE-125"
   ],
   "date_published": "2026-12-08T17:52:34.031Z",
-  "date_updated": "2026-12-17T04:59:11.493Z",
+  "date_updated": "2026-12-17T10:28:32.657Z",
   "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
   "title": "Windows HTTP.sys Information Disclosure Vulnerability"
  },
@@ -82554,6 +82644,36 @@
   "description": "The User Registration & Membership \u2013 Custom Registration Form Builder, Custom Login Form, User Profile, Content Restriction & Membership Plugin plugin for WordPress is vulnerable to improper privilege management in all versions up to, and including, 5.1.2. This is due to the plugin accepting a user-supplied role during membership registration without properly enforcing a server-side allowlist. This makes it possible for unauthenticated attackers to create administrator accounts by supplying a role value during membership registration.",
   "title": "User Registration & Membership <= 5.1.2 - Unauthenticated Privilege Escalation via Membership Registration"
  },
+ "CVE-2026-149344": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "Regular Labs Library extension for Joomla",
+  "cna_vendor": "regularlabs.com",
+  "cvss_score": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-98"
+  ],
+  "date_published": "2026-12-17T10:53:50.388Z",
+  "date_updated": "2026-12-17T10:53:50.388Z",
+  "description": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039 - The AJAX handler of the system plugin included a field file whose name was taken from the request without filtering, allowing path traversal to arbitrary local PHP files. Depending on the server setup, for example an available pearcmd.php, this could be used to execute code. The issue has been exploited in the wild. The Joomla 3 version of the library is end of life and no fix is available.",
+  "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
+ },
+ "CVE-2026-14982": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "WP File Download",
+  "cna_vendor": "JoomUnited",
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-22"
+  ],
+  "date_published": "2026-09-02T02:26:43.734Z",
+  "date_updated": "2026-09-04T02:24:12.544Z",
+  "description": "The WP File Download plugin for WordPress is vulnerable to arbitrary file deletion due to insufficient file path validation in the delete function in all versions. This makes it possible for authenticated attackers, with subscriber-level access and above, to delete arbitrary files on the server, which can easily lead to remote code execution when the right file is deleted (such as wp-config.php). The two-stage exploit requires a first request to the file.save task to persist the path-traversal string into file metadata, followed by a second request to the file.delete task to trigger the unlink call \u2014 both endpoints lack capability checks and nonce enforcement.",
+  "title": "WP File Download <= 6.3.4 - Authenticated (Subscriber+) Arbitrary File Deletion via 'remoteurl' Parameter"
+ },
  "CVE-2026-15015": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "MountDev AI MCP Connector for WordPress",
@@ -82735,7 +82855,7 @@
   "title": null
  },
  "CVE-2026-154269": {
-  "checked_at": "2026-12-17T09:08:41.652856+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -86374,7 +86494,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-17T09:08:41.652856+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -86415,6 +86535,21 @@
   "date_updated": "2026-04-23T12:31:46.631Z",
   "description": "The Breeze Cache plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'fetch_gravatar_from_remote' function in all versions up to, and including, 2.4.4. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible. The vulnerability can only be exploited if \"Host Files Locally - Gravatars\" is enabled, which is disabled by default.",
   "title": "Breeze Cache <= 2.4.4 - Unauthenticated Arbitrary File Upload via fetch_gravatar_from_remote"
+ },
+ "CVE-2026-3891": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "Pix for WooCommerce",
+  "cna_vendor": "linknacional",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-434"
+  ],
+  "date_published": "2026-03-13T07:23:37.971Z",
+  "date_updated": "2026-04-08T16:41:11.061Z",
+  "description": "The Pix for WooCommerce plugin for WordPress is vulnerable to arbitrary file uploads due to missing capability check and missing file type validation in the 'lkn_pix_for_woocommerce_c6_save_settings' function in all versions up to, and including, 1.5.0. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.",
+  "title": "Pix for WooCommerce <= 1.5.0 - Unauthenticated Arbitrary File Upload"
  },
  "CVE-2026-38992": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -86660,7 +86795,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-17T09:08:41.652856+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -86810,7 +86945,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-17T09:08:41.652856+00:00",
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -90977,6 +91112,21 @@
   "date_updated": "2026-08-24T12:17:51.837Z",
   "description": "A remote code execution vulnerability exists in Zimbra Collaboration (ZCS) before 10.1.20 when the optional zimbra-snmp package is installed and SNMP notifications are enabled. Due to improper sanitization of untrusted input during SNMP notification processing, an unauthenticated attacker can send specially crafted SMTP requests that may result in execution of arbitrary operating system commands as the Zimbra user.",
   "title": null
+ },
+ "CVE-2026-73689": {
+  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "cna_product": "ICTBroadcast",
+  "cna_vendor": "ICT Innovations",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-12-16T14:13:21.699Z",
+  "date_updated": "2026-12-16T14:13:21.699Z",
+  "description": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is protected only by an MD5 token computed from request-supplied values, which an attacker can forge. The sid (spool_id) parameter is then concatenated without sanitization into SQL queries against the spool table, and the endpoint's OK or Failed response acts as a boolean oracle. Attackers can extract operator and administrator credentials, gateway and SIP secrets, call records and contact lists.",
+  "title": "ICTBroadcast before 7.3.01 Unauthenticated SQL Injection via response.php"
  },
  "CVE-2026-73695": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
