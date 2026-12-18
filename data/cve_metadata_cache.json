@@ -75488,6 +75488,21 @@
   "description": "Deserialization of Untrusted Data vulnerability in ThemeREX Group ThemeREX Addons trx_addons allows Object Injection.This issue affects ThemeREX Addons: from n/a through 2.36.1.1.",
   "title": "WordPress ThemeREX Addons plugin <= 2.36.1.1 - PHP Object Injection vulnerability"
  },
+ "CVE-2025-60349": {
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-400"
+  ],
+  "date_published": "2025-10-28T00:00:00.000Z",
+  "date_updated": "2026-08-05T14:26:46.476Z",
+  "description": "An issue was discovered in Prevx v3.0.5.220 allowing attackers to cause a denial of service via sending IOCTL code 0x22E044 to the pxscan.sys driver. Any processes listed under registry key HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Services\\pxscan\\Files will be terminated.",
+  "title": null
+ },
  "CVE-2025-6068": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Gallery by FooGallery",
@@ -82074,7 +82089,7 @@
   "title": "RackTables Installer install.php init_config code injection"
  },
  "CVE-2026-138442": {
-  "checked_at": "2026-12-18T19:11:03.914321+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "ServiceNow AI Platform",
   "cna_vendor": "ServiceNow",
   "cvss_score": 9.3,
@@ -82632,7 +82647,7 @@
   "title": "BIG-IP APM vulnerability"
  },
  "CVE-2026-146857": {
-  "checked_at": "2026-12-18T19:11:03.914321+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.2,
@@ -82642,12 +82657,12 @@
    "CWE-89"
   ],
   "date_published": "2026-12-18T15:26:32.633Z",
-  "date_updated": "2026-12-18T15:26:32.633Z",
+  "date_updated": "2026-12-18T21:22:25.333Z",
   "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146859": {
-  "checked_at": "2026-12-18T19:11:03.914321+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.2,
@@ -82657,12 +82672,12 @@
    "CWE-78"
   ],
   "date_published": "2026-12-18T15:29:06.451Z",
-  "date_updated": "2026-12-18T15:49:49.665Z",
+  "date_updated": "2026-12-18T21:21:24.805Z",
   "description": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146868": {
-  "checked_at": "2026-12-18T17:15:14.653453+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "MiCollab; MiVoice Business Solution Virtual Instance (MiVB SVI)",
   "cna_vendor": "Mitel",
   "cvss_score": 9.9,
@@ -82672,12 +82687,12 @@
    "CWE-434"
   ],
   "date_published": "2026-12-18T15:00:01.958Z",
-  "date_updated": "2026-12-18T15:29:26.585Z",
+  "date_updated": "2026-12-18T21:21:07.609Z",
   "description": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146879": {
-  "checked_at": "2026-12-18T19:11:03.914321+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 6.5,
@@ -82687,12 +82702,12 @@
    "CWE-798"
   ],
   "date_published": "2026-12-18T15:34:25.350Z",
-  "date_updated": "2026-12-18T15:34:25.350Z",
+  "date_updated": "2026-12-18T21:20:57.099Z",
   "description": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146888": {
-  "checked_at": "2026-12-18T19:11:03.914321+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 9,
@@ -82702,7 +82717,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-18T15:19:58.488Z",
-  "date_updated": "2026-12-18T15:49:49.803Z",
+  "date_updated": "2026-12-18T20:58:24.652Z",
   "description": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
@@ -83055,7 +83070,7 @@
   "title": "Paymob for WooCommerce < 4.1.9 - Unauthenticated SQL Injection via Paymob Callback Pixel Lookup"
  },
  "CVE-2026-152070": {
-  "checked_at": "2026-12-17T21:42:26.498544+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "Acronis Backup plugin for cPanel & WHM",
   "cna_vendor": "Acronis",
   "cvss_score": 8.8,
@@ -83065,12 +83080,12 @@
    "CWE-863"
   ],
   "date_published": "2026-12-17T14:59:32.537Z",
-  "date_updated": "2026-12-17T18:36:12.582Z",
+  "date_updated": "2026-12-18T21:20:06.066Z",
   "description": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
   "title": null
  },
  "CVE-2026-152079": {
-  "checked_at": "2026-12-18T03:37:38.227182+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "Acronis Backup plugin for cPanel & WHM",
   "cna_vendor": "Acronis",
   "cvss_score": 8.8,
@@ -83080,7 +83095,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-17T14:56:53.480Z",
-  "date_updated": "2026-12-17T21:22:23.760Z",
+  "date_updated": "2026-12-18T21:20:18.355Z",
   "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
   "title": null
  },
@@ -83266,7 +83281,7 @@
   "title": "Totolink A7000R cstecgi.cgi setUnloadUserData command injection"
  },
  "CVE-2026-155111": {
-  "checked_at": "2026-12-18T19:11:03.914321+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 8.1,
@@ -83276,12 +83291,12 @@
    "CWE-1188"
   ],
   "date_published": "2026-12-18T15:23:48.595Z",
-  "date_updated": "2026-12-18T15:23:48.595Z",
+  "date_updated": "2026-12-18T21:24:05.646Z",
   "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-155112": {
-  "checked_at": "2026-12-18T19:11:03.914321+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 8.8,
@@ -83291,12 +83306,12 @@
    "CWE-78"
   ],
   "date_published": "2026-12-18T15:21:51.622Z",
-  "date_updated": "2026-12-18T17:47:33.902Z",
+  "date_updated": "2026-12-18T21:24:33.365Z",
   "description": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-155117": {
-  "checked_at": "2026-12-18T19:11:03.914321+00:00",
+  "checked_at": "2026-12-18T21:29:36.030691+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.8,
@@ -83306,7 +83321,7 @@
    "CWE-426"
   ],
   "date_published": "2026-12-18T15:11:59.426Z",
-  "date_updated": "2026-12-18T15:11:59.426Z",
+  "date_updated": "2026-12-18T21:23:11.571Z",
   "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
