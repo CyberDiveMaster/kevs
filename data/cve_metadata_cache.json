@@ -74459,7 +74459,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-19T18:40:44.027524+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -83268,17 +83268,17 @@
   "title": "WordPress Gravity Forms plugin < 3.1.0.3 - Arbitrary File Download vulnerability"
  },
  "CVE-2026-152654": {
-  "checked_at": "2026-12-18T19:11:03.914321+00:00",
+  "checked_at": "2026-12-19T18:40:44.027524+00:00",
   "cna_product": "SMA1000",
   "cna_vendor": "SonicWall",
-  "cvss_score": null,
-  "cvss_vector": null,
-  "cvss_version": null,
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
   "cwes": [
    "CWE-288"
   ],
   "date_published": "2026-12-17T19:25:39.995Z",
-  "date_updated": "2026-12-18T04:55:37.414Z",
+  "date_updated": "2026-12-19T18:30:39.087Z",
   "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
   "title": null
  },
@@ -87074,7 +87074,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-19T18:40:44.027524+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87375,7 +87375,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-19T18:40:44.027524+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87525,7 +87525,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-19T18:40:44.027524+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
