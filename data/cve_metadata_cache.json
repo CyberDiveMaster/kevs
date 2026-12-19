@@ -21085,6 +21085,21 @@
   "description": "The debugging endpoint /debug/pprof is exposed over the unauthenticated Kubelet healthz port. The go pprof endpoint is exposed over the Kubelet's healthz port. This debugging endpoint can potentially leak sensitive information such as internal Kubelet memory addresses and configuration, or for limited denial of service. Versions prior to 1.15.0, 1.14.4, 1.13.8, and 1.12.10 are affected. The issue is of medium severity, but not exposed by the default configuration.",
   "title": "Kubernetes kubelet exposes /debug/pprof info on healthz port"
  },
+ "CVE-2019-11253": {
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "cna_product": "Kubernetes",
+  "cna_vendor": "Kubernetes",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-20"
+  ],
+  "date_published": "2019-10-17T15:40:10.154Z",
+  "date_updated": "2024-09-16T23:21:47.959Z",
+  "description": "Improper input validation in the Kubernetes API server in versions v1.0-1.12 and versions prior to v1.13.12, v1.14.8, v1.15.5, and v1.16.2 allows authorized users to send malicious YAML or JSON payloads, causing the API server to consume excessive CPU or memory, potentially crashing and becoming unavailable. Prior to v1.14.0, default RBAC policy authorized anonymous users to submit requests that could trigger this vulnerability. Clusters upgraded from a version prior to v1.14.0 keep the more permissive policy by default for backwards compatibility.",
+  "title": "Kubernetes API Server JSON/YAML parsing vulnerable to resource exhaustion attack"
+ },
  "CVE-2019-1129": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Windows; Windows Server; Windows 10 Version 1903 for 32-bit Systems; Windows 10 Version 1903 for x64-based Systems; Windows 10 Version 1903 for ARM64-based Systems; Windows Server, version 1903 (Server Core installation)",
@@ -31337,6 +31352,22 @@
   "description": "The System Information Library for Node.JS (npm package \"systeminformation\") is an open source collection of functions to retrieve detailed hardware, system and OS information. In systeminformation before version 5.3.1 there is a command injection vulnerability. Problem was fixed in version 5.3.1. As a workaround instead of upgrading, be sure to check or sanitize service parameters that are passed to si.inetLatency(), si.inetChecksite(), si.services(), si.processLoad() ... do only allow strings, reject any arrays. String sanitation works as expected.",
   "title": "Command Injection Vulnerability"
  },
+ "CVE-2021-21345": {
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "cna_product": "xstream",
+  "cna_vendor": "x-stream",
+  "cvss_score": 5.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:N/I:H/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-94",
+   "CWE-502"
+  ],
+  "date_published": "2021-03-22T23:40:25.000Z",
+  "date_updated": "2026-10-07T18:46:57.222Z",
+  "description": "XStream is a Java library to serialize objects to XML and back again. In XStream before version 1.4.16, there is a vulnerability which may allow a remote attacker who has sufficient rights to execute commands of the host only by manipulating the processed input stream. No user is affected, who followed the recommendation to setup XStream's security framework with a whitelist limited to the minimal required types. If you rely on XStream's default blacklist of the Security Framework, you will have to use at least version 1.4.16.",
+  "title": "XStream is vulnerable to a Remote Command Execution attack"
+ },
  "CVE-2021-2135": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "WebLogic Server",
@@ -31349,6 +31380,22 @@
   "date_updated": "2024-09-26T18:16:02.499Z",
   "description": "Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Coherence Container). Supported versions that are affected are 12.2.1.3.0, 12.2.1.4.0 and 14.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server. Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
   "title": null
+ },
+ "CVE-2021-21351": {
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "cna_product": "xstream",
+  "cna_vendor": "x-stream",
+  "cvss_score": 5.4,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:C/C:N/I:H/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-434",
+   "CWE-502"
+  ],
+  "date_published": "2021-03-22T23:45:15.000Z",
+  "date_updated": "2026-10-07T18:48:37.527Z",
+  "description": "XStream is a Java library to serialize objects to XML and back again. In XStream before version 1.4.16, there is a vulnerability may allow a remote attacker to load and execute arbitrary code from a remote host only by manipulating the processed input stream. No user is affected, who followed the recommendation to setup XStream's security framework with a whitelist limited to the minimal required types. If you rely on XStream's default blacklist of the Security Framework, you will have to use at least version 1.4.16.",
+  "title": "XStream is vulnerable to an Arbitrary Code Execution attack"
  },
  "CVE-2021-21389": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -36480,6 +36527,22 @@
   "description": "Cyberoam NetGenie C0101B1-20141120-NG11VO devices through 2021-08-14 allow tweb/ft.php?u=[XSS] attacks.",
   "title": null
  },
+ "CVE-2021-39141": {
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "cna_product": "xstream",
+  "cna_vendor": "x-stream",
+  "cvss_score": 8.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-434",
+   "CWE-502"
+  ],
+  "date_published": "2021-08-23T18:05:11.000Z",
+  "date_updated": "2026-10-07T20:05:41.279Z",
+  "description": "XStream is a simple library to serialize objects to XML and back again. In affected versions this vulnerability may allow a remote attacker to load and execute arbitrary code from a remote host only by manipulating the processed input stream. No user is affected, who followed the recommendation to setup XStream's security framework with a whitelist limited to the minimal required types. XStream 1.4.18 uses no longer a blacklist by default, since it cannot be secured for general purpose.",
+  "title": "XStream is vulnerable to an Arbitrary Code Execution attack"
+ },
  "CVE-2021-39144": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "xstream",
@@ -36495,6 +36558,22 @@
   "date_updated": "2025-10-21T23:25:37.489Z",
   "description": "XStream is a simple library to serialize objects to XML and back again. In affected versions this vulnerability may allow a remote attacker has sufficient rights to execute commands of the host only by manipulating the processed input stream. No user is affected, who followed the recommendation to setup XStream's security framework with a whitelist limited to the minimal required types. XStream 1.4.18 uses no longer a blacklist by default, since it cannot be secured for general purpose.",
   "title": "XStream is vulnerable to a Remote Command Execution attack"
+ },
+ "CVE-2021-39146": {
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "cna_product": "xstream",
+  "cna_vendor": "x-stream",
+  "cvss_score": 8.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-434",
+   "CWE-502"
+  ],
+  "date_published": "2021-08-23T18:05:28.000Z",
+  "date_updated": "2026-10-07T20:02:52.895Z",
+  "description": "XStream is a simple library to serialize objects to XML and back again. In affected versions this vulnerability may allow a remote attacker to load and execute arbitrary code from a remote host only by manipulating the processed input stream. No user is affected, who followed the recommendation to setup XStream's security framework with a whitelist limited to the minimal required types. XStream 1.4.18 uses no longer a blacklist by default, since it cannot be secured for general purpose.",
+  "title": "XStream is vulnerable to an Arbitrary Code Execution attack"
  },
  "CVE-2021-39152": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -58463,6 +58542,21 @@
   "description": "In the Linux kernel, the following vulnerability has been resolved: mm/memory-failure: fix deadlock when hugetlb_optimize_vmemmap is enabled When I did hard offline test with hugetlb pages, below deadlock occurs: ====================================================== WARNING: possible circular locking dependency detected 6.8.0-11409-gf6cef5f8c37f #1 Not tainted ------------------------------------------------------ bash/46904 is trying to acquire lock: ffffffffabe68910 (cpu_hotplug_lock){++++}-{0:0}, at: static_key_slow_dec+0x16/0x60 but task is already holding lock: ffffffffabf92ea8 (pcp_batch_high_lock){+.+.}-{3:3}, at: zone_pcp_disable+0x16/0x40 which lock already depends on the new lock. the existing dependency chain (in reverse order) is: -> #1 (pcp_batch_high_lock){+.+.}-{3:3}: __mutex_lock+0x6c/0x770 page_alloc_cpu_online+0x3c/0x70 cpuhp_invoke_callback+0x397/0x5f0 __cpuhp_invoke_callback_range+0x71/0xe0 _cpu_up+0xeb/0x210 cpu_up+0x91/0xe0 cpuhp_bringup_mask+0x49/0xb0 bringup_no",
   "title": "mm/memory-failure: fix deadlock when hugetlb_optimize_vmemmap is enabled"
  },
+ "CVE-2024-27096": {
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "cna_product": "glpi",
+  "cna_vendor": "glpi-project",
+  "cvss_score": 7.7,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2024-03-18T16:11:08.100Z",
+  "date_updated": "2025-04-10T20:23:57.596Z",
+  "description": "GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing. An authenticated user can exploit a SQL injection vulnerability in the search engine to extract data from the database. This issue has been patched in version 10.0.13.",
+  "title": "SQL Injection in through the search engine"
+ },
  "CVE-2024-27130": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "QTS; QuTS hero",
@@ -74364,6 +74458,19 @@
   "description": "ZXHN-F660T and ZXHN-F660A provided by ZTE Japan K.K. use a common credential for all installations. With the knowledge of the credential, an attacker may log in to the affected devices.",
   "title": null
  },
+ "CVE-2025-53607": {
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "cna_product": null,
+  "cna_vendor": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": null,
+  "date_updated": null,
+  "description": null,
+  "title": null
+ },
  "CVE-2025-53690": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Experience Manager (XM); Experience Platform (XP)",
@@ -78778,6 +78885,21 @@
   "description": "Kan 0.5.5 before 0.8.0 contains an unauthenticated server-side request forgery vulnerability in the /api/download/attatchment route due to an incomplete fix for CVE-2026-32255. When S3_ENDPOINT is unset, attackers can pass arbitrary url query parameters to fetch() to read internal services, localhost ports, and cloud instance metadata.",
   "title": "Kan 0.5.5 before 0.8.0 Unauthenticated SSRF via /api/download/attatchment"
  },
+ "CVE-2026-110631": {
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "cna_product": "komodo",
+  "cna_vendor": "moghtech",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-1188"
+  ],
+  "date_published": "2026-10-14T14:17:05.199Z",
+  "date_updated": "2026-11-23T14:26:01.332Z",
+  "description": "Komodo through 2.3.4 contains an authentication bypass vulnerability in the Periphery agent that allows unauthenticated attackers to connect as a trusted Core because empty core_public_keys and passkeys lists fail open by default. Attackers reaching port 8120 can present any generated keypair to issue Periphery API requests, including terminal sessions and container operations, executing commands on managed hosts typically as root.",
+  "title": "Komodo through 2.3.4 Periphery Agent Unauthenticated RCE via Default Configuration"
+ },
  "CVE-2026-110662": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "MxChat \u2013 AI Chatbot & Content Generation for WordPress",
@@ -82662,7 +82784,7 @@
   "title": "BIG-IP APM vulnerability"
  },
  "CVE-2026-146857": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.2,
@@ -82672,12 +82794,12 @@
    "CWE-89"
   ],
   "date_published": "2026-12-18T15:26:32.633Z",
-  "date_updated": "2026-12-18T21:22:25.333Z",
+  "date_updated": "2026-12-19T04:55:30.169Z",
   "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146859": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.2,
@@ -82687,12 +82809,12 @@
    "CWE-78"
   ],
   "date_published": "2026-12-18T15:29:06.451Z",
-  "date_updated": "2026-12-18T21:21:24.805Z",
+  "date_updated": "2026-12-19T04:55:29.521Z",
   "description": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146868": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "MiCollab; MiVoice Business Solution Virtual Instance (MiVB SVI)",
   "cna_vendor": "Mitel",
   "cvss_score": 9.9,
@@ -82702,12 +82824,12 @@
    "CWE-434"
   ],
   "date_published": "2026-12-18T15:00:01.958Z",
-  "date_updated": "2026-12-18T21:21:07.609Z",
+  "date_updated": "2026-12-19T04:55:28.872Z",
   "description": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146879": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 6.5,
@@ -82717,12 +82839,12 @@
    "CWE-798"
   ],
   "date_published": "2026-12-18T15:34:25.350Z",
-  "date_updated": "2026-12-18T21:20:57.099Z",
+  "date_updated": "2026-12-19T04:55:28.206Z",
   "description": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146888": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 9,
@@ -82732,7 +82854,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-18T15:19:58.488Z",
-  "date_updated": "2026-12-18T21:20:42.799Z",
+  "date_updated": "2026-12-19T04:55:27.549Z",
   "description": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
@@ -83085,7 +83207,7 @@
   "title": "Paymob for WooCommerce < 4.1.9 - Unauthenticated SQL Injection via Paymob Callback Pixel Lookup"
  },
  "CVE-2026-152070": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "Acronis Backup plugin for cPanel & WHM",
   "cna_vendor": "Acronis",
   "cvss_score": 8.8,
@@ -83095,12 +83217,12 @@
    "CWE-863"
   ],
   "date_published": "2026-12-17T14:59:32.537Z",
-  "date_updated": "2026-12-18T21:20:06.066Z",
+  "date_updated": "2026-12-19T04:55:26.190Z",
   "description": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
   "title": null
  },
  "CVE-2026-152079": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "Acronis Backup plugin for cPanel & WHM",
   "cna_vendor": "Acronis",
   "cvss_score": 8.8,
@@ -83110,7 +83232,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-17T14:56:53.480Z",
-  "date_updated": "2026-12-18T21:20:18.355Z",
+  "date_updated": "2026-12-19T04:55:26.848Z",
   "description": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
   "title": null
  },
@@ -83296,7 +83418,7 @@
   "title": "Totolink A7000R cstecgi.cgi setUnloadUserData command injection"
  },
  "CVE-2026-155111": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 8.1,
@@ -83306,12 +83428,12 @@
    "CWE-1188"
   ],
   "date_published": "2026-12-18T15:23:48.595Z",
-  "date_updated": "2026-12-18T21:24:05.646Z",
+  "date_updated": "2026-12-19T04:55:31.538Z",
   "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-155112": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 8.8,
@@ -83321,12 +83443,12 @@
    "CWE-78"
   ],
   "date_published": "2026-12-18T15:21:51.622Z",
-  "date_updated": "2026-12-18T21:24:33.365Z",
+  "date_updated": "2026-12-19T04:55:32.189Z",
   "description": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-155117": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.8,
@@ -83336,7 +83458,7 @@
    "CWE-426"
   ],
   "date_published": "2026-12-18T15:11:59.426Z",
-  "date_updated": "2026-12-18T21:23:11.571Z",
+  "date_updated": "2026-12-19T04:55:30.849Z",
   "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
@@ -86936,7 +87058,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87237,7 +87359,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87387,7 +87509,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-19T03:31:24.996719+00:00",
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89677,6 +89799,21 @@
   "date_updated": "2026-08-27T13:47:10.632Z",
   "description": "LibreNMS is a network monitoring system. In versions from 21.6.0 up to 26.5.0, the Signal alert transport is vulnerable to command injection because the signal-cli path and the Recipient field of an alert transport entry are insufficiently escaped before being passed to an exec call. An authenticated administrator can craft a transport entry whose Recipient contains shell metacharacters and whose path points to the bundled composer_wrapper.php script, which itself passes attacker-controlled input to further unsafe exec calls. By chaining these calls, the administrator can execute arbitrary operating-system commands on the LibreNMS host. This issue is fixed in version 26.5.0.",
   "title": "LibreNMS: Remote Code Execution by Signal Alert Transportation Module"
+ },
+ "CVE-2026-55229": {
+  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "cna_product": "gotenberg",
+  "cna_vendor": "gotenberg",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-918"
+  ],
+  "date_published": "2026-07-10T20:35:12.809Z",
+  "date_updated": "2026-07-13T16:19:22.189Z",
+  "description": "Gotenberg is a Docker-powered stateless API for PDF files. Prior to 8.34.0, Gotenberg's /forms/libreoffice/convert endpoint allows a specially crafted document to cause LibreOffice to automatically retrieve external HTTP(S) resources and local file resources during document conversion, enabling blind SSRF and limited local file disclosure via linked image resource loading. This issue is fixed in version 8.34.0.",
+  "title": "Gotenberg: SSRF via LibreOffice document processing"
  },
  "CVE-2026-5524": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
