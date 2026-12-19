@@ -83268,7 +83268,7 @@
   "title": "WordPress Gravity Forms plugin < 3.1.0.3 - Arbitrary File Download vulnerability"
  },
  "CVE-2026-152654": {
-  "checked_at": "2026-12-19T18:40:44.027524+00:00",
+  "checked_at": "2026-12-19T20:47:34.981584+00:00",
   "cna_product": "SMA1000",
   "cna_vendor": "SonicWall",
   "cvss_score": 9.8,
