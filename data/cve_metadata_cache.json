@@ -74459,7 +74459,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-20T11:29:02.791440+00:00",
+  "checked_at": "2026-12-20T18:43:31.079892+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87104,7 +87104,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-20T11:29:02.791440+00:00",
+  "checked_at": "2026-12-20T18:43:31.079892+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87422,7 +87422,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-20T11:29:02.791440+00:00",
+  "checked_at": "2026-12-20T18:43:31.079892+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87572,7 +87572,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-20T11:29:02.791440+00:00",
+  "checked_at": "2026-12-20T18:43:31.079892+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
