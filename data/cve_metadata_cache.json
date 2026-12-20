@@ -74459,7 +74459,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-20T03:13:36.009948+00:00",
+  "checked_at": "2026-12-20T11:29:02.791440+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -79097,6 +79097,21 @@
   "date_updated": "2026-11-03T15:22:36.298Z",
   "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ACF Extended ACF Extended acf-extended allows Stored XSS.This issue affects ACF Extended: from n/a through 0.9.2.7.",
   "title": "WordPress ACF Extended plugin <= 0.9.2.7 - Cross Site Scripting (XSS) vulnerability"
+ },
+ "CVE-2026-112346": {
+  "checked_at": "2026-12-20T11:29:02.791440+00:00",
+  "cna_product": "OpenHands Software Agent SDK",
+  "cna_vendor": "OpenHands",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-1327"
+  ],
+  "date_published": "2026-10-26T15:34:30.749Z",
+  "date_updated": "2026-11-08T14:00:52.742Z",
+  "description": "OpenHands Software Agent SDK before 1.52.0 contains an unauthenticated remote code execution vulnerability where the DockerWorkspace and Apptainer workspace launchers bind the sandbox agent server to all network interfaces (0.0.0.0) with an empty session_api_keys list, disabling authentication by default. Attackers who can reach the published container port can send unauthenticated HTTP and WebSocket requests to execute arbitrary shell commands as root in the sandbox, access the mounted workspace, and read plaintext secrets from the secrets store.",
+  "title": "OpenHands Software Agent SDK < 1.52.0 Unauthenticated Sandbox Agent Server RCE"
  },
  "CVE-2026-112353": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -87074,7 +87089,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-20T03:13:36.009948+00:00",
+  "checked_at": "2026-12-20T11:29:02.791440+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87375,7 +87390,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-20T03:13:36.009948+00:00",
+  "checked_at": "2026-12-20T11:29:02.791440+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87525,7 +87540,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-20T03:13:36.009948+00:00",
+  "checked_at": "2026-12-20T11:29:02.791440+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
