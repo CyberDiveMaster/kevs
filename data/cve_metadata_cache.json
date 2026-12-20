@@ -85027,6 +85027,21 @@
   "description": "A security issue was discovered in the Feast Feature Server's `/read-document` endpoint that allows an unauthenticated remote attacker to read any file accessible to the server process. By sending a specially crafted HTTP POST request, an attacker can bypass intended access restrictions to potentially retrieve sensitive system files, application configurations, and credentials.",
   "title": "Feast: unauthenticated arbitrary file read"
  },
+ "CVE-2026-23537": {
+  "checked_at": "2026-12-20T16:39:25.583973+00:00",
+  "cna_product": "Feast Feature Server; Red Hat OpenShift AI (RHOAI)",
+  "cna_vendor": "Feast; Red Hat",
+  "cvss_score": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-07-01T13:49:27.306Z",
+  "date_updated": "2026-07-15T01:18:20.267Z",
+  "description": "A vulnerability has been identified in the Feast Feature Server\u2019s `/save-document` endpoint that allows an unauthenticated remote attacker to write arbitrary JSON files to the server's filesystem. Although the system attempts to restrict file locations, these protections can be bypassed, enabling an attacker to overwrite vital application configurations or startup scripts. Because this flaw requires no credentials or special privileges, any attacker with network access to the server can potentially compromise the integrity of the system. This could lead to unauthorized system modifications, denial of service through disk exhaustion, or potential remote code execution.",
+  "title": "Feast: unauthenticated arbitrary file write"
+ },
  "CVE-2026-23541": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Mail Mint",
@@ -87190,6 +87205,23 @@
   "date_updated": "2026-03-14T03:55:26.662Z",
   "description": "Inappropriate implementation in V8 in Google Chrome prior to 146.0.7680.75 allowed a remote attacker to execute arbitrary code inside a sandbox via a crafted HTML page. (Chromium security severity: High)",
   "title": null
+ },
+ "CVE-2026-39363": {
+  "checked_at": "2026-12-20T16:39:25.583973+00:00",
+  "cna_product": "vite; vite-plus",
+  "cna_vendor": "vitejs",
+  "cvss_score": 8.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-200",
+   "CWE-306",
+   "CWE-1220"
+  ],
+  "date_published": "2026-04-07T19:10:44.916Z",
+  "date_updated": "2026-08-25T12:05:41.283Z",
+  "description": "Vite is a frontend tooling framework for JavaScript. From 6.0.0 to before 6.4.2, 7.3.2, and 8.0.5, if it is possible to connect to the Vite dev server\u2019s WebSocket without an Origin header, an attacker can invoke fetchModule via the custom WebSocket event vite:invoke and combine file://... with ?raw (or ?inline) to retrieve the contents of arbitrary files on the server as a JavaScript string (e.g., export default \"...\"). The access control enforced in the HTTP request path (such as server.fs.allow) is not applied to this WebSocket-based execution path. This vulnerability is fixed in 6.4.2, 7.3.2, and 8.0.5.",
+  "title": "Vite Affected by Arbitrary File Read via Vite Dev Server WebSocket"
  },
  "CVE-2026-39364": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
