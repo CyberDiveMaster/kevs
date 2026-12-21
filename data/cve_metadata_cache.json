@@ -56237,6 +56237,21 @@
   "description": "The LearnPress \u2013 WordPress LMS Plugin plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 4.2.7.3 via class-lp-rest-material-controller.php. This makes it possible for unauthenticated attackers to extract potentially sensitive paid course material.",
   "title": "LearnPress \u2013 WordPress LMS Plugin <= 4.2.7.3 - Course Material Sensitive Information Exposure via REST API"
  },
+ "CVE-2024-11912": {
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
+  "cna_product": "Travel Booking WordPress Theme",
+  "cna_vendor": "ShineTheme",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2024-12-18T11:09:32.113Z",
+  "date_updated": "2026-04-08T17:35:13.518Z",
+  "description": "The Travel Booking WordPress Theme theme for WordPress is vulnerable to blind time-based SQL Injection via the \u2018order_id\u2019 parameter in all versions up to, and including, 3.1.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
+  "title": "Traveler <= 3.1.6 - Unauthenticated SQL Injection via order_id"
+ },
  "CVE-2024-11951": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Homey Login Register",
@@ -72473,7 +72488,7 @@
   "title": "TOTOLINK N150RT formWsc command injection"
  },
  "CVE-2025-39964": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 7.8,
@@ -78345,7 +78360,7 @@
   "title": "LearnPress <= 4.4.10 - Unauthenticated PHP Object Injection via 'checkout-email' Parameter"
  },
  "CVE-2026-104935": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "Connect Secure",
   "cna_vendor": "Ivanti",
   "cvss_score": 8.6,
@@ -78452,7 +78467,7 @@
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
  },
  "CVE-2026-105519": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -82933,16 +82948,18 @@
   "title": "F5 AI Guardrails and Red Team Vulnerability"
  },
  "CVE-2026-145459": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_vector": null,
-  "cvss_version": null,
-  "cwes": null,
-  "date_published": null,
-  "date_updated": null,
-  "description": null,
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
+  "cna_product": "iOS and iPadOS",
+  "cna_vendor": "Apple",
+  "cvss_score": 7,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-12-21T20:46:03.450Z",
+  "date_updated": "2026-12-21T21:04:35.128Z",
+  "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
   "title": null
  },
  "CVE-2026-145671": {
@@ -83006,7 +83023,7 @@
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
  "CVE-2026-145705": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.5,
@@ -86622,7 +86639,7 @@
   "title": "WordPress Elementor Pro plugin <= 4.2.1 - Arbitrary File Upload vulnerability"
  },
  "CVE-2026-32499": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "ChatBot",
   "cna_vendor": "QuantumCloud",
   "cvss_score": 9.3,
@@ -86667,7 +86684,7 @@
   "title": "WordPress Affiliate Pro - Affiliate Program for WooCommerce & WordPress plugin <= 8.9.1 - Privilege Escalation vulnerability"
  },
  "CVE-2026-32562": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "PPWP",
   "cna_vendor": "WP Folio Team",
   "cvss_score": 5.4,
@@ -89669,7 +89686,7 @@
   "title": "Langflow - Path Traversal Arbitrary File Write via upload_user_file"
  },
  "CVE-2026-50522": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -89880,7 +89897,7 @@
   "title": "MCP Python SDK: HTTP transports serve session requests without verifying the authenticated principal"
  },
  "CVE-2026-52910": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 7.8,
@@ -90207,7 +90224,7 @@
   "title": "WordPress Filter & Grids plugin <= 3.11.5 - SQL Injection vulnerability"
  },
  "CVE-2026-55040": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.1,
@@ -92611,7 +92628,7 @@
   "title": "Cisco Secure Email Gateway SQL Injection Vulnerability"
  },
  "CVE-2026-76466": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-21T22:11:10.449649+00:00",
   "cna_product": "Cisco TelePresence Video Communication Server (VCS) Expressway",
   "cna_vendor": "Cisco",
   "cvss_score": 9.8,
@@ -92621,7 +92638,7 @@
    "CWE-798"
   ],
   "date_published": "2026-10-21T16:14:19.225Z",
-  "date_updated": "2026-11-23T22:41:19.035Z",
+  "date_updated": "2026-12-21T20:30:50.471Z",
   "description": "A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&nbsp;root. This vulnerability is due to the use of persistent cookies. Additionally, there is insufficient validation of client certificates when the TLS Verify Mode is set to Enabled for clustering, which means that client certificates are not validated. An attacker with possession of the cookies could exploit this vulnerability by connecting to the database service and invoking specific remote procedure call (RPC) commands. A successful exploit could allow the attacker to execute arbitrary commands as root on the underlying operating system of an affected device. Note: Cisco Expressway Series refers to Cisco Expressway Core (Expressway-C) devices and Cisco Expressway Edge (Expressway-E) devices.",
   "title": "Cisco Expressway Series Remote Code Execution Vulnerability"
  },
