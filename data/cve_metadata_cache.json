@@ -41519,6 +41519,19 @@
   "description": "An issue was discovered in Dynamicweb before 9.12.8. An attacker can add a new administrator user without authentication. This flaw exists due to a logic issue when determining if the setup phases of the product can be run again. Once an attacker is authenticated as the new admin user they have added, it is possible to upload an executable file and achieve command execution. This is fixed in 9.5.9, 9.6.16, 9.7.8, 9.8.11, 9.9.8, 9.10.18, 9.12.8, and 9.13.0 (and later).",
   "title": null
  },
+ "CVE-2022-25438": {
+  "checked_at": "2026-12-21T09:58:49.456575+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2022-03-18T20:53:11.000Z",
+  "date_updated": "2024-08-03T04:42:49.331Z",
+  "description": "Tenda AC9 v15.03.2.21 was discovered to contain a remote command execution (RCE) vulnerability via the SetIPTVCfg function.",
+  "title": null
+ },
  "CVE-2022-25485": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n/a",
@@ -74459,7 +74472,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-20T18:43:31.079892+00:00",
+  "checked_at": "2026-12-21T09:58:49.456575+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87134,7 +87147,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-20T18:43:31.079892+00:00",
+  "checked_at": "2026-12-21T09:58:49.456575+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87452,7 +87465,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-20T18:43:31.079892+00:00",
+  "checked_at": "2026-12-21T09:58:49.456575+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87602,7 +87615,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-20T18:43:31.079892+00:00",
+  "checked_at": "2026-12-21T09:58:49.456575+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88812,7 +88825,7 @@
   "title": "SQL Injection vulnerability in Support Board"
  },
  "CVE-2026-48172": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-21T09:58:49.456575+00:00",
   "cna_product": "cPanel Plugin; WHM Plugin",
   "cna_vendor": "LiteSpeed Technologies",
   "cvss_score": 10,
@@ -88822,7 +88835,7 @@
    "CWE-266"
   ],
   "date_published": "2026-05-21T00:38:04.489Z",
-  "date_updated": "2026-10-07T18:11:52.501Z",
+  "date_updated": "2026-12-21T04:14:06.654Z",
   "description": "LiteSpeed User-End cPanel Plugin before 2.4.5 allows privilege escalation (possibly to root), as exploited in the wild in May 2026. Detection is best done via a command line of grep -rE \"cpanel_jsonapi_func=redisAble\" /var/cpanel/logs /usr/local/cpanel/logs/ 2>/dev/null in Bash. If you get no output, you have not been hit with exploitation of the vulnerability. If there is output, we recommend you examine the IP addresses in the list, determine if they are valid IP addresses, and if not, block them. To determine damage done, examine the system logs for use by the detected IP addresses. The issue is related to mishandling of Redis enable/disable features. The recommended minimum version is 2.4.7.",
   "title": null
  },
