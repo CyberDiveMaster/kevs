@@ -81847,6 +81847,36 @@
   "description": "SurrealDB 3.0.0 before 4.0.0 contains a path traversal vulnerability in its filesystem storage bucket that only canonicalizes the bucket root, not descendant symlinks. Attackers can reference paths through a pre-existing symlink inside the bucket that pass the lexical prefix check, reading and writing files across the host filesystem.",
   "title": "SurrealDB 3.0.0 before 4.0.0 Path Traversal via Filesystem Bucket Symlinks"
  },
+ "CVE-2026-134292": {
+  "checked_at": "2026-12-21T00:16:31.632246+00:00",
+  "cna_product": "surrealdb",
+  "cna_vendor": "surrealdb",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-11-21T16:35:13.610Z",
+  "date_updated": "2026-11-23T16:30:19.936Z",
+  "description": "SurrealDB 1.0.0 before 4.0.0 contains a capability check bypass in its embedded JavaScript scripting engine, where the surrealdb.functions bridge calls the internal fnc::synchronous() and fnc::asynchronous() dispatchers without enforcing function capability checks. Authenticated users denied access to built-in functions in SurrealQL can execute them by calling them through surrealdb.functions from embedded JavaScript.",
+  "title": "SurrealDB 1.0.0 before 4.0.0 Function Capability Bypass via JavaScript Built-in Bridge"
+ },
+ "CVE-2026-134300": {
+  "checked_at": "2026-12-21T00:16:31.632246+00:00",
+  "cna_product": "surrealdb",
+  "cna_vendor": "surrealdb",
+  "cvss_score": 7.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-863"
+  ],
+  "date_published": "2026-11-21T16:35:07.068Z",
+  "date_updated": "2026-11-24T00:48:44.168Z",
+  "description": "SurrealDB from 2.2.0 before 4.0.0 contains an authorization bypass vulnerability in Document::purge_references that lets authenticated users bypass target table PERMISSIONS by triggering REFERENCE ON DELETE cascades. Attackers can delete a referenced record to delete, unset, or run CUSTOM expressions on referencing records despite PERMISSIONS FOR delete or update NONE.",
+  "title": "SurrealDB 2.2.0 before 4.0.0 Permission Bypass via REFERENCE ON DELETE Cascade"
+ },
  "CVE-2026-134447": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "webmin",
