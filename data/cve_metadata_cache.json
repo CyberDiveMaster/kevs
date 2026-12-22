@@ -74517,7 +74517,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -80314,6 +80314,19 @@
   "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.27.7, 2.28.6, and 3.0.2, GeoFence addressRange source-IP rules used the first address in the client-supplied X-Forwarded-For header whenever that header was present instead of relying on the servlet connection's remote address. On an installation with the GeoFence extension and source-IP rules, a directly connected unauthenticated client or a client behind a proxy that did not sanitize the header could choose the address used for rule matching and read protected map layer data. The issue did not permit data writes, workspace management, or other administrative operations. This issue is fixed in versions 2.27.7, 2.28.6, and 3.0.2.",
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
+ "CVE-2026-120710": {
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
+  "cna_product": null,
+  "cna_vendor": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": null,
+  "date_updated": null,
+  "description": null,
+  "title": null
+ },
  "CVE-2026-12077": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Dokan Pro",
@@ -82948,7 +82961,7 @@
   "title": "F5 AI Guardrails and Red Team Vulnerability"
  },
  "CVE-2026-145459": {
-  "checked_at": "2026-12-22T02:30:50.979896+00:00",
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
   "cna_product": "iOS and iPadOS",
   "cna_vendor": "Apple",
   "cvss_score": 7,
@@ -82958,7 +82971,7 @@
    "CWE-89"
   ],
   "date_published": "2026-12-21T20:46:03.450Z",
-  "date_updated": "2026-12-21T21:04:35.128Z",
+  "date_updated": "2026-12-22T04:56:38.620Z",
   "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
   "title": null
  },
@@ -83596,7 +83609,7 @@
   "title": "WordPress Brooklyn theme < 5.01 - Cross Site Scripting (XSS) vulnerability"
  },
  "CVE-2026-152654": {
-  "checked_at": "2026-12-19T20:47:34.981584+00:00",
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
   "cna_product": "SMA1000",
   "cna_vendor": "SonicWall",
   "cvss_score": 9.8,
@@ -83606,7 +83619,7 @@
    "CWE-288"
   ],
   "date_published": "2026-12-17T19:25:39.995Z",
-  "date_updated": "2026-12-19T18:30:39.087Z",
+  "date_updated": "2026-12-22T04:56:12.952Z",
   "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
   "title": null
  },
@@ -83852,7 +83865,7 @@
   "title": "Custom Block Builder \u2013 Lazy Blocks <= 4.2.0 - Authenticated (Contributor+) Remote Code Execution"
  },
  "CVE-2026-156441": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
   "cna_product": "CatDV",
   "cna_vendor": "Quantum",
   "cvss_score": 9.1,
@@ -83862,12 +83875,12 @@
    "CWE-306"
   ],
   "date_published": "2026-12-21T01:45:39.178Z",
-  "date_updated": "2026-12-21T13:07:24.103Z",
+  "date_updated": "2026-12-22T04:56:37.385Z",
   "description": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
   "title": null
  },
  "CVE-2026-156442": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
   "cna_product": "CatDV",
   "cna_vendor": "Quantum",
   "cvss_score": 7.7,
@@ -83877,7 +83890,7 @@
    "CWE-89"
   ],
   "date_published": "2026-12-21T01:54:01.954Z",
-  "date_updated": "2026-12-21T14:59:09.437Z",
+  "date_updated": "2026-12-22T04:56:36.755Z",
   "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
   "title": null
  },
@@ -87462,7 +87475,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87780,7 +87793,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -87930,7 +87943,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-21T20:41:14.005436+00:00",
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -92686,6 +92699,21 @@
   "date_updated": "2026-10-15T03:56:57.762Z",
   "description": "A vulnerability in the Advanced Malware Protection (AMP) feature of Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to write arbitrary files on the underlying operating system. This vulnerability is due to improper handling of email attachments when the file reputation service is enabled. An attacker could exploit this vulnerability by sending an email that contains a crafted attachment through an affected device. A successful exploit could allow the attacker to write arbitrary files and execute commands with&nbsp;root privileges on the underlying operating system.",
   "title": "Cisco Secure Email Gateway Arbitrary File Write Vulnerability"
+ },
+ "CVE-2026-76570": {
+  "checked_at": "2026-12-22T09:45:50.696208+00:00",
+  "cna_product": "JCTables extension for Joomla",
+  "cna_vendor": "joomcode.com",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/AU:Y",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-09-30T14:47:48.516Z",
+  "date_updated": "2026-12-10T10:03:13.363Z",
+  "description": "Joomla Extension - joomcode.com - Unauthenticated SQL injection in read and write queries in JCTables 1.21.1 - The front-end CRUD API controller performs no Joomla token validation and no authentication check on any task. Table names, column names, and values are taken directly from request parameters and concatenated into SQL queries, allowing SQLi for reading and writing queries.",
+  "title": "Joomla Extension - joomcode.com - Unauthenticated SQL injection in read and write queries in JCTables < 1.21.1"
  },
  "CVE-2026-76581": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
