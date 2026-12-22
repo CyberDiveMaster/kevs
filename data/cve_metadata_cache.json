@@ -56692,6 +56692,21 @@
   "description": "The 1 Click WordPress Migration Plugin \u2013 100% FREE for a limited time plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 2.2 via the class-ocm-backup.php. This makes it possible for unauthenticated attackers to extract sensitive data including usernames and their respective password hashes during a short window of time in which the backup is in process.",
   "title": "1 Click WordPress Migration Plugin \u2013 100% FREE for a limited time <= 2.2 - Unauthenticated Sensitive Information Exposure via Database Backup in class-ocm-backup.php"
  },
+ "CVE-2024-13681": {
+  "checked_at": "2026-12-22T20:29:15.431312+00:00",
+  "cna_product": "Uncode",
+  "cna_vendor": "undsgn",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-20"
+  ],
+  "date_published": "2025-02-18T11:10:19.331Z",
+  "date_updated": "2026-04-08T17:02:07.165Z",
+  "description": "The Uncode theme for WordPress is vulnerable to arbitrary file read due to insufficient input validation in the 'uncode_admin_get_oembed' function in all versions up to, and including, 2.9.1.6. This makes it possible for unauthenticated attackers to read arbitrary files on the server.",
+  "title": "Uncode <= 2.9.1.6 - Unauthenticated Arbitrary File Read in uncode_admin_get_oembed"
+ },
  "CVE-2024-13691": {
   "checked_at": "2026-12-22T18:38:33.371698+00:00",
   "cna_product": "Uncode",
@@ -82523,7 +82538,7 @@
   "title": "RackTables Installer install.php init_config code injection"
  },
  "CVE-2026-138442": {
-  "checked_at": "2026-12-18T21:29:36.030691+00:00",
+  "checked_at": "2026-12-22T20:29:15.431312+00:00",
   "cna_product": "ServiceNow AI Platform",
   "cna_vendor": "ServiceNow",
   "cvss_score": 9.3,
@@ -82533,7 +82548,7 @@
    "CWE-470"
   ],
   "date_published": "2026-12-17T19:46:43.482Z",
-  "date_updated": "2026-12-18T18:20:00.803Z",
+  "date_updated": "2026-12-22T18:43:11.684Z",
   "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
   "title": "Unauthenticated Sandbox Escape in ServiceNow AI Platform"
  },
@@ -83049,7 +83064,7 @@
   "title": null
  },
  "CVE-2026-145459": {
-  "checked_at": "2026-12-22T09:45:50.696208+00:00",
+  "checked_at": "2026-12-22T20:29:15.431312+00:00",
   "cna_product": "iOS and iPadOS",
   "cna_vendor": "Apple",
   "cvss_score": 7,
@@ -83059,7 +83074,7 @@
    "CWE-89"
   ],
   "date_published": "2026-12-21T20:46:03.450Z",
-  "date_updated": "2026-12-22T04:56:38.620Z",
+  "date_updated": "2026-12-22T18:43:11.841Z",
   "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
   "title": null
  },
@@ -83484,7 +83499,7 @@
   "title": "WP File Download <= 6.3.4 - Authenticated (Subscriber+) Arbitrary File Deletion via 'remoteurl' Parameter"
  },
  "CVE-2026-150101": {
-  "checked_at": "2026-12-22T18:38:33.371698+00:00",
+  "checked_at": "2026-12-22T20:29:15.431312+00:00",
   "cna_product": "yii2-grid",
   "cna_vendor": "yii2-grid",
   "cvss_score": 6,
@@ -83500,7 +83515,7 @@
   "title": "Token exposure in yii2-grid"
  },
  "CVE-2026-150102": {
-  "checked_at": "2026-12-22T18:38:33.371698+00:00",
+  "checked_at": "2026-12-22T20:29:15.431312+00:00",
   "cna_product": "yii2-grid",
   "cna_vendor": "yii2-grid",
   "cvss_score": 8.2,
@@ -83607,7 +83622,7 @@
   "title": "Mysqlnd over-reads in greeting and column definition packets"
  },
  "CVE-2026-151466": {
-  "checked_at": "2026-12-22T18:38:33.371698+00:00",
+  "checked_at": "2026-12-22T20:29:15.431312+00:00",
   "cna_product": "yii2-grid",
   "cna_vendor": "yii2-grid",
   "cvss_score": 9.3,
@@ -84029,7 +84044,7 @@
   "title": null
  },
  "CVE-2026-156898": {
-  "checked_at": "2026-12-22T18:38:33.371698+00:00",
+  "checked_at": "2026-12-22T20:29:15.431312+00:00",
   "cna_product": "GL-MT3000; GL-MT6000; GL-MG1300; GL-E5800; GL-BE3600; GL-BE9300; GL-BE14000; GL-BE6500; GL-MT3600BE; GL-MT5000; GL-BE10000; GL-AX1800; GL-SFT1200; GL-X3000; GL-XE3000; GL-AXT1800; GL-X2000; GL-MT2500; GL-MT2500A; GL-A1300; GL-X300B; GL-AR750; GL-AR300M; GL-AR300M16; GL-E750; GL-E750V2; GL-MT300N-V2; GL-XE300; GL-AR750S-EXT; GL-B1300; GL-MT1300; GL-X750; GL-AP1300; RM1; RM1V2; RM10; RM10RC; RM1PE; RM4PE; RMQ1",
   "cna_vendor": "GL.iNet",
   "cvss_score": 9,
@@ -84040,7 +84055,7 @@
    "CWE-285"
   ],
   "date_published": "2026-12-22T13:30:12.052Z",
-  "date_updated": "2026-12-22T13:30:12.052Z",
+  "date_updated": "2026-12-22T19:22:53.829Z",
   "description": "A vulnerability was identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This affects an unknown part of the component EMQX MQTT Message Handler. The manipulation leads to incorrect authorization. The attack is possible to be carried out remotely. The attack is considered to have high complexity. It is indicated that the exploitability is difficult. Upgrading to version 3.19.14 is able to mitigate this issue. It is advisable to upgrade the affected component.",
   "title": "GL.iNet RMQ1 EMQX MQTT Message authorization"
  },
