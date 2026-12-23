@@ -56192,6 +56192,21 @@
   "description": "ProjectSend versions prior to r1720 are affected by an improper authentication vulnerability. Remote, unauthenticated attackers can exploit this flaw by sending crafted HTTP requests to options.php, enabling unauthorized modification of the application's configuration. Successful exploitation allows attackers to create accounts, upload webshells, and embed malicious JavaScript.",
   "title": "ProjectSend Unauthenticated Configuration Modification"
  },
+ "CVE-2024-11722": {
+  "checked_at": "2026-12-23T20:06:05.962521+00:00",
+  "cna_product": "Frontend Admin by DynamiApps",
+  "cna_vendor": "shabti",
+  "cvss_score": 5.9,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2024-12-21T09:23:55.317Z",
+  "date_updated": "2026-04-08T17:10:32.991Z",
+  "description": "The Frontend Admin by DynamiApps plugin for WordPress is vulnerable to SQL Injection via the 'orderby' parameter in all versions up to, and including, 3.25.1 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. This requires an unauthenticated user to have been given permission to view form submissions, and the form submission shortcode be added to a page.",
+  "title": "Frontend Admin by DynamiApps <= 3.25.1 - Unauthenticated SQL Injection"
+ },
  "CVE-2024-11740": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Download Manager",
@@ -56478,6 +56493,21 @@
   "date_updated": "2025-11-22T12:22:39.876Z",
   "description": "The Four-Faith router models F3x24 and F3x36 are affected by an operating system (OS) command injection vulnerability. At least firmware version 2.0 allows authenticated and remote attackers to execute arbitrary OS commands over HTTP when modifying the system time via apply.cgi. Additionally, this firmware version has default credentials which, if not changed, would effectively change this vulnerability into an unauthenticated and remote OS command execution issue.",
   "title": "Four-Faith Industrial Router adjust_sys_time OS Command Injection"
+ },
+ "CVE-2024-12860": {
+  "checked_at": "2026-12-23T20:06:05.962521+00:00",
+  "cna_product": "CarSpot \u2013 Dealership Wordpress Classified Theme",
+  "cna_vendor": "scriptsbundle",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-620"
+  ],
+  "date_published": "2025-02-18T08:21:43.498Z",
+  "date_updated": "2026-04-08T17:24:59.674Z",
+  "description": "The CarSpot \u2013 Dealership Wordpress Classified Theme theme for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 2.4.3. This is due to the plugin not properly validating a token prior to updating a user's password. This makes it possible for unauthenticated attackers to change arbitrary user's passwords, including administrators, and leverage that to gain access to their account.",
+  "title": "CarSpot \u2013 Dealership Wordpress Classified Theme <= 2.4.3 - Unauthenticated Arbitrary Password Reset/Account Takeover"
  },
  "CVE-2024-12877": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -80979,7 +81009,7 @@
   "title": null
  },
  "CVE-2026-125615": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-23T20:06:05.962521+00:00",
   "cna_product": "Movable Type; Movable Type Advanced; Movable Type Premium; Movable Type Premium Advanced Edition; PowerCMS",
   "cna_vendor": "Six Apart Ltd.; Alfasado Inc.",
   "cvss_score": 9.3,
@@ -80989,7 +81019,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-01T07:37:36.603Z",
-  "date_updated": "2026-12-09T07:39:32.404Z",
+  "date_updated": "2026-12-23T18:43:56.262Z",
   "description": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
   "title": null
  },
@@ -83112,7 +83142,7 @@
   "title": "F5 AI Guardrails and Red Team Vulnerability"
  },
  "CVE-2026-144980": {
-  "checked_at": "2026-12-23T18:32:45.196965+00:00",
+  "checked_at": "2026-12-23T20:06:05.962521+00:00",
   "cna_product": "Movable Type; Movable Type Advanced; Movable Type Premium; Movable Type Premium Advanced Edition",
   "cna_vendor": "Six Apart Ltd.",
   "cvss_score": 8.7,
@@ -83122,7 +83152,7 @@
    "CWE-203"
   ],
   "date_published": "2026-12-23T05:51:56.575Z",
-  "date_updated": "2026-12-23T17:13:06.448Z",
+  "date_updated": "2026-12-23T18:43:56.438Z",
   "description": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
   "title": null
  },
@@ -83230,6 +83260,21 @@
   "date_updated": "2026-12-16T01:11:55.676Z",
   "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
   "title": "BIG-IP APM vulnerability"
+ },
+ "CVE-2026-145930": {
+  "checked_at": "2026-12-23T20:06:05.962521+00:00",
+  "cna_product": "Linux",
+  "cna_vendor": "Linux",
+  "cvss_score": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-787"
+  ],
+  "date_published": "2026-12-16T15:12:16.406Z",
+  "date_updated": "2026-12-21T08:44:50.678Z",
+  "description": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move sg.curr, so the next copy wrote into those pages. Commit c5a595000e26 (\"net: tls, update curr on splice as well\") fixed that by making the splice path leave sg.curr at sg.end with copybreak 0. That is only correct if the clone adds a new element. sk_msg_clone() instead grows the last element when the cloned range is contiguous with it, so sg.end does not move, and the copy starts at an unused slot, wraps",
+  "title": "tls: set the copy cursor before cloning plaintext"
  },
  "CVE-2026-146673": {
   "checked_at": "2026-12-21T20:41:14.005436+00:00",
@@ -83761,7 +83806,7 @@
   "title": "Tracking Code Manager <= 2.6.0 - Reflected Cross-Site Scripting via 'TCM_ErrorMessages'"
  },
  "CVE-2026-151988": {
-  "checked_at": "2026-12-23T18:32:45.196965+00:00",
+  "checked_at": "2026-12-23T20:06:05.962521+00:00",
   "cna_product": "Essential Addons for Elementor \u2013 Popular Elementor Templates & Widgets",
   "cna_vendor": "wpdevteam",
   "cvss_score": 7.5,
@@ -83771,7 +83816,7 @@
    "CWE-89"
   ],
   "date_published": "2026-12-23T04:39:50.880Z",
-  "date_updated": "2026-12-23T04:39:50.880Z",
+  "date_updated": "2026-12-23T18:37:40.742Z",
   "description": "The Essential Addons for Elementor \u2013 Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to time-based SQL Injection via the 'args' parameter in all versions up to, and including, 6.8.12 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The nonce verification gate is rendered ineffective because the plugin publicly dispenses a valid nonce to unauthenticated visitors via its own wp_ajax_nopriv_eael_get_token endpoint and localizes it on every Elementor-built page, meaning no credentials or prior access are required to satisfy the nonce check.",
   "title": "Essential Addons for Elementor <= 6.8.12 - Unauthenticated SQL Injection via 'args' Parameter"
  },
@@ -84106,6 +84151,21 @@
   "description": "The WP Responsive Images plugin for WordPress is vulnerable to Path Traversal in all versions up to, and including, 1.0 via the 'src' parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information.",
   "title": "WP Responsive Images <= 1.0 - Unauthenticated Path Traversal to Arbitrary File Read via src"
  },
+ "CVE-2026-155818": {
+  "checked_at": "2026-12-23T20:06:05.962521+00:00",
+  "cna_product": "WG3526; Z8103AX",
+  "cna_vendor": "Zbtlink",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-78"
+  ],
+  "date_published": "2026-12-23T18:28:33.640Z",
+  "date_updated": "2026-12-23T18:28:33.640Z",
+  "description": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a request that fails access token validation, so a crafted macaddr value that injects an awk system() call is executed before the access token error is returned. A remote unauthenticated attacker can send a single crafted request to execute arbitrary commands as root, with no credentials, session, or token. Sekoia has observed exploitation attempts against this endpoint since late November.",
+  "title": "Zbtlink WG3526 and Z8103AX webapi set_wifi_client Unauthenticated Command Injection"
+ },
  "CVE-2026-1560": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Custom Block Builder \u2013 Lazy Blocks",
@@ -84122,7 +84182,7 @@
   "title": "Custom Block Builder \u2013 Lazy Blocks <= 4.2.0 - Authenticated (Contributor+) Remote Code Execution"
  },
  "CVE-2026-156441": {
-  "checked_at": "2026-12-22T09:45:50.696208+00:00",
+  "checked_at": "2026-12-23T20:06:05.962521+00:00",
   "cna_product": "CatDV",
   "cna_vendor": "Quantum",
   "cvss_score": 9.1,
@@ -84132,12 +84192,12 @@
    "CWE-306"
   ],
   "date_published": "2026-12-21T01:45:39.178Z",
-  "date_updated": "2026-12-22T04:56:37.385Z",
+  "date_updated": "2026-12-23T18:43:56.095Z",
   "description": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
   "title": null
  },
  "CVE-2026-156442": {
-  "checked_at": "2026-12-22T09:45:50.696208+00:00",
+  "checked_at": "2026-12-23T20:06:05.962521+00:00",
   "cna_product": "CatDV",
   "cna_vendor": "Quantum",
   "cvss_score": 7.7,
@@ -84147,7 +84207,7 @@
    "CWE-89"
   ],
   "date_published": "2026-12-21T01:54:01.954Z",
-  "date_updated": "2026-12-22T04:56:36.755Z",
+  "date_updated": "2026-12-23T18:43:55.952Z",
   "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
   "title": null
  },
