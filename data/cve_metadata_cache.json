@@ -74547,7 +74547,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-23T00:56:51.056840+00:00",
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -80375,7 +80375,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-23T00:56:51.056840+00:00",
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -82054,6 +82054,21 @@
   "description": "A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution.",
   "title": null
  },
+ "CVE-2026-134020": {
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
+  "cna_product": "openemr",
+  "cna_vendor": "openemr",
+  "cvss_score": 6.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-11-23T22:42:05.443Z",
+  "date_updated": "2026-11-28T03:22:54.343Z",
+  "description": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to 8.5.0, the staff-facing portal endpoints GET api/onsiteactivityviews and GET api/onsiteactivityview/{id}, mapped to OnsiteActivityView.Query and OnsiteActivityView.Read with p_acl = p_none in portal/patient/_app_config.php, are handled without an authorization check for an authenticated staff session whose bootstrap_pid is empty. portal/patient/_machine_config.php admits that authenticated staff session, and portal/patient/fwk/libs/verysimple/Phreeze/GenericRouter.php applies the route ACL only when bootstrap_pid is nonempty, so the staff request bypasses the p_none check. OnsiteActivityViewController::Query() returns records without patient scoping, and OnsiteActivityViewController::Read() loads a record by identifier without checking ACL or ownership; OnsiteActivityViewReporter::GetCustomQuery() joins portal activity to patient demographics and includes names, dates of bi",
+  "title": "OpenEMR: Missing authorization on the portal OnsiteActivityView API discloses every patient's demographics and Social Security number"
+ },
  "CVE-2026-13403": {
   "checked_at": "2026-12-17T17:31:07.367925+00:00",
   "cna_product": "Trellix HX Console",
@@ -82569,7 +82584,7 @@
   "title": "RackTables Installer install.php init_config code injection"
  },
  "CVE-2026-138442": {
-  "checked_at": "2026-12-23T00:56:51.056840+00:00",
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
   "cna_product": "ServiceNow AI Platform",
   "cna_vendor": "ServiceNow",
   "cvss_score": 9.3,
@@ -82579,7 +82594,7 @@
    "CWE-470"
   ],
   "date_published": "2026-12-17T19:46:43.482Z",
-  "date_updated": "2026-12-22T21:36:27.949Z",
+  "date_updated": "2026-12-23T04:55:15.591Z",
   "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
   "title": "Unauthenticated Sandbox Escape in ServiceNow AI Platform"
  },
@@ -83082,20 +83097,22 @@
   "title": "F5 AI Guardrails and Red Team Vulnerability"
  },
  "CVE-2026-144980": {
-  "checked_at": "2026-12-23T00:56:51.056840+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_vector": null,
-  "cvss_version": null,
-  "cwes": null,
-  "date_published": null,
-  "date_updated": null,
-  "description": null,
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
+  "cna_product": "Movable Type; Movable Type Advanced; Movable Type Premium; Movable Type Premium Advanced Edition",
+  "cna_vendor": "Six Apart Ltd.",
+  "cvss_score": 8.7,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-203"
+  ],
+  "date_published": "2026-12-23T05:51:56.575Z",
+  "date_updated": "2026-12-23T05:51:56.575Z",
+  "description": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
   "title": null
  },
  "CVE-2026-145459": {
-  "checked_at": "2026-12-23T00:56:51.056840+00:00",
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
   "cna_product": "iOS and iPadOS",
   "cna_vendor": "Apple",
   "cvss_score": 7,
@@ -83105,7 +83122,7 @@
    "CWE-89"
   ],
   "date_published": "2026-12-21T20:46:03.450Z",
-  "date_updated": "2026-12-22T21:36:43.341Z",
+  "date_updated": "2026-12-23T04:55:14.467Z",
   "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
   "title": null
  },
@@ -84436,6 +84453,21 @@
   "date_updated": "2026-02-26T15:04:15.451Z",
   "description": "BeyondTrust Remote Support (RS) and certain older versions of Privileged Remote Access (PRA) contain a critical pre-authentication remote code execution vulnerability. By sending specially crafted requests, an unauthenticated remote attacker may be able to execute operating system commands in the context of the site user.",
   "title": "Remote code execution vulnerability in BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA)"
+ },
+ "CVE-2026-17633": {
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
+  "cna_product": "Langflow OSS",
+  "cna_vendor": "IBM",
+  "cvss_score": 8.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-94"
+  ],
+  "date_published": "2026-08-05T18:33:51.531Z",
+  "date_updated": "2026-08-06T03:55:59.163Z",
+  "description": "IBM Langflow OSS 1.0.0 through 1.10.3 could allow a remote authenticated attacker to execute arbitrary code due to code injection.",
+  "title": "Langflow OSS is affected by arbitrary code execution in component generation, validation, and custom component handling"
  },
  "CVE-2026-18027": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -87701,7 +87733,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-23T00:56:51.056840+00:00",
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88019,7 +88051,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-23T00:56:51.056840+00:00",
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88169,7 +88201,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-23T00:56:51.056840+00:00",
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -95448,7 +95480,7 @@
   "title": "Apache TomEE: Path traversal in embedded HTTP server static resource handling"
  },
  "CVE-2026-98432": {
-  "checked_at": "2026-12-18T03:37:38.227182+00:00",
+  "checked_at": "2026-12-23T09:27:33.009551+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 9.8,
@@ -95456,7 +95488,7 @@
   "cvss_version": "3.1",
   "cwes": null,
   "date_published": "2026-10-15T12:08:22.205Z",
-  "date_updated": "2026-12-08T12:59:39.118Z",
+  "date_updated": "2026-12-23T04:55:21.788Z",
   "description": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue: it holds a reference on its request socket, and inet_csk_reqsk_queue_drop() calls timer_delete_sync() before the child can be freed. Since commit 079096f103fa (\"tcp/dccp: install syn_recv requests into ehash table\"), request sockets are processed without holding the listener lock, so nothing prevents the child socket from being freed while the SYNACK is still being built. TCP child sockets do not h",
   "title": "ipv4: free inet_opt and ireq_opt after an RCU grace period"
  },
