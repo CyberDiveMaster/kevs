@@ -7038,7 +7038,7 @@
   "title": null
  },
  "CVE-2013-0808": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -12156,7 +12156,7 @@
   "title": null
  },
  "CVE-2016-200017": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -14606,7 +14606,7 @@
   "title": null
  },
  "CVE-2017-16238": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -20124,7 +20124,7 @@
   "title": null
  },
  "CVE-2018-8616": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -23504,7 +23504,7 @@
   "title": null
  },
  "CVE-2019-3369": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -30594,7 +30594,7 @@
   "title": null
  },
  "CVE-2021-0027": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -46760,7 +46760,7 @@
   "title": null
  },
  "CVE-2023-1434": {
-  "checked_at": "2026-12-17T17:31:07.367925+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -74592,7 +74592,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-24T09:45:19.443889+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -78646,6 +78646,21 @@
   "description": "Improper Authorization vulnerability in Apache Camel Netty HTTP component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2. Camel-netty-http compared security-constraint roles using substring matching rather than exact comparison, so an authenticated user whose role name was a substring of a required role (for example a user holding \"admin\" against a constraint requiring \"superadmin\") could satisfy a constraint it should not, bypassing the intended authorization. The fixed releases match constraint roles by exact value. Users are recommended to upgrade to 4.18.6 for the 4.18.x LTS releases stream, to 4.22.2 for the 4.22.x LTS releases stream, or to 4.23.0.",
   "title": "Apache Camel: camel-netty-http matches security-constraint roles by substring instead of exact value"
  },
+ "CVE-2026-106125": {
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "cna_product": "Sneeit Framework",
+  "cna_vendor": "Sneeit",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-94"
+  ],
+  "date_published": "2026-11-27T01:33:25.036Z",
+  "date_updated": "2026-11-30T16:25:09.347Z",
+  "description": "The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and including, 8.7 via the 'callback' parameter of the sneeit_compact_menu_mega_content AJAX action. The handler sneeit_compact_menu_mega_content_callback() is registered on the wp_ajax_nopriv_ hook and passes the attacker-supplied 'callback' value directly into call_user_func() after only a function_exists() check, with the single argument also attacker-controlled via a JSON-decoded 'args' parameter. There is no authentication, no capability check, no nonce, and no allow-list of callable functions. This makes it possible for unauthenticated attackers to execute arbitrary existing PHP/WordPress functions with controlled arguments.",
+  "title": "Sneeit Framework <= 8.7 - Unauthenticated Remote Code Execution via sneeit_compact_menu_mega_content_callback"
+ },
  "CVE-2026-106173": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "FortiSIEM",
@@ -80450,7 +80465,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-24T09:45:19.443889+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -81647,6 +81662,21 @@
   "description": "LiteSpeed Cache Plugin for Prestashop does not verify authenticity of \"pd\" parameter and uses it to render a template without checking that it is a real .tpl file. An unauthenticated attacker can send specially crafted requests to a store that cause the server to process attacker-suplied content, potentially giving the attacker full control of the store and access to customer and payment data. This issue was fixed in version 1.6.2.",
   "title": "Template Injection in LiteSpeed Cache Plugin for Prestashop"
  },
+ "CVE-2026-13001": {
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "cna_product": "Podlove Podcast Publisher",
+  "cna_vendor": "eteubert",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-20"
+  ],
+  "date_published": "2026-07-14T19:33:12.003Z",
+  "date_updated": "2026-07-14T20:51:48.163Z",
+  "description": "The Podlove Podcast Publisher plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'podlove_handle_cache_files' function in all versions up to, and including, 4.5.1. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.",
+  "title": "Podlove Podcast Publisher <= 4.5.1 - Unauthenticated Arbitrary File Upload via podlove_image_cache_url Parameter"
+ },
  "CVE-2026-130583": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Authorize.net CIM Pro extension for Magento 2",
@@ -82580,6 +82610,21 @@
   "date_updated": "2026-11-12T17:53:45.756Z",
   "description": "The Masterstudy - Education WordPress Theme theme for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 4.8.151. This is due to missing authorization and nonce validation on the `masterstudy_ms_stm_set_discard_transient` AJAX action. This makes it possible for authenticated attackers, with Subscriber-level access and above, to elevate their privileges to Administrator by setting the `stm_developer_access_token` transient and using the developer access auto-login flow to obtain administrator session cookies.",
   "title": "Masterstudy - Education WordPress Theme <= 4.8.151 - Missing Authorization to Authenticated (Subscriber+) Privilege Escalation"
+ },
+ "CVE-2026-137989": {
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "cna_product": "SpeedyCache",
+  "cna_vendor": "SpeedyCache",
+  "cvss_score": 6.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-80"
+  ],
+  "date_published": "2026-12-05T16:00:35.620Z",
+  "date_updated": "2026-12-24T06:30:31.101Z",
+  "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in SpeedyCache SpeedyCache speedycache allows Code Injection.This issue affects SpeedyCache: from n/a before 1.4.4.",
+  "title": "WordPress SpeedyCache plugin < 1.4.4 - Content Injection vulnerability"
  },
  "CVE-2026-138004": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -84182,6 +84227,21 @@
   "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
+ "CVE-2026-155121": {
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "cna_product": "MiCollab",
+  "cna_vendor": "Mitel",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-78"
+  ],
+  "date_published": "2026-12-18T15:02:34.880Z",
+  "date_updated": "2026-12-18T15:49:49.937Z",
+  "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.",
+  "title": null
+ },
  "CVE-2026-1557": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "WP Responsive Images",
@@ -84349,7 +84409,7 @@
   "title": "User Profile Builder <= 3.16.4 - Unauthenticated Authentication Bypass via Type Confusion to Administrator Account Takeover via 'username' Parameter"
  },
  "CVE-2026-159194": {
-  "checked_at": "2026-12-24T09:45:19.443889+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": "Forgejo",
   "cna_vendor": "Forgejo",
   "cvss_score": 9.9,
@@ -84359,7 +84419,7 @@
    "CWE-843"
   ],
   "date_published": "2026-12-24T00:12:49.371Z",
-  "date_updated": "2026-12-24T00:12:49.371Z",
+  "date_updated": "2026-12-24T15:17:23.516Z",
   "description": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.",
   "title": null
  },
@@ -85806,6 +85866,21 @@
   "date_updated": "2026-04-14T10:38:25.169Z",
   "description": "VMware Aria Operations contains a command injection vulnerability. A malicious unauthenticated actor may exploit this issue to execute arbitrary commands which may lead to remote code execution in VMware Aria Operations while support-assisted product migration is in progress. To remediate CVE-2026-22719, apply the patches listed in the 'Fixed Version' column of the ' Response Matrix https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/36947 ' in VMSA-2026-0001 Workarounds for CVE-2026-22719 are documented in the 'Workarounds' column of the ' Response Matrix https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/36947 ' in VMSA-2026-0001",
   "title": "VMware Aria Operations command injection vulnerability"
+ },
+ "CVE-2026-22755": {
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "cna_product": "Affected device model numbers are FD8365, FD8365v2, FD9165, FD9171, FD9187, FD9189, FD9365, FD9371, FD9381, FD9387, FD9389, FD9391,FE9180,FE9181, FE9191, FE9381, FE9382, FE9391, FE9582, IB9365, IB93587LPR, IB9371,IB9381, IB9387, IB9389, IB939,IP9165,IP9171, IP9172, IP9181, IP9191, IT9389, MA9321, MA9322, MS9321, MS9390, TB9330",
+  "cna_vendor": "Vivotek",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/AU:Y/U:Amber",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-77"
+  ],
+  "date_published": "2026-01-13T15:12:53.126Z",
+  "date_updated": "2026-01-20T20:33:02.780Z",
+  "description": "Improper Neutralization of Special Elements used in a Command ('Command Injection') vulnerability in Vivotek Affected device model numbers are FD8365, FD8365v2, FD9165, FD9171, FD9187, FD9189, FD9365, FD9371, FD9381, FD9387, FD9389, FD9391,FE9180,FE9181, FE9191, FE9381, FE9382, FE9391, FE9582, IB9365, IB93587LPR, IB9371,IB9381, IB9387, IB9389, IB939,IP9165,IP9171, IP9172, IP9181, IP9191, IT9389, MA9321, MA9322, MS9321, MS9390, TB9330 (Firmware modules) allows OS Command Injection.This issue affects Affected device model numbers are FD8365, FD8365v2, FD9165, FD9171, FD9187, FD9189, FD9365, FD9371, FD9381, FD9387, FD9389, FD9391,FE9180,FE9181, FE9191, FE9381, FE9382, FE9391, FE9582, IB9365, IB93587LPR, IB9371,IB9381, IB9387, IB9389, IB939,IP9165,IP9171, IP9172, IP9181, IP9191, IT9389, MA9321, MA9322, MS9321, MS9390, TB9330: 0100a, 0106a, 0106b, 0107a, 0107b_1, 0109a, 0112a, 0113a, 0113d, 0117b, 0119e, 0120b, 0121, 0121d, 0121d_48573_1, 0122e, 0124d_48573_1, 012501, 012502, 0125c.",
+  "title": "Legacy Vivotek Camera Firmware Command Injection in upload_map.cgi"
  },
  "CVE-2026-22769": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -87914,7 +87989,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-24T09:45:19.443889+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88232,7 +88307,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-24T09:45:19.443889+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88382,7 +88457,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-24T09:45:19.443889+00:00",
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -90272,6 +90347,21 @@
   "date_updated": "2026-04-17T14:30:43.119Z",
   "description": "The WP Statistics plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'utm_source' parameter in all versions up to, and including, 14.16.4. This is due to insufficient input sanitization and output escaping. The plugin's referral parser copies the raw utm_source value into the source_name field when a wildcard channel domain matches, and the chart renderer later inserts this value into legend markup via innerHTML without escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in admin pages that will execute whenever an administrator accesses the Referrals Overview or Social Media analytics pages.",
   "title": "WP Statistics <= 14.16.4 - Unauthenticated Stored Cross-Site Scripting via 'utm_source' Parameter"
+ },
+ "CVE-2026-52356": {
+  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-78"
+  ],
+  "date_published": "2026-10-23T00:00:00.000Z",
+  "date_updated": "2026-10-29T12:11:29.441Z",
+  "description": "An OS command injection vulnerability in the /htdocs/web/diagnostic.php endpoint of D-Link DAP1160L A1_FW101WWb04 allows attackers to execute arbitrary commands via injecting arbitrary shell metacharacters.",
+  "title": null
  },
  "CVE-2026-52714": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
