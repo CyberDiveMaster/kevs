@@ -83277,7 +83277,7 @@
   "title": "BIG-IP APM vulnerability"
  },
  "CVE-2026-145930": {
-  "checked_at": "2026-12-23T20:06:05.962521+00:00",
+  "checked_at": "2026-12-24T02:26:56.620039+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 7.8,
@@ -83287,7 +83287,7 @@
    "CWE-787"
   ],
   "date_published": "2026-12-16T15:12:16.406Z",
-  "date_updated": "2026-12-21T08:44:50.678Z",
+  "date_updated": "2026-12-24T02:06:53.648Z",
   "description": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move sg.curr, so the next copy wrote into those pages. Commit c5a595000e26 (\"net: tls, update curr on splice as well\") fixed that by making the splice path leave sg.curr at sg.end with copybreak 0. That is only correct if the clone adds a new element. sk_msg_clone() instead grows the last element when the cloned range is contiguous with it, so sg.end does not move, and the copy starts at an unused slot, wraps",
   "title": "tls: set the copy cursor before cloning plaintext"
  },
