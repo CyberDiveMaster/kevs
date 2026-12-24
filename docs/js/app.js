@@ -465,7 +465,7 @@ function presenceEmptyCheck(value) {
 const NONE_SENTINEL = "__none__";
 
 // "The row's value is one of the ticked options", with an empty value
-// standing in as NONE_SENTINEL. Same as Vulnrichment Viewer's function of
+// standing in as NONE_SENTINEL. Same as VulnRichX's function of
 // the same name, plus the Array.isArray guard cvssSeverityFilterFunc
 // below uses (a hand-edited link can carry anything here).
 function multiSelectFilterFunc(headerValue, rowValue) {
@@ -647,7 +647,7 @@ function cvssSeverityFilterFunc(headerValue, rowValue) {
 // The base metrics of the very vector the CVSS Score column's number was
 // computed from (build.py ships it as cvss_vector), split out in the
 // browser so each can be shown and filtered on its own. Same five
-// columns, hidden by default, as Vulnrichment Viewer.
+// columns, hidden by default, as VulnRichX.
 //
 // field -> its key inside the vector, which doubles as the column title.
 // What each one stands for and what its values mean is in HELP_VECTOR,
@@ -661,14 +661,14 @@ const VECTOR_COLUMNS = { cvss_av: "AV", cvss_ac: "AC", cvss_at: "AT", cvss_pr: "
 // Every select ends with "(No value)": 27% of this table's rows have no
 // CVSS vector at all (1,700 of 6,301 on 2026-12-09), and AT is missing
 // from every v3.x one, so ticking "N" alone would drop those rows without
-// a trace. It is the same option Vulnrichment Viewer shows as "(No
+// a trace. It is the same option VulnRichX shows as "(No
 // assessment)" at the top of each of these selects. There,
 // multiSelectHeaderFilter adds that entry to every select by itself;
 // this file's version of the function adds nothing, so the entry is
 // spelled out here -- worded and placed like "(No score)" on the CVSS
 // Score column next door.
 //
-// One thing does differ from Vulnrichment Viewer's selects: AC also
+// One thing does differ from VulnRichX's selects: AC also
 // offers "M". It only exists in v2.0, and the one row whose best vector
 // is v2.0 (CVE-2014-0751, AV:N/AC:M/Au:N/...) has it; a value a cell can
 // show should be one its filter can pick. That row's PR and UI stay
@@ -954,7 +954,7 @@ function daysToActiveSorter(a, b, aRow, bRow, column, dir) {
 // line in the tooltip.
 //
 // Between the two "shared column help" marks is the wording for the
-// columns Vulnrichment Viewer has too. That page carries the same lines,
+// columns VulnRichX has too. That page carries the same lines,
 // character for character: change them here, change them there.
 // >>> shared column help
 const HELP_CVE_ID = "The CVE identifier. Links to the CVE record on cve.org.";
@@ -1000,7 +1000,7 @@ const HELP_PRODUCT = "The affected product. Long values are cut short: rest the 
 // <<< shared column help
 
 // The two columns worked out on this page. Their cells show the same text
-// on hover (see the columns below). Vulnrichment Viewer has a Days column
+// on hover (see the columns below). VulnRichX has a Days column
 // too, but it counts to a different date (its Active Since), so the
 // wording there differs in exactly that.
 const HELP_FIRST_LISTED = "Earliest date this CVE was added to any catalog still included in the table -- "
@@ -1376,7 +1376,7 @@ function updateURLFromState() {
 // ahead of time) so sharing also carries along whatever filtered/sorted
 // view is currently active via ?s=, same link a user would get from the
 // address bar itself.
-const SHARE_TEXT = "KEV Cross-Catalog Viewer -- compare CISA, ENISA, CIRCL, Shadowserver, and VulnCheck.";
+const SHARE_TEXT = "CrossKEV -- compare the KEV catalogs of CISA, ENISA, CIRCL, Shadowserver, and VulnCheck.";
 
 function setupShareLink(id, buildUrl) {
   const el = document.getElementById(id);
@@ -1408,7 +1408,7 @@ setupShareLink("share-facebook", (url) =>
 
 // No row cap: this dataset is the union of the catalogs, about 6,500
 // rows in all (2026-12), so even a fully unfiltered export is a small,
-// fast CSV. (Vulnrichment Viewer, about 240,000 rows, had a 5,000-row cap
+// fast CSV. (VulnRichX, about 240,000 rows, had a 5,000-row cap
 // until 2026-12-16. It has none now either; its button says "Exporting…"
 // while the file is built, which there takes seconds.)
 const exportStatus = document.getElementById("export-status");
@@ -1435,7 +1435,7 @@ document.getElementById("export-csv").addEventListener("click", () => {
 // list goes only to the people the link is given to. (As first published,
 // on 2026-12-22, the list was kept out of the link.)
 //
-// Vulnrichment Viewer and KEV Cross-Catalog Viewer carry the same code
+// VulnRichX and CrossKEV carry the same code
 // between the two "shared CVE list" marks, character for character,
 // except for what sits between the "this page" marks: change the rest
 // here, change it there.
@@ -1475,7 +1475,7 @@ const cveListLinkAvailable = Boolean(cveListAvailable && cveListWhereEl);
 
 // >>> this page
 // The order the table is put in when a list is applied. null: left as it
-// is. (Vulnrichment Viewer sorts by BOD 26-04 deadline; this page has no
+// is. (VulnRichX sorts by BOD 26-04 deadline; this page has no
 // such column.)
 const CVE_LIST_SORT = null;
 
@@ -1627,7 +1627,7 @@ let cveListLinkDamaged = false; // the link the page was opened with has a list 
 
 // Every CVE ID in the table's data. Read from the rows the page loaded,
 // not from table.getData(): that one hands out a copy of every row, which
-// on Vulnrichment Viewer's 240,000 rows took 4 seconds, where this takes
+// on VulnRichX's 240,000 rows took 4 seconds, where this takes
 // about 0.1 (measured 2026-12-22). Those 4 seconds used to pass between
 // the first press of "Paste CVE list" and the dialog.
 function cveListKnown() {

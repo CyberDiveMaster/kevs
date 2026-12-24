@@ -243,7 +243,7 @@ header h1 {
 /* Deliberately the loudest thing in the toolbar: in a live demo the
    point being made is usually "look how the count moves as I filter",
    so it's sized to read from across a room rather than matched to the
-   muted legend beside it. Same treatment as Vulnrichment Viewer's.
+   muted legend beside it. Same treatment as VulnRichX's.
    No margin-right:auto here (unlike that page) -- #legend already takes
    the slack with flex:1, and adding both would shove the legend off
    its centre. */
@@ -323,7 +323,7 @@ header h1 {
    app.js shows the toolbar button that opens the dialog only when it
    finds --cve-list-ready on the dialog: that is how it knows this
    stylesheet is the version with these rules (see index.html).
-   Vulnrichment Viewer and KEV Cross-Catalog Viewer carry the same rules
+   VulnRichX and CrossKEV carry the same rules
    between the two "shared CVE list" marks, character for character:
    change them here, change them there. */
 
@@ -343,7 +343,7 @@ header h1 {
 
 /* Below 1200px there is no room for them in the toolbar's one line: the
    sentence in the middle of it would be squeezed onto more and more lines
-   (measured 2026-12-22: at 768px, Vulnrichment Viewer's toolbar grew from
+   (measured 2026-12-22: at 768px, VulnRichX's toolbar grew from
    68px to 306px). There they take a line of their own under it, at the
    right. For that the toolbar is allowed to wrap; what was in it before
    fits on its first line at these widths, and so stays as it was. */

@@ -1,5 +1,9 @@
 # kevs
 
+公開サイトの名前は **CrossKEV**(2026-12 に「KEV Cross-Catalog Viewer」から
+改名。リポジトリ名と URL は変えていない)。姉妹サイトの「Vulnrichment Viewer」も
+同じときに **VulnRichX** に改名した。
+
 CISA / ENISA(EUVD) / CIRCL / VulnCheck の4つのKEV(Known Exploited
 Vulnerabilities)カタログと、Shadowserverのハニーポットで攻撃の試みが観測された
 CVEの一覧を横断し、いずれか1つにでも掲載されているCVEを
@@ -21,13 +25,13 @@ Affected ifは試行中の列で、精度しだいで取りやめる可能性が
 - **AV / AC / AT / PR / UI**: CVSS Scoreの元になったベクトル(CVEレコードの
   `vectorString`)を画面側で分解した5列。順に Attack Vector / Attack
   Complexity / Attack Requirements / Privileges Required / User
-  Interaction。Vulnrichment Viewerの同名の列と同じ作りで、値はCVSSの
+  Interaction。VulnRichXの同名の列と同じ作りで、値はCVSSの
   略号のまま(N・L・H など)表示する。ATはCVSS v4.0にしか無いので、
   v3.x以前のベクトルの行では空になる。各列の絞り込みには、値が無い行を
   選ぶ「(No value)」がある(ベクトルが無い行は全体の27%あり、それが
-  黙って消えないようにする)。Vulnrichment Viewerで各選択肢の先頭に出る
+  黙って消えないようにする)。VulnRichXで各選択肢の先頭に出る
   「(No assessment)」と同じ働きで、表示名と位置は、この表のCVSS Scoreの
-  「(No score)」に合わせて末尾に置いている。Vulnrichment Viewerと違う点は、
+  「(No score)」に合わせて末尾に置いている。VulnRichXと違う点は、
   ACの選択肢にCVSS v2.0にしか無い「M」があること(v2.0のベクトルしか
   無い行が1行あり、その値を選べるようにするため。v2.0にはPR・UIが
   無いので、その行のPR・UIは空)。
@@ -42,11 +46,11 @@ Affected ifは試行中の列で、精度しだいで取りやめる可能性が
 説明(何を載せている列か)が出る。
 
 CVE ID / Date Published / CVSS Score / AV・AC・AT・PR・UI / EPSS / Vendor /
-Product は Vulnrichment Viewer にもあるカラムなので、説明文を2つのサイトで
+Product は VulnRichX にもあるカラムなので、説明文を2つのサイトで
 一字一句同じにしている。`app.js` の `// >>> shared column help` と
 `// <<< shared column help` の間がその文で、直すときは両方のリポジトリを
 同じに直す。Days は両方にあるが、数える先が違う(こちらは First Listed、
-Vulnrichment Viewer は Active Since)ので、書き出しをそろえたうえで別の文に
+VulnRichX は Active Since)ので、書き出しをそろえたうえで別の文に
 している。CVSSの各値の説明は FIRST の仕様書(v3.1 / v4.0)、EPSSは FIRST の
 公式ページの定義を、短く言い直したもの。
 
@@ -235,14 +239,14 @@ CVE番号を含む文字(スキャナーのレポート、表計算の列、メ�
   - 番号をそのまま並べた手書きのリンク( `#cves=CVE-2024-3400,CVE-2026-0708` )も
     開ける(こちらに検査の文字は無い)。
 - **表にある番号の集合は、読み込んだ行から作る**( `cveListKnown` )。
-  `table.getData()` は全行の写しを作るので使わない。Vulnrichment Viewer
+  `table.getData()` は全行の写しを作るので使わない。VulnRichX
   (約24万行)では、これが原因でボタンを押してからダイアログが開くまで
   1回目だけ約4秒かかっていた(2026-12-22 に実測して直した)。
 - **ボタンの置き場所は幅で変わる**: 1200px 以上はツールバーの1行の中、
   700〜1199px はツールバーの下の行(右寄せ)、700px 未満は出さない。
   ツールバーの真ん中の説明文は幅に合わせて縮むので、狭い幅で同じ行に
   ボタンを足すと、説明文が何行にも折り返してツールバーが高くなるため
-  (2026-12-22 の実測で、Vulnrichment Viewer の幅 768px では 68px が 306px に
+  (2026-12-22 の実測で、VulnRichX の幅 768px では 68px が 306px に
   なった)。1200px 以上と 700px 未満では、ツールバーの高さも、表の位置も、
   前からあるボタンの位置も変わらない。
 - **新旧ファイルの混在への備え**: ボタンと件数の表示は `hidden` で始まり、
@@ -254,10 +258,10 @@ CVE番号を含む文字(スキャナーのレポート、表計算の列、メ�
   ときだけ一覧をリンクに入れる(リンクの一覧も読む)。こうしておくと、
   `index.html` か `app.js` のどちらかが「リンクに入れない」版のあいだも、
   ダイアログの説明と実際の動きが食い違わない。
-- **Vulnrichment Viewer と同じ仕組み**: `style.css` と `app.js` の
+- **VulnRichX と同じ仕組み**: `style.css` と `app.js` の
   `shared CVE list` の印の間は、両方のリポジトリで一字一句同じにしている
   ( `app.js` は、その中の `this page` の印の間だけがページごと)。違いは
-  2つで、Vulnrichment Viewer は一覧を貼ると BOD 26-04 の期限の短い順に
+  2つで、VulnRichX は一覧を貼ると BOD 26-04 の期限の短い順に
   並べ替え(こちらは並びを変えない。並び順の指定が無いリンクで一覧が来た
   ときも同じ)、ダイアログの「表に無い」の説明文がそれぞれのページ向けに
   なっている。直すときは両方を直す。

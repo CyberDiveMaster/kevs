@@ -115,7 +115,7 @@ MAX_THROTTLE_WAIT_SECONDS = 120
 DEFAULT_THROTTLE_WAIT_SECONDS = 60
 
 # v4.0 > v3.1 > v3.0 > v2.0, matching the convention already used by
-# Vulnrichment Viewer (see cvss-version-hint in that project's app.js).
+# VulnRichX (see cvss-version-hint in that project's app.js).
 CVSS_KEYS_BY_VERSION = ["cvssV4_0", "cvssV3_1", "cvssV3_0", "cvssV2_0"]
 
 # Every field kept from a record. An entry missing one of these keys was

@@ -13,8 +13,12 @@
        actually types into a search box. og:title/twitter:title below
        deliberately keep the short form -- a share card wants a name,
        not a keyword list. -->
-  <title>KEV Cross-Catalog Viewer — CISA, ENISA, CIRCL, Shadowserver, VulnCheck Compared</title>
-  <meta name="description" content="A free, serverless viewer that cross-references CISA, ENISA, CIRCL, Shadowserver, and VulnCheck Known Exploited Vulnerabilities catalogs -- filter and sort by CVE, CVSS, Active Since, vendor, and product.">
+  <title>CrossKEV — CISA, ENISA, CIRCL, Shadowserver, VulnCheck KEV Catalogs Compared</title>
+  <!-- The page was called "KEV Cross-Catalog Viewer" until 2026-12. The
+       old name stays here, in the JSON-LD alternateName and in the h1's
+       tooltip, so that a search for it still leads to this page and a
+       returning visitor can tell it is the same tool. -->
+  <meta name="description" content="CrossKEV (formerly KEV Cross-Catalog Viewer) is a free, serverless viewer that cross-references CISA, ENISA, CIRCL, Shadowserver, and VulnCheck Known Exploited Vulnerabilities catalogs -- filter and sort by CVE, CVSS, Active Since, vendor, and product.">
 
   <!-- Filtering/sorting rewrites the URL with a ?s= state param (see
        app.js), so the same content is reachable at unlimited URLs -- this
@@ -27,7 +31,7 @@
        their own explicit sample text via the share links' own URL params
        (see app.js). -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="KEV Cross-Catalog Viewer">
+  <meta property="og:title" content="CrossKEV — five KEV catalogs, cross-referenced">
   <meta property="og:description" content="Compare Known Exploited Vulnerabilities coverage across CISA, ENISA, CIRCL, Shadowserver, and VulnCheck.">
   <meta property="og:url" content="https://cyberdivemaster.github.io/kevs/">
   <!-- The picture shown with a shared link. 1200x630 (the 1.91:1 Facebook
@@ -38,21 +42,22 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="KEV Cross-Catalog Viewer: a table of CVEs showing which of the CISA, ENISA, CIRCL and VulnCheck catalogs list each one, and on what date.">
+  <meta property="og:image:alt" content="CrossKEV: a table of CVEs showing which of the CISA, ENISA, CIRCL, Shadowserver and VulnCheck catalogs list each one, and on what date.">
   <!-- summary_large_image is X's card that shows the picture across the
        full width; summary, used here until the picture existed, shows only
        a small square one. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="KEV Cross-Catalog Viewer">
+  <meta name="twitter:title" content="CrossKEV — five KEV catalogs, cross-referenced">
   <meta name="twitter:description" content="Compare Known Exploited Vulnerabilities coverage across CISA, ENISA, CIRCL, Shadowserver, and VulnCheck.">
   <meta name="twitter:image" content="https://cyberdivemaster.github.io/kevs/images/og-image.png">
-  <meta name="twitter:image:alt" content="KEV Cross-Catalog Viewer: a table of CVEs showing which of the CISA, ENISA, CIRCL and VulnCheck catalogs list each one, and on what date.">
+  <meta name="twitter:image:alt" content="CrossKEV: a table of CVEs showing which of the CISA, ENISA, CIRCL, Shadowserver and VulnCheck catalogs list each one, and on what date.">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "KEV Cross-Catalog Viewer",
+    "name": "CrossKEV",
+    "alternateName": "KEV Cross-Catalog Viewer",
     "url": "https://cyberdivemaster.github.io/kevs/",
     "description": "Cross-references the CISA, ENISA (EUVD), CIRCL, Shadowserver, and VulnCheck Known Exploited Vulnerabilities catalogs, showing per-CVE which catalogs list it, which listed it first, and how many days after publication.",
     "applicationCategory": "SecurityApplication",
@@ -78,7 +83,7 @@
          link under them. Logo, icons and link were in a footer until
          2026-12-15, where nobody saw them without scrolling past the
          table and the text below it. -->
-    <h1>KEV Cross-Catalog Viewer</h1>
+    <h1 title="Formerly KEV Cross-Catalog Viewer">CrossKEV</h1>
     <a id="anteras-link" href="https://www.macnica.co.jp/go/anteras-asm-en.html" target="_blank" rel="noopener" title="Macnica ANTERAS">
       <img src="images/anteras-logo.png" alt="Macnica ANTERAS" id="anteras-logo">
       <!-- With the logo above it this reads "ANTERAS Attack Surface
@@ -172,7 +177,7 @@
          file for 10 minutes, so right after a deploy a returning visitor
          can have this page with the previous script or stylesheet, and
          the button would then open nothing, or an unstyled dialog. Same
-         arrangement as Vulnrichment Viewer's. -->
+         arrangement as VulnRichX's. -->
     <span id="cve-list-controls" hidden>
       <button id="cve-list-open" class="toolbar-btn" type="button" title="Paste a scanner report, or any text with CVE IDs in it, to see which of them are listed as exploited. Nothing leaves your browser." disabled>Paste CVE list…</button>
       <span id="cve-list-chip" hidden>
@@ -271,8 +276,14 @@
     <p>
       <strong>Paste CVE list</strong> takes any text that contains CVE IDs, such as a
       vulnerability scanner's report, and limits the table to those of them that a catalog lists
-      as exploited. The list stays in your browser: it is not sent anywhere, and it is not part
-      of the link in the address bar.
+      as exploited. The list is not sent anywhere. It becomes part of the link in the address
+      bar, which the Share buttons also use: whoever gets the link sees the list.
+    </p>
+    <!-- The old name, in text a visitor and a crawler can both read: someone
+         searching for it should still land here. -->
+    <p>
+      CrossKEV was called <strong>KEV Cross-Catalog Viewer</strong> until December 2026. Its
+      address has not changed, so existing links and bookmarks keep working.
     </p>
   </section>
 
