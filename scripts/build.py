@@ -1,4 +1,5 @@
-"""Orchestrator: fetch all 4 KEV catalogs, take their union, look up
+"""Orchestrator: fetch the 4 KEV catalogs and Shadowserver's list of
+vulnerabilities seen attacked, take their union, look up
 Date Published / CVSS for every CVE from the official CVE Program record,
 name its Vendor / Product from VulnCheck KEV (the CVE Program record only
 where VulnCheck has none), and export docs/data/kevs.json + meta.json for
@@ -12,7 +13,8 @@ what happened until 2026-12-10, when a failed fetch aborted the whole
 build. EPSS is treated the same way (see epss_scores). meta.json says
 which sources were carried over and since when, and the viewer shows it.
 The build still aborts when there is nothing to carry over, or when no
-catalog at all could be fetched.
+catalog at all could be fetched. The one exception is a catalog that has
+never been fetched (one just added): the build goes on without it.
 """
 import datetime
 import hashlib
@@ -28,6 +30,7 @@ import fetch_cisa
 import fetch_circl
 import fetch_enisa
 import fetch_epss
+import fetch_shadowserver
 import fetch_vulncheck
 from fetch_cve_metadata import ensure_metadata
 
@@ -82,6 +85,10 @@ CATALOGS = (
     ("cisa", "CISA KEV", fetch_cisa),
     ("enisa", "ENISA EUVD", fetch_enisa),
     ("circl", "CIRCL KEV", fetch_circl),
+    # Not a curated list like the other four: what Shadowserver's honeypots
+    # have seen attacked (see fetch_shadowserver.py). Added 2026-12, and
+    # placed where its column is in the viewer.
+    ("shadowserver", "Shadowserver", fetch_shadowserver),
     ("vulncheck", "VulnCheck KEV", fetch_vulncheck),
 )
 
@@ -97,6 +104,9 @@ def previous_catalog(key, previous_rows):
     if key == "circl":
         return {c: {"date_added": r["circl_added"], "entry_uuid": r.get("circl_entry_uuid")}
                 for c, r in previous_rows.items() if r.get("circl_added")}
+    if key == "shadowserver":
+        return {c: {"date_added": r["shadowserver_added"], "last_seen": r.get("shadowserver_last_seen")}
+                for c, r in previous_rows.items() if r.get("shadowserver_added")}
     # VulnCheck. A row's vendor / product are VulnCheck's wherever it had
     # them (see main), so handing them back as VulnCheck's keeps them.
     return {c: {"date_added": r["vulncheck_added"], "vendor": r.get("vendor"), "product": r.get("product")}
@@ -114,6 +124,13 @@ def _error_text(exc):
     return re.sub(r"\?[^\s'\")]*", "?...", one_line)[:600]
 
 
+def _never_fetched(key, previous_meta):
+    """True for a catalog the published data has never had: no build has
+    recorded fetching it, and the previous one counted no entry of it."""
+    return (key not in (previous_meta.get("fetched_at") or {})
+            and not (previous_meta.get("source_counts") or {}).get(key))
+
+
 def fetch_catalogs(previous_rows, previous_meta, now):
     """Returns ({key: entries}, {key: when it was last fetched}, [keys
     carried over from the previous build]).
@@ -129,18 +146,37 @@ def fetch_catalogs(previous_rows, previous_meta, now):
     readable by anyone, signed in or not. The error's wording goes to the
     log instead (see _error_text)."""
     fetched_at = dict(previous_meta.get("fetched_at") or {})
-    catalogs, carried_over = {}, []
+    catalogs, carried_over, failed = {}, [], 0
     for key, label, module in CATALOGS:
         print(f"Fetching {label}...")
         try:
-            entries = module.fetch()
+            if getattr(module, "REMEMBERS", False):
+                # A source that only shows a moving window (Shadowserver:
+                # the last 90 days) is handed what the previous build had,
+                # and returns it with today's list merged in.
+                entries = module.fetch(previous_catalog(key, previous_rows))
+            else:
+                entries = module.fetch()
             if not entries:
                 raise RuntimeError("the catalog came back empty")
             fetched_at[key] = now.isoformat()
         except Exception as exc:  # noqa: BLE001 -- whatever went wrong, the answer is the same
+            failed += 1
             entries = previous_catalog(key, previous_rows)
-            if not entries:
+            if not entries and not (previous_rows and _never_fetched(key, previous_meta)):
                 raise  # nothing to fall back on: better no build than one without this catalog
+            if not entries:
+                # A catalog added to CATALOGS since the previous build,
+                # which no build has managed to fetch yet. There is nothing
+                # of it to lose, so the build goes on without it (its
+                # column stays empty) and the next run tries again: one
+                # source being unreachable must not stop the others from
+                # updating, on its first day either.
+                print(f"  failed: {type(exc).__name__}: {_error_text(exc)}")
+                print(f"::warning::{label} could not be fetched ({type(exc).__name__}) "
+                      "and has never been fetched before; building without it")
+                catalogs[key] = {}
+                continue
             carried_over.append(key)
             # A build from before this existed did not record it; its own
             # time is when all four were last fetched.
@@ -150,7 +186,7 @@ def fetch_catalogs(previous_rows, previous_meta, now):
                   f"keeping its {len(entries)} entries as of {fetched_at[key]}")
         print(f"  {len(entries)} CVEs")
         catalogs[key] = entries
-    if len(carried_over) == len(CATALOGS):
+    if failed == len(CATALOGS):
         raise SystemExit("No catalog could be fetched; leaving the published data as it is.")
     return catalogs, fetched_at, carried_over
 
@@ -231,9 +267,12 @@ def main():
     previous_rows, previous_meta = load_previous_build()
 
     catalogs, fetched_at, carried_over = fetch_catalogs(previous_rows, previous_meta, generated_at)
-    cisa, enisa, circl, vulncheck = (catalogs[key] for key, _label, _module in CATALOGS)
+    cisa, enisa, circl, shadowserver, vulncheck = (catalogs[key] for key, _label, _module in CATALOGS)
+    # The day Shadowserver's list is for. A build that could not fetch the
+    # list keeps the day of the one it is showing.
+    shadowserver_observed_on = fetch_shadowserver.observed_on or previous_meta.get("shadowserver_observed_on")
 
-    all_cve_ids = sorted(set(cisa) | set(enisa) | set(circl) | set(vulncheck))
+    all_cve_ids = sorted(set(cisa) | set(enisa) | set(circl) | set(vulncheck) | set(shadowserver))
     print(f"Union: {len(all_cve_ids)} unique CVEs")
 
     # Vendor / Product come from VulnCheck wherever it has both; the CVE
@@ -257,10 +296,15 @@ def main():
         enisa_entry = enisa.get(cve_id)
         circl_entry = circl.get(cve_id)
         vulncheck_entry = vulncheck.get(cve_id) or {}
+        shadowserver_entry = shadowserver.get(cve_id) or {}
         catalog_dates = {
             "cisa_added": cisa.get(cve_id),
             "enisa_added": enisa_entry["date_added"] if enisa_entry else None,
             "circl_added": circl_entry["date_added"] if circl_entry else None,
+            # Not a listing date like the other four: the first day
+            # Shadowserver's honeypots saw the CVE attacked (see
+            # fetch_shadowserver.py).
+            "shadowserver_added": shadowserver_entry.get("date_added"),
             "vulncheck_added": vulncheck_entry.get("date_added"),
         }
         present_dates = [d for d in catalog_dates.values() if d]
@@ -268,7 +312,7 @@ def main():
 
         meta = metadata.get(cve_id, {})
         date_published = meta.get("date_published")
-        # Static baseline (all 4 catalogs included) for CSV export -- the
+        # Static baseline (every catalog included) for CSV export -- the
         # viewer recomputes this live from whichever catalogs are still
         # included when one is excluded via its header x button, same as
         # active_since itself. Can be negative: a catalog sometimes lists
@@ -317,6 +361,10 @@ def main():
             "enisa_id": enisa_entry["enisa_id"] if enisa_entry else None,
             # Both only exist to build per-entry deep links in the viewer.
             "circl_entry_uuid": circl_entry["entry_uuid"] if circl_entry else None,
+            # The latest day Shadowserver saw it attacked. How recent that
+            # is, is counted from meta.shadowserver_observed_on (the day
+            # the list is for), not from today.
+            "shadowserver_last_seen": shadowserver_entry.get("last_seen"),
             **catalog_dates,
         })
 
@@ -340,9 +388,13 @@ def main():
             "cisa": len(cisa),
             "enisa": len(enisa),
             "circl": len(circl),
+            "shadowserver": len(shadowserver),
             "vulncheck": len(vulncheck),
         },
-        # When each source (the four catalogs, and "epss") was last
+        # The day Shadowserver's list is for: the latest day a row's
+        # shadowserver_last_seen could be.
+        "shadowserver_observed_on": shadowserver_observed_on,
+        # When each source (the catalogs, and "epss") was last
         # actually fetched, and the ones this build could not fetch and
         # shows as they were then (normally none). The viewer says so
         # under "last updated".
