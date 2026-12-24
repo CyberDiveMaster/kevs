@@ -1,7 +1,8 @@
 # kevs
 
 CISA / ENISA(EUVD) / CIRCL / VulnCheck の4つのKEV(Known Exploited
-Vulnerabilities)カタログを横断し、いずれか1つにでも掲載されているCVEを
+Vulnerabilities)カタログと、Shadowserverのハニーポットで攻撃の試みが観測された
+CVEの一覧を横断し、いずれか1つにでも掲載されているCVEを
 一覧で確認できる軽量ビューワー。サーバ不要(GitHub Actions + GitHub Pages +
 クライアントサイドJSのみ)。
 
@@ -350,7 +351,55 @@ Feedbackの行の id を変えて公開した直後、この組み合わせで�
 | CISA | 公開JSON( `known_exploited_vulnerabilities.json` )を1回取得 | 不要 |
 | ENISA (EUVD) | `/api/kev/dump` を1回取得(全件ダンプ) | 不要 |
 | CIRCL | `vulnerability.circl.lu/api/kev/` をページング取得 | 不要 |
+| Shadowserver | ダッシュボードの表( `dashboard.shadowserver.org/statistics/honeypot/vulnerability/monitoring/?embed=true&category=monitoring&statistic=unique_ips` )を1回取得。初めて観測された日は、CIRCLが持つ写し( `vulnerability.circl.lu/api/kev/` のShadowserver分)から補う。ダッシュボードに届かないときは、一覧そのものも写しから作る | 不要 |
 | VulnCheck | `/v3/backup/vulncheck-kev` で全件バックアップzipのURLを取得しダウンロード | APIキー(Bearer) |
+
+**Shadowserverについて(2026-12に追加):** ほかの4つと違い、人が選んで
+載せるカタログではない。Shadowserver Foundationのハニーポットが、攻撃の
+試みを観測したCVEの一覧で、「実際に試されている」ことは示すが、攻撃が
+成功したことまでは示さない。実装は `scripts/fetch_shadowserver.py` 。
+- **どこから取るか**: 掲載の有無は、一次情報であるShadowserverの
+  ダッシュボードで決める。ページのHTMLにはCVEが無く、ページ自身が
+  `embed=true` を付けて表を取り寄せている。同じ要求を出すと、表のHTMLを
+  `content` に入れたJSONが返る(直近90日に観測された全件。`limit` を
+  付けないこと。ページのフォームの既定は100件)。鍵は不要。Shadowserverの
+  公式APIにも同じデータの取得口( `honeypot/exploited-vulnerabilities` )が
+  あるが、利用はハニーポット協力者に限られている。
+- **ダッシュボードを先に試す理由**: CIRCLはこの一覧を写して日付つきで公開
+  しているが、ダッシュボードより遅れる。2026-12-23の実測では、CIRCLの
+  いちばん新しい項目は、観測日の翌々日01:00(UTC)に記録されていた
+  (12-21の観測が12-23 01:00)。同じ日の12:36(UTC)には、ダッシュボードは
+  すでに12-22の分を出していた。ダッシュボードの1,378件のうち11件は
+  CIRCLに無かった(2件は最新日に初めて観測、9件は12-06に観測)。
+- **ダッシュボードに届かないとき**: 一覧をCIRCLの写しから作る(上のとおり
+  約1日遅れる)。これは例外ではなく、自動更新を動かしているGitHubの
+  実行環境では、追加した直後からこうなっている。2026-12-24 01:02(UTC)の
+  実行では、ダッシュボードへの接続が3回とも時間切れになった(同じ要求は、
+  数分後に別のネットワークからは10秒で返った)。ダッシュボードは毎回
+  先に短く試す(つなぐまで15秒、2回まで)ので、届く環境や、届くように
+  なったときは、自動でダッシュボードの一覧が使われる。どちらで作ったかは
+  `meta.json` の `shadowserver_via` ( `dashboard` / `mirror` )に入る。
+- **日付**: 列に出すのは「初めて観測された日」。ダッシュボードの表には
+  これが無いので、CIRCLの写しが持つShadowserverの値( `first_seen_at` )を
+  使う。写しにまだ無いCVEは、ダッシュボードの行が持つ「最後に観測された
+  日」(Detailsのリンクの `timestamp` )で代わりにし、写しが追いついたら
+  早いほうに直る。日付は早いほうにしか動かない。いちばん古い日付は
+  2023-10-13と14に集まっている(383件)。この記録が始まった日とみられ、
+  それ以前から攻撃されていた脆弱性では「数え始めた日」になる。
+- **一度載ったら残す**: ダッシュボードの表は直近90日ぶんで、90日
+  観測されないと表から消える。観測された事実は消えないので、前回の
+  ビルドに載っていたCVEは残す( `shadowserver_last_seen` に最後に観測
+  された日を持つ)。2026-12-23時点で1,546件(ダッシュボード1,378件 +
+  CIRCLの写しだけにある168件)。すべてVulnCheckにも載っていて、表の
+  行は増えなかった。
+- **First Listedへの影響**: ほかのカタログと同じく、いちばん早い日付の
+  計算に入る。2026-12-23のデータで試したビルドでは、304行のFirst Listedが
+  早まった(うち299行は2023年の日付)。列の × で外せば、残りのカタログ
+  だけの日付に戻る。
+- **✓ のリンク先**: Shadowserverのダッシュボードには CVE ごとのページが
+  無いので、そのCVEに絞った時系列の図を開く(1年以内に観測されたCVE)。
+  それより前に最後に観測されたCVE(2026-12-23時点で122件)は図の範囲に
+  入らないので、CIRCLのそのCVEのページを開く。
 
 **Previdian(旧KEVIntel)は2026-11-25に対象から外した:** 当初は5つ目の
 カタログとして掲載していたが、Previdianが2026-11-19に規約を改定して
@@ -375,12 +424,13 @@ Feedbackの行の id を変えて公開した直後、この組み合わせで�
   であるエントリのみ対象(サーバー側の `vulnerability_lookup_origin`
   フィルタで絞り込み)。`cisa-kev` / `kevintel` / `shadowserver` /
   `enisa-cnw-kev` からのミラーは対象外(これらだけでCIRCLの生データの
-  大半を占める。特にShadowserverは今回の4カタログに含まれない別ソース)。
+  大半を占める。Shadowserverは別の列として、Shadowserverのダッシュボード
+  から直接取得している)。
   → 30件(2026-12-10時点)。
 
 ### Date Published / CVSS Score(とベクトル) / Vendor / Product の補完
 
-上記4カタログのどれかに挙がった時点で、CVE Program公式のCVE List
+上記のカタログのどれかに挙がった時点で、CVE Program公式のCVE List
 (GitHubの `CVEProject/cvelistV5` )から、そのCVEのレコード(1 CVEにつき
 JSONファイル1つ)を `raw.githubusercontent.com` 経由で読んで補完する。
 認証は不要。読んだ内容は `data/cve_metadata_cache.json` にキャッシュし、
@@ -542,11 +592,11 @@ EPSS全体を取得できなかった扱いにして、次の実行でやり直�
 ## 仕組み
 
 1. **`.github/workflows/kev-sync.yml`**(3時間おき、GitHub Actionsが自動実行)
-   `scripts/build.py` が4カタログすべてを取得 → 全体の和集合を取り、
+   `scripts/build.py` が4カタログとShadowserverの一覧を取得 → 全体の和集合を取り、
    未キャッシュのCVEと、レコードが更新されたCVEをcvelistV5から読んで
    補完 → 試行中の2列(Attack type / Affected if)を規則で付ける →
    各CVEについて
-   4カタログ中もっとも早い掲載日を `active_since` として算出 →
+   その中でもっとも早い掲載日を `active_since` として算出 →
    `docs/data/kevs.json` / `meta.json` を書き出し → 差分があればコミット
    (これがそのままGitHub Pagesの更新になる)。
    取得できないカタログがあっても、ビルドは止めない。そのカタログだけ
@@ -562,9 +612,12 @@ EPSS全体を取得できなかった扱いにして、次の実行でやり直�
    入りうるURLの `?` 以降を落とす)。空の答えが返ったときも取得の失敗として
    扱う。EPSSも同じ扱いで、取得できなければ手元のスコアを使い、次の実行で
    また取りに行く。
-   ビルドを止めるのは、4カタログが1つも取得できないときと、取得できな
+   ビルドを止めるのは、取得元が1つも取得できないときと、取得できな
    かったカタログの値が前回のデータに無いとき(初回など)だけで、どちらも
-   既存の公開データは上書きしない。
+   既存の公開データは上書きしない。例外は、足したばかりでまだ一度も
+   取得できていない取得元(Shadowserverを足した直後など)で、そのときは
+   その列を空のまま進め、次の実行でまた取りに行く(ほかの取得元の更新を
+   巻き添えにしない)。
    2026-12-10までは、1つでも取得に失敗するとビルド全体を中断していた。
    同日、CIRCL( `vulnerability.circl.lu` )に接続できず、CISAとENISAは
    取得できていたのに全体の更新が止まったため、いまの作りに変えた。
@@ -593,6 +646,9 @@ EPSS全体を取得できなかった扱いにして、次の実行でやり直�
 - CISA / ENISA / CIRCL は匿名で閲覧できる公開ページへのリンク
   (ENISAは `/vulnerability/{EUVD-ID}` 形式。実URLでHTTP 200を確認済みだが
   中身はReact SPAのためブラウザでの最終確認はしていない)。
+- Shadowserver は、そのCVEに絞った時系列の図(ダッシュボード)へのリンク。
+  日付は「初めて観測された日」で、✓ にマウスを合わせると「最後に観測された
+  日」も出る(上の「Shadowserverについて」を参照)。
 - VulnCheck のリンク先(`console.vulncheck.com`)は無料アカウントでの
   ログインが必要。匿名の第三者はクリックしても中身を見られない点に注意
   (VulnCheck側にログイン不要の個別CVEページが存在しないための制約)。

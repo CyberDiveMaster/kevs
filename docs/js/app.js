@@ -158,9 +158,60 @@ const CATALOG_URL_BUILDERS = {
   circl_added: (row) => row.circl_entry_uuid
     ? `https://vulnerability.circl.lu/known-exploited-vulnerabilities-catalog/${encodeURIComponent(row.circl_entry_uuid)}`
     : `https://vulnerability.circl.lu/vuln/${encodeURIComponent(row.cve_id)}`,
+  // Shadowserver's Dashboard has no page per CVE. This is its time-series
+  // chart narrowed to the one vulnerability: the attacking IP addresses
+  // its honeypots counted per day, by country. The address is the one the
+  // page itself gives as its canonical link for that choice (read
+  // 2026-12-23). A CVE last seen within the 90 days of Shadowserver's
+  // list gets those 90 days; an older one gets a year, the longest range
+  // the page offers. One last seen longer ago than that is in none of the
+  // chart's ranges (122 of 1,546 on 2026-12-23), so its checkmark opens
+  // CIRCL's page for the CVE instead: CIRCL keeps a copy of Shadowserver's
+  // record, and it is where this column's date for such a CVE comes from.
+  shadowserver_added: (row) => {
+    const days = shadowserverDaysSinceSeen(row);
+    if (days !== Infinity && days > 365) return `https://vulnerability.circl.lu/vuln/${encodeURIComponent(row.cve_id)}`;
+    return "https://dashboard.shadowserver.org/statistics/honeypot/vulnerability/time-series/"
+      + `?date_range=${days < 90 ? 90 : 365}`
+      + `&vulnerability=${encodeURIComponent(String(row.cve_id).toLowerCase())}`
+      + "&dataset=unique_ips&limit=100&group_by=geo&style=stacked";
+  },
   // Requires a (free) VulnCheck account to actually view -- there is no
   // public, unauthenticated per-CVE page for the VulnCheck community KEV.
   vulncheck_added: (row) => `https://console.vulncheck.com/cve/${encodeURIComponent(row.cve_id)}`,
+};
+
+// --- Shadowserver: how recently a CVE was seen attacked ---
+// The day Shadowserver's list is for (meta.json's shadowserver_observed_on,
+// set when meta.json arrives). "How long ago" is counted from it, not from
+// today: it is the latest day anything could have been seen.
+let shadowserverObservedOn = null;
+
+// Whole days from a row's last sighting to the day of the list; Infinity
+// when either is unknown.
+function shadowserverDaysSinceSeen(row) {
+  if (!row.shadowserver_last_seen || !shadowserverObservedOn) return Infinity;
+  const days = Math.round((new Date(shadowserverObservedOn) - new Date(row.shadowserver_last_seen)) / 86400000);
+  return Number.isFinite(days) ? Math.max(days, 0) : Infinity;
+}
+
+// What the two dates of a Shadowserver cell are, for its hover text.
+function shadowserverCellNote(row) {
+  const lines = [`First attack attempt seen by Shadowserver's honeypots: ${String(row.shadowserver_added).slice(0, 10)}`];
+  if (row.shadowserver_last_seen) {
+    const days = shadowserverDaysSinceSeen(row);
+    const ago = days === Infinity ? ""
+      : days === 0 ? ` (the latest day of Shadowserver's data)`
+        : ` (${days} day${days === 1 ? "" : "s"} before the latest day of Shadowserver's data, ${shadowserverObservedOn})`;
+    lines.push(`Latest: ${String(row.shadowserver_last_seen).slice(0, 10)}${ago}`);
+  }
+  return lines.join("\n");
+}
+
+// field -> what to add to a cell's hover text, for a catalog whose date
+// needs saying what it is.
+const CATALOG_CELL_NOTES = {
+  shadowserver_added: shadowserverCellNote,
 };
 
 function catalogFormatter(field) {
@@ -181,7 +232,9 @@ function catalogFormatter(field) {
     // left. No new color introduced (stays greyscale, unlike the
     // earlier amber-fill version) so it can't clash with anything else.
     const isEarliest = !excludedCatalogs.has(field) && v === computeActiveSince(row);
-    const titleText = isEarliest ? "Earliest listing among included catalogs" : "View on this catalog";
+    const cellNote = CATALOG_CELL_NOTES[field];
+    const titleText = (isEarliest ? "Earliest listing among included catalogs" : "View on this catalog")
+      + (cellNote ? `\n${cellNote(row)}` : "");
     const url = urlBuilder(row);
     // v is already the catalog's own "date added" (YYYY-MM-DD) -- shown
     // as a small hint next to the checkmark, same style as the CVSS
@@ -198,6 +251,7 @@ function catalogFormatter(field) {
 const CATALOG_FIELDS = Object.keys(CATALOG_URL_BUILDERS);
 const CATALOG_LABELS = {
   cisa_added: "CISA", enisa_added: "ENISA", circl_added: "CIRCL",
+  shadowserver_added: "Shadowserver",
   vulncheck_added: "VulnCheck",
 };
 
@@ -208,7 +262,16 @@ const CATALOG_HOME_URLS = {
   cisa_added: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   enisa_added: "https://euvd.enisa.europa.eu/",
   circl_added: "https://vulnerability.circl.lu/known-exploited-vulnerabilities-catalog/",
+  // The whole list, not its top 100: the page's form starts at "Limit 100"
+  // unless the address names the category and statistic.
+  shadowserver_added: "https://dashboard.shadowserver.org/statistics/honeypot/vulnerability/monitoring/?category=monitoring&statistic=unique_ips",
   vulncheck_added: "https://console.vulncheck.com/browse/kev",
+};
+
+// What the link on a column's name opens, where "<name>'s KEV catalog"
+// would be the wrong word for it.
+const CATALOG_HOME_TITLES = {
+  shadowserver_added: "Open Shadowserver's list of exploited vulnerabilities",
 };
 
 // Explains what "Yes" in this column actually scopes to -- shown on the
@@ -217,6 +280,7 @@ const CATALOG_HOME_URLS = {
 const CATALOG_SCOPE_NOTES = {
   enisa_added: "Column shows ENISA's own EU-specific findings only -- excludes CVEs ENISA's EUVD simply mirrors from CISA KEV.",
   circl_added: "Column shows CIRCL's own original curation only -- excludes CVEs CIRCL mirrors from other sources such as CISA, ENISA, or Shadowserver. Date is the entry's \"Asserted At\" (the GCVE BCP-07 field that mirrors \"date added\" in other KEV lists), falling back to \"First Seen At\" on the few entries that omit it.",
+  shadowserver_added: "Not a curated catalog: the CVEs that Shadowserver's honeypot sensors have seen attack attempts for. It shows that a flaw is being tried in the wild, not that an attack succeeded. Date is the first day an attempt was seen (the record starts in October 2023). Rest the mouse on a checkmark for the latest day.",
   vulncheck_added: "Requires a free VulnCheck account to view.",
 };
 
@@ -224,7 +288,7 @@ const CATALOG_SCOPE_NOTES = {
 // catalog column's header. Excluding a catalog hides its column AND
 // drops any row that ONLY qualified for the table through that catalog
 // (i.e. isn't Yes in any of the still-active catalogs), since the whole
-// table is built as "listed in at least one of these 4". Excluded
+// table is built as "listed in at least one of these". Excluded
 // catalogs stay recoverable via a chip in the toolbar rather than being
 // gone for good -- there's no other way back once a column is hidden.
 const excludedCatalogs = new Set();
@@ -307,7 +371,8 @@ function catalogTitleFormatter(field) {
     text.target = "_blank";
     text.rel = "noopener";
     text.textContent = label;
-    text.title = scopeNote ? `Open ${label}'s KEV catalog. ${scopeNote}` : `Open ${label}'s KEV catalog`;
+    const openText = CATALOG_HOME_TITLES[field] || `Open ${label}'s KEV catalog`;
+    text.title = scopeNote ? `${openText}. ${scopeNote}` : openText;
     // Stops the click from also reaching Tabulator's own header-click
     // (sort) listener -- the link still navigates normally, this only
     // blocks the click from bubbling up to that ancestor listener.
@@ -329,6 +394,59 @@ function catalogTitleFormatter(field) {
     wrapper.appendChild(closeBtn);
     return wrapper;
   };
+}
+
+// --- A catalog column whose name is too long for its header ---
+// Every catalog column has the same width. "Shadowserver", its x button
+// and the sort arrow need a little more than that, and how much more
+// depends on the visitor's font (the page uses the system's own). Left
+// alone, the x slides under the arrow and the name ends in "...".
+//
+// So a name that does not fit is tightened until it does, in this order:
+// the gaps around the x, then the space between the letters (to -0.6px at
+// most), then the size of the letters (to 12px at least). A name that
+// fits is not touched, so the other four headers stay exactly as they
+// were. Everything is set on the elements themselves: nothing here
+// depends on a style sheet, which a browser may still hold an older copy
+// of right after an update.
+const CATALOG_HEADER_GAP = 3; // px to keep between the x and the sort arrow
+
+function fitCatalogHeaders() {
+  for (const field of CATALOG_FIELDS) {
+    const column = table.getColumn(field);
+    if (!column || !column.isVisible()) continue; // a hidden header has no size to measure
+    const el = column.getElement();
+    const title = el.querySelector(".tabulator-col-title");
+    const wrap = el.querySelector(".catalog-header-title");
+    const arrow = el.querySelector(".tabulator-arrow");
+    if (!title || !wrap || !arrow) continue;
+    const name = wrap.querySelector("a");
+    const closeBtn = wrap.querySelector(".catalog-hide-btn");
+    // Start from the style sheet's own look every time (the column may
+    // have been made wider since the last call).
+    for (const [node, props] of [[title, ["paddingRight"]], [wrap, ["gap"]], [closeBtn, ["padding"]], [name, ["letterSpacing", "fontSize"]]]) {
+      for (const prop of props) node.style[prop] = "";
+    }
+    // How far the x reaches past where it has to stop (positive = too far).
+    const over = () => wrap.getBoundingClientRect().right + CATALOG_HEADER_GAP - arrow.getBoundingClientRect().left;
+    if (over() <= 0) continue;
+
+    // The title box keeps 25px clear on the right for the arrow, more
+    // than the arrow takes; text reaching into that makes the box end it
+    // with "...". Let the box run up to the arrow itself.
+    title.style.paddingRight = `${Math.max(title.getBoundingClientRect().right - arrow.getBoundingClientRect().left, 0).toFixed(1)}px`;
+    wrap.style.gap = "0.2rem";
+    closeBtn.style.padding = "0 0.05rem";
+    if (over() <= 0) continue;
+
+    const letters = Math.max(name.textContent.length - 1, 1);
+    name.style.letterSpacing = `${-Math.min(over() / letters, 0.6).toFixed(2)}px`;
+    if (over() <= 0.3) continue;
+
+    const width = name.getBoundingClientRect().width;
+    const size = parseFloat(getComputedStyle(name).fontSize);
+    name.style.fontSize = `${Math.max(size * (width - over()) / width, 12).toFixed(1)}px`;
+  }
 }
 
 function presenceFilterFunc(headerValue, rowValue) {
@@ -765,7 +883,7 @@ function dateRangeEmptyCheck(value) {
 
 // --- Active Since, recomputed live from whichever catalogs are still
 // active --- the stored active_since field is only the INITIAL value (min
-// date-added across all 4 catalogs at build time); once a catalog is
+// date-added across all the catalogs at build time); once a catalog is
 // excluded via its header x button, this recomputes the min across the
 // remaining ones instead, so the column stays consistent with what's
 // still driving each row's presence in the table.
@@ -890,7 +1008,7 @@ const HELP_FIRST_LISTED = "Earliest date this CVE was added to any catalog still
 const HELP_DAYS = "Days from Date Published to First Listed -- how quickly this CVE was flagged as exploited after "
   + "being published. Negative means a catalog listed it before cve.org's own publish date.";
 
-// field -> hover text of the column's name. The four catalog columns are
+// field -> hover text of the column's name. The catalog columns are
 // not in here: their names are links with a hover text of their own (see
 // catalogTitleFormatter).
 const COLUMN_HELP = {
@@ -920,11 +1038,12 @@ const URL_STATE_PARAM = "s";
 // the link was made; without this, opening an older link would turn every
 // column added since then ON, because it isn't on that list. Links from
 // before `v` existed count as version 1.
-const URL_STATE_VERSION = 3;
+const URL_STATE_VERSION = 4;
 // field -> the first version whose links know the column. Unlisted = 1.
 const COLUMN_ADDED_IN_VERSION = {
   ...Object.fromEntries(Object.keys(VECTOR_COLUMNS).map((field) => [field, 2])),
   attack_type: 3, affected_if: 3, // trial columns
+  shadowserver_added: 4,
 };
 
 function parseStateFromURL() {
@@ -1016,6 +1135,16 @@ const columns = [
     headerFilterFunc: presenceFilterFunc, headerFilterEmptyCheck: presenceEmptyCheck,
     formatter: catalogFormatter("circl_added"),
   },
+  // The same width as the other catalog columns. Its name, the x button
+  // and the sort arrow do not quite fit in that: fitCatalogHeaders()
+  // tightens the name until they do.
+  {
+    title: "Shadowserver", field: "shadowserver_added", width: 125, hozAlign: "center", sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
+    titleFormatter: catalogTitleFormatter("shadowserver_added"),
+    headerFilter: multiSelectHeaderFilter({ yes: "Yes", no: "No" }, restoredFilters.shadowserver_added),
+    headerFilterFunc: presenceFilterFunc, headerFilterEmptyCheck: presenceEmptyCheck,
+    formatter: catalogFormatter("shadowserver_added"),
+  },
   {
     title: "VulnCheck", field: "vulncheck_added", width: 125, hozAlign: "center", sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
     titleFormatter: catalogTitleFormatter("vulncheck_added"),
@@ -1029,8 +1158,14 @@ const columns = [
     sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
     formatter: truncateFormatter(50), tooltip: fullValueTooltip,
   },
+  // minWidth: the last column shown takes whatever width is left over
+  // (layout fitDataStretch), down to Tabulator's default minimum of 40px.
+  // With the Shadowserver column added, a 1366px-wide window leaves this
+  // one only a sliver (it read "P..." when that was tried). Below 160px
+  // the table now scrolls sideways instead, as it already does when more
+  // columns are switched on.
   {
-    title: "Product", field: "product", headerFilter: "input",
+    title: "Product", field: "product", minWidth: 160, headerFilter: "input",
     headerFilterFunc: pipeOrFilterFunc, headerFilterPlaceholder: "e.g. fortios|pan-os|sonicos",
     sorter: "string", sorterParams: { alignEmptyValues: "bottom" },
     formatter: truncateFormatter(50), tooltip: fullValueTooltip,
@@ -1072,6 +1207,12 @@ table.on("tableBuilt", () => {
     const helpTitleEl = table.getColumn(field).getElement().querySelector(".tabulator-col-title");
     if (helpTitleEl) helpTitleEl.title = help;
   }
+
+  // Make every catalog column's name fit its header -- now, and again
+  // whenever one of them comes back into view or is given another width.
+  fitCatalogHeaders();
+  table.on("columnVisibilityChanged", (column, visible) => { if (visible) fitCatalogHeaders(); });
+  table.on("columnResized", fitCatalogHeaders);
 
   // "No data" (the placeholder set above) is meant for a genuinely empty
   // result -- e.g. filters that match nothing -- not for "hasn't loaded
@@ -1235,7 +1376,7 @@ function updateURLFromState() {
 // ahead of time) so sharing also carries along whatever filtered/sorted
 // view is currently active via ?s=, same link a user would get from the
 // address bar itself.
-const SHARE_TEXT = "KEV Cross-Catalog Viewer -- compare CISA, ENISA, CIRCL, and VulnCheck.";
+const SHARE_TEXT = "KEV Cross-Catalog Viewer -- compare CISA, ENISA, CIRCL, Shadowserver, and VulnCheck.";
 
 function setupShareLink(id, buildUrl) {
   const el = document.getElementById(id);
@@ -1265,7 +1406,7 @@ setupShareLink("share-line", (url, text) =>
 setupShareLink("share-facebook", (url) =>
   `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`);
 
-// No row cap: this dataset is the union of 4 KEV catalogs, about 6,400
+// No row cap: this dataset is the union of the catalogs, about 6,500
 // rows in all (2026-12), so even a fully unfiltered export is a small,
 // fast CSV. (Vulnrichment Viewer, about 240,000 rows, had a 5,000-row cap
 // until 2026-12-16. It has none now either; its button says "Exporting…"
@@ -1340,7 +1481,7 @@ const CVE_LIST_SORT = null;
 
 // After the counts in the dialog: what it means for an ID to be missing
 // from the table.
-const CVE_LIST_MISSING_NOTE = "A CVE that is not in this table was not found in any of the four catalogs "
+const CVE_LIST_MISSING_NOTE = "A CVE that is not in this table was not found in any of the five catalogs "
   + "(ENISA and CIRCL: their own findings only).";
 
 // Whether the link this page was opened with says how the table is sorted
@@ -1729,7 +1870,9 @@ function cveListReady(rows) {
 // source's part of the table is -- so each such source gets a line of its
 // own under it. Normally there is none (and a meta.json written before
 // 2026-12-10 has neither field).
-const SOURCE_LABELS = { cisa: "CISA", enisa: "ENISA", circl: "CIRCL", vulncheck: "VulnCheck", epss: "EPSS" };
+const SOURCE_LABELS = {
+  cisa: "CISA", enisa: "ENISA", circl: "CIRCL", shadowserver: "Shadowserver", vulncheck: "VulnCheck", epss: "EPSS",
+};
 
 function showCarriedOverSources(meta) {
   const fetchedAt = meta.fetched_at || {};
@@ -1761,6 +1904,9 @@ fetch("data/meta.json", { cache: "no-cache" })
     document.getElementById("status").textContent =
       `${meta.cve_count.toLocaleString()} CVEs / last updated: ${generatedAt}`;
     showCarriedOverSources(meta);
+    // Absent from a meta.json written before the Shadowserver column
+    // existed: its cells then say when, but not how long ago.
+    shadowserverObservedOn = meta.shadowserver_observed_on || null;
     totalRowCount = meta.cve_count;
     return fetch("data/kevs.json", { cache: "no-cache" });
   })
