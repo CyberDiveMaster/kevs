@@ -4405,7 +4405,7 @@
   "title": "DedeCMS < 5.7 File Inclusion via plus/carbuyaction.php"
  },
  "CVE-2010-20126": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Virtual Keyboard plugin for SquirrelMail",
   "cna_vendor": "Daniel K. Imori",
   "cvss_score": 5.1,
@@ -4415,7 +4415,7 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:35:23.770Z",
-  "date_updated": "2026-11-18T16:30:53.070Z",
+  "date_updated": "2026-12-23T20:04:57.270Z",
   "description": "Virtual Keyboard plugin for SquirrelMail through 0.9.1 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject script by supplying unsanitized input in the passformname parameter. Attackers can craft GET requests to /plugins/vkeyboard/vkeyboard.php with script payloads in passformname to execute code in victims' browsers and steal session cookies. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "SquirrelMail Virtual Keyboard Plugin 0.9.1 XSS via vkeyboard.php passformname"
  },
@@ -6231,7 +6231,7 @@
   "title": null
  },
  "CVE-2012-20002": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "TinyMCE Thumbnail Gallery",
   "cna_vendor": "James Charlesworth",
   "cvss_score": 8.7,
@@ -6241,12 +6241,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-20T20:31:18.351Z",
-  "date_updated": "2026-10-28T16:39:23.445Z",
+  "date_updated": "2026-12-23T20:04:58.705Z",
   "description": "TinyMCE Thumbnail Gallery plugin for WordPress before 1.1.0 contains a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files via the href parameter. Attackers can send GET requests to /php/download-image.php with traversal sequences like ../../../../wp-config.php to retrieve database credentials and system files. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "TinyMCE Thumbnail Gallery WordPress Plugin < 1.1.0 Path Traversal via download-image.php"
  },
  "CVE-2012-20003": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Custom Tables",
   "cna_vendor": "Web Updates KMU",
   "cvss_score": 5.1,
@@ -6256,12 +6256,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-20T20:31:19.033Z",
-  "date_updated": "2026-10-23T15:25:44.876Z",
+  "date_updated": "2026-12-23T20:05:00.152Z",
   "description": "Custom Tables plugin for WordPress before 3.4.6 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the unsanitized 'key' parameter in iframe.php. Attackers can craft GET requests to /wp-content/plugins/custom-tables/iframe.php with s=1 and a malicious key value to execute script in victims' browsers and steal cookies. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-20.",
   "title": "Custom Tables WordPress Plugin < 3.4.6 Reflected XSS via iframe.php"
  },
  "CVE-2012-20004": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "K-news",
   "cna_vendor": "Carles Reverter",
   "cvss_score": 5.1,
@@ -6271,12 +6271,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-20T20:31:19.801Z",
-  "date_updated": "2026-10-23T02:04:53.688Z",
+  "date_updated": "2026-12-23T20:05:01.608Z",
   "description": "K-news plugin for WordPress before 1.1.1 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject script by supplying unsanitized input through the 'ff' parameter. Attackers can craft GET requests to /wp-content/plugins/knews/wysiwyg/fontpicker/index.php with malicious 'ff' values echoed into option tags to execute script and steal session cookies. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "K-news WordPress Plugin < 1.1.1 Reflected XSS via fontpicker index.php ff Parameter"
  },
  "CVE-2012-20005": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "SocialFit",
   "cna_vendor": "\u0141ukasz Wi\u0119cek",
   "cvss_score": 5.1,
@@ -6286,12 +6286,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-20T20:31:20.810Z",
-  "date_updated": "2026-10-27T11:03:35.133Z",
+  "date_updated": "2026-12-23T20:05:02.995Z",
   "description": "SocialFit plugin for WordPress through 1.2.2 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts via the unsanitized msg parameter. Attackers can craft GET requests to /wp-content/plugins/socialfit/popup.php with service=googleplus and malicious msg values to execute script and steal session cookies. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "SocialFit WordPress Plugin 1.2.2 Reflected XSS via popup.php msg Parameter"
  },
  "CVE-2012-20007": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "ThinkPHP",
   "cna_vendor": "TopThink",
   "cvss_score": 9.3,
@@ -6301,12 +6301,12 @@
    "CWE-95"
   ],
   "date_published": "2026-11-18T15:35:23.052Z",
-  "date_updated": "2026-11-21T04:01:35.580Z",
+  "date_updated": "2026-12-23T20:05:04.382Z",
   "description": "ThinkPHP 2.0 through 2.2 and 3.0 Lite mode contains an eval injection vulnerability in the Dispatcher PATH_INFO parsing, which uses preg_replace with the /e modifier and a double-quoted replacement. Unauthenticated attackers can send crafted requests to index.php with a malicious 's' parameter containing PHP expressions to execute arbitrary code on the server. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "ThinkPHP 2.x / 3.0 Lite Unauthenticated RCE via Dispatcher PATH_INFO"
  },
  "CVE-2012-20008": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "openSIS",
   "cna_vendor": "OS4ED",
   "cvss_score": 8.7,
@@ -6316,7 +6316,7 @@
    "CWE-98"
   ],
   "date_published": "2026-11-18T15:35:22.352Z",
-  "date_updated": "2026-11-19T18:35:24.891Z",
+  "date_updated": "2026-12-23T20:05:05.862Z",
   "description": "openSIS 5.1 before 9.0 contains a local file inclusion vulnerability that allows authenticated users to include arbitrary files through the modname parameter of ajax.php. Attackers can prefix a payload with misc/ and use ../ directory traversal to read sensitive files like /etc/passwd or execute local scripts in the web server context. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "openSIS 5.1 < 9.0 Authenticated Local File Inclusion via ajax.php modname"
  },
@@ -8768,7 +8768,7 @@
   "title": "CodeArt Google MP3 Audio Player 1.0.11 Arbitrary File Read via direct_download.php"
  },
  "CVE-2014-125131": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "DedeCMS",
   "cna_vendor": "DedeCMS",
   "cvss_score": 5.1,
@@ -8778,12 +8778,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-20T20:31:21.514Z",
-  "date_updated": "2026-10-21T15:52:20.155Z",
+  "date_updated": "2026-12-23T20:05:07.306Z",
   "description": "DedeCMS 5.6 and 5.7 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject script by supplying unsanitized input to the adminDirHand parameter. Attackers can send crafted GET requests to /include/dialog/config.php that close the generated script tag and inject JavaScript, which executes in the victim's browser. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "DedeCMS 5.6 / 5.7 Reflected XSS via adminDirHand in config.php"
  },
  "CVE-2014-125132": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Blogroll Fun",
   "cna_vendor": "Jason Newman",
   "cvss_score": 5.1,
@@ -8793,12 +8793,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-20T20:31:22.166Z",
-  "date_updated": "2026-10-28T16:37:45.902Z",
+  "date_updated": "2026-12-23T20:05:08.742Z",
   "description": "Blogroll Fun plugin for WordPress before 0.8.5 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the 'k' parameter in blogroll.php. Attackers can craft GET requests to /wp-content/plugins/blogroll-fun/blogroll.php with malicious 'k' values that are echoed unsanitized, executing JavaScript in victims' browsers. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Blogroll Fun WordPress Plugin < 0.8.5 Reflected XSS via blogroll.php"
  },
  "CVE-2014-125133": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "NativeChurch",
   "cna_vendor": "imithemes",
   "cvss_score": 8.7,
@@ -8808,12 +8808,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-20T20:31:22.824Z",
-  "date_updated": "2026-10-23T15:33:12.495Z",
+  "date_updated": "2026-12-23T20:05:10.170Z",
   "description": "NativeChurch theme for WordPress before 1.6.2 contains a path traversal vulnerability that allows unauthenticated attackers to download arbitrary files through the file parameter of download.php. Attackers can send GET requests with directory traversal sequences in the file parameter to retrieve sensitive files like wp-config.php. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "NativeChurch WordPress Theme < 1.6.2 Arbitrary File Download via download.php"
  },
  "CVE-2014-125134": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "ChurcHope",
   "cna_vendor": "ChurcHope",
   "cvss_score": 8.7,
@@ -8823,7 +8823,7 @@
    "CWE-22"
   ],
   "date_published": "2026-10-20T20:31:23.591Z",
-  "date_updated": "2026-10-23T02:07:38.560Z",
+  "date_updated": "2026-12-23T20:05:11.592Z",
   "description": "ChurcHope theme for WordPress before 2.2 contains a path traversal vulnerability that allows unauthenticated attackers to download arbitrary files through the 'file' parameter of /wp-content/themes/churchope/lib/downloadlink.php. Attackers can supply directory traversal sequences to read sensitive files like wp-config.php or /etc/passwd, exposing database credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-18.",
   "title": "ChurcHope WordPress Theme < 2.2 Path Traversal via downloadlink.php"
  },
@@ -10232,7 +10232,7 @@
   "title": null
  },
  "CVE-2015-20122": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "A6 OA",
   "cna_vendor": "Yonyou",
   "cvss_score": 8.7,
@@ -10242,12 +10242,12 @@
    "CWE-89"
   ],
   "date_published": "2026-09-29T14:58:49.924Z",
-  "date_updated": "2026-11-17T21:59:41.618Z",
+  "date_updated": "2026-12-23T20:05:13.021Z",
   "description": "Seeyon A6 collaborative office automation platform contains an unauthenticated SQL injection vulnerability in the attach_ids parameter of the file attachment download endpoint that allows remote attackers to extract arbitrary database contents without prior authentication. Attackers can inject UNION-based SQL statements through the attach_ids request parameter in downloadAtt.jsp to retrieve sensitive information including credentials and system configuration data. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-17.",
   "title": "Seeyon A6 OA Unauthenticated SQL Injection via downloadAtt.jsp"
  },
  "CVE-2015-20123": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Aspose Doc Exporter",
   "cna_vendor": "Aspose",
   "cvss_score": 8.7,
@@ -10257,12 +10257,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-20T20:31:24.275Z",
-  "date_updated": "2026-10-27T11:04:49.594Z",
+  "date_updated": "2026-12-23T20:05:14.864Z",
   "description": "Aspose Doc Exporter plugin for WordPress before 2.0 contains a path traversal vulnerability that allows unauthenticated attackers to download arbitrary files by passing unsanitized paths to readfile(). Attackers can send GET requests to aspose_doc_exporter_download.php with the 'file' parameter set to values like ../../../wp-config.php to retrieve database credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "Aspose Doc Exporter WordPress Plugin < 2.0 Path Traversal via aspose_doc_exporter_download.php"
  },
  "CVE-2015-20124": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Aspose Importer & Exporter",
   "cna_vendor": "Aspose",
   "cvss_score": 8.7,
@@ -10272,12 +10272,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-20T20:31:24.966Z",
-  "date_updated": "2026-10-21T15:52:13.050Z",
+  "date_updated": "2026-12-23T20:05:16.905Z",
   "description": "Aspose Importer & Exporter plugin for WordPress before 3.0 contains a path traversal vulnerability that allows unauthenticated attackers to download arbitrary files via the unsanitized 'file' parameter. Attackers can send GET requests to aspose_import_export_download.php with traversal sequences like ../../../wp-config.php to read database credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-20.",
   "title": "Aspose Importer & Exporter WordPress Plugin < 3.0 Path Traversal via aspose_import_export_download.php"
  },
  "CVE-2015-20125": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Aspose PDF Exporter",
   "cna_vendor": "Aspose",
   "cvss_score": 8.7,
@@ -10287,12 +10287,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-20T20:31:25.603Z",
-  "date_updated": "2026-10-28T16:36:16.046Z",
+  "date_updated": "2026-12-23T20:05:18.375Z",
   "description": "Aspose PDF Exporter plugin for WordPress before 2.0 contains a path traversal vulnerability that allows unauthenticated attackers to download files through the unsanitized 'file' parameter passed to readfile(). Attackers can send GET requests to aspose_pdf_exporter_download.php with traversal sequences like ../../../wp-config.php to retrieve WordPress database credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Aspose PDF Exporter WordPress Plugin < 2.0 Path Traversal via aspose_pdf_exporter_download.php"
  },
  "CVE-2015-20128": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "DotNetCMS",
   "cna_vendor": "FooSun",
   "cvss_score": 8.8,
@@ -10302,7 +10302,7 @@
    "CWE-89"
   ],
   "date_published": "2026-10-20T20:31:26.220Z",
-  "date_updated": "2026-10-23T15:21:40.984Z",
+  "date_updated": "2026-12-23T20:05:19.853Z",
   "description": "FooSun DotNetCMS 1.0 and 2.0 contains an SQL injection vulnerability that allows unauthenticated attackers to manipulate MSSQL queries through the CityId parameter. Attackers can send GET requests to /user/City_ajax.aspx with UNION SELECT payloads in CityId, concatenated unsanitized into the sys_City query, to extract database information. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "FooSun DotNetCMS 1.0 / 2.0 SQL Injection via City_ajax.aspx"
  },
@@ -12229,7 +12229,7 @@
   "title": "Weaver E-cology 8.0 SQL Injection File Read via SignatureDownLoad"
  },
  "CVE-2016-20100": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Memphis Documents Library",
   "cna_vendor": "Ian Howatson",
   "cvss_score": 8.7,
@@ -12239,12 +12239,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-20T20:31:26.870Z",
-  "date_updated": "2026-10-23T02:10:01.423Z",
+  "date_updated": "2026-12-23T20:05:21.271Z",
   "description": "Memphis Documents Library plugin for WordPress before 3.1.6 contains a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files via the mdocs-img-preview parameter. Attackers can send GET requests with traversal sequences to mdocs_img_preview() in mdocs-downloads.php to download wp-config.php containing database credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-22.",
   "title": "Memphis Documents Library WordPress Plugin < 3.1.6 Path Traversal via mdocs-img-preview"
  },
  "CVE-2016-20101": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Issuu Panel",
   "cna_vendor": "Pedro Marcelo",
   "cvss_score": 9.2,
@@ -12254,12 +12254,12 @@
    "CWE-98"
   ],
   "date_published": "2026-10-20T20:31:27.518Z",
-  "date_updated": "2026-10-27T11:05:45.289Z",
+  "date_updated": "2026-12-23T20:05:22.610Z",
   "description": "Issuu Panel plugin for WordPress before 1.6.6 contains a PHP file inclusion vulnerability that allows unauthenticated attackers to include remote or local files through the 'abspath' parameter. Attackers can send GET requests to menu/documento/requests/ajax-docs.php with a crafted abspath value passed to require() to execute remote PHP code or include local files. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-20.",
   "title": "Issuu Panel WordPress Plugin < 1.6.6 File Inclusion via ajax-docs.php"
  },
  "CVE-2016-20102": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "JavaMelody",
   "cna_vendor": "JavaMelody",
   "cvss_score": 5.1,
@@ -12269,12 +12269,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-20T20:31:28.188Z",
-  "date_updated": "2026-10-21T15:52:04.853Z",
+  "date_updated": "2026-12-23T20:05:24.050Z",
   "description": "JavaMelody before 1.60.0 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject script by supplying crafted values in the graph parameter of /monitoring?part=graph. Attackers can include a closing script tag in the graph value, which is only JavaScript-escaped in HtmlCounterReport, to execute script in victims' browsers. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-18.",
   "title": "JavaMelody < 1.60.0 Reflected XSS via monitoring graph parameter"
  },
  "CVE-2016-20103": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Cherry Plugin",
   "cna_vendor": "Cherry Team",
   "cvss_score": 8.7,
@@ -12284,12 +12284,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-20T20:31:28.909Z",
-  "date_updated": "2026-10-28T15:57:22.592Z",
+  "date_updated": "2026-12-23T20:05:25.443Z",
   "description": "Cherry Plugin for WordPress before 1.2.7 contains a path traversal vulnerability that allows unauthenticated attackers to download arbitrary files via the 'file' parameter. Attackers can send GET requests to /admin/import-export/download-content.php with traversal sequences like ../../../../../wp-config.php to read database credentials, since the script passes input directly to readfile(). Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Cherry Plugin for WordPress < 1.2.7 Path Traversal via download-content.php"
  },
  "CVE-2016-20104": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "nano NXT",
   "cna_vendor": "EyeLock",
   "cvss_score": 8.7,
@@ -12299,12 +12299,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-20T20:31:29.589Z",
-  "date_updated": "2026-10-23T15:15:18.506Z",
+  "date_updated": "2026-12-23T20:05:26.826Z",
   "description": "EyeLock nano NXT 3.05.1193, 3.04.1108, 3.03.944, and 3.01.646 contain a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files via the 'path' parameter. Attackers can send GET requests to /scripts/logdownload.php with traversal sequences like ../../etc/passwd, which readfile() returns unvalidated, disclosing local system files. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "EyeLock nano NXT 3.05.1193 Path Traversal via logdownload.php"
  },
  "CVE-2016-20105": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Lucee Server",
   "cna_vendor": "Lucee",
   "cvss_score": 9.2,
@@ -12314,12 +12314,12 @@
    "CWE-1188"
   ],
   "date_published": "2026-11-18T15:35:21.661Z",
-  "date_updated": "2026-11-18T17:48:01.540Z",
+  "date_updated": "2026-12-23T20:05:28.355Z",
   "description": "Lucee Server versions 5.0.0.0 before 5.3.4.46 contain an insecure default configuration that allows unauthenticated attackers to set the initial admin password via the first-run form on /lucee/admin/web.cfm and /lucee/admin/server.cfm. Attackers can access the 'New Password' set-password form before any password is configured to seize administrative control of the server. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-24.",
   "title": "Lucee Server 5.0.0.0 < 5.3.4.46 Unauthenticated Admin Password Setup"
  },
  "CVE-2016-20106": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "NVRmini 2",
   "cna_vendor": "NUUO",
   "cvss_score": 8.7,
@@ -12329,7 +12329,7 @@
    "CWE-538"
   ],
   "date_published": "2026-11-18T15:35:21.010Z",
-  "date_updated": "2026-12-09T18:32:38.144Z",
+  "date_updated": "2026-12-23T20:05:29.834Z",
   "description": "NUUO NVRmini 2 through 3.0.8 contains a file disclosure vulnerability that allows unauthenticated attackers to read web-root files by passing a filename to the 'css' parameter of css_parser.php. Attackers can retrieve PHP source files confined to the document root, exposing hardcoded credentials and sensitive application logic. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-17.",
   "title": "NUUO NVRmini 2 through 3.0.8 File Disclosure via css_parser.php"
  },
@@ -15173,7 +15173,7 @@
   "title": "FLIR Thermal Camera PT-Series firmware version 8.0.0.64 Unauthenticated Remote Command Injection"
  },
  "CVE-2017-20284": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Resin",
   "cna_vendor": "Caucho Technology, Inc.",
   "cvss_score": 8.7,
@@ -15183,12 +15183,12 @@
    "CWE-22"
   ],
   "date_published": "2026-09-18T19:00:15.115Z",
-  "date_updated": "2026-11-17T21:59:43.790Z",
+  "date_updated": "2026-12-23T20:05:31.844Z",
   "description": "Caucho Resin contains a path traversal vulnerability in the documentation webapp (resin-doc) that allows remote unauthenticated attackers to read arbitrary files by supplying a relative path through the inputFile request parameter of the jndi-appconfig tutorial servlet. Attackers can craft requests with directory traversal sequences to the servlet endpoint to read files outside the intended tutorial directory on the underlying system. Exploitation evidence was first observed by the Shadowserver Foundation on 2021-12-10.",
   "title": "Caucho Resin resin-doc Unauthenticated Path Traversal via jndi-appconfig Servlet"
  },
  "CVE-2017-20287": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Javo Spot",
   "cna_vendor": "Javo Themes",
   "cvss_score": 8.7,
@@ -15198,12 +15198,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:22.589Z",
-  "date_updated": "2026-10-28T17:59:15.933Z",
+  "date_updated": "2026-12-23T20:05:33.996Z",
   "description": "Javo Spot theme for WordPress before 3.0.0 contains a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files via the fn parameter of the jvfrm_spot_get_json AJAX action. Attackers can send GET requests to /wp-admin/admin-ajax.php with fn set to ../../wp-config.php to retrieve database credentials and secret keys. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Javo Spot WordPress Theme < 3.0.0 Path Traversal via admin-ajax.php fn Parameter"
  },
  "CVE-2017-20288": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "QCubed",
   "cna_vendor": "QCubed",
   "cvss_score": 5.1,
@@ -15213,12 +15213,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-22T10:57:23.289Z",
-  "date_updated": "2026-10-29T11:04:55.766Z",
+  "date_updated": "2026-12-23T20:05:35.386Z",
   "description": "QCubed 2.2.0 through 3.1.1 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the installation_path parameter. Attackers can craft GET requests to /assets/php/_devtools/installer/step_2.php with malicious installation_path values echoed unescaped, executing JavaScript in victims' browsers. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-20.",
   "title": "QCubed 3.1.1 Reflected XSS via installer step_2.php"
  },
  "CVE-2017-20289": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Ad Widget",
   "cna_vendor": "Broadstreet",
   "cvss_score": 7.7,
@@ -15228,12 +15228,12 @@
    "CWE-98"
   ],
   "date_published": "2026-10-22T10:57:23.974Z",
-  "date_updated": "2026-10-23T21:16:32.796Z",
+  "date_updated": "2026-12-23T20:05:36.790Z",
   "description": "Broadstreet Ad Widget plugin for WordPress 2.2.0 before 2.12.0 contains a local file inclusion vulnerability that allows authenticated users to execute attacker-chosen PHP files by passing unsanitized input to require in views/modal/index.php. Attackers can supply directory traversal sequences in the 'step' parameter, optionally with a null byte, to include local files and execute PHP code. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Broadstreet Ad Widget WordPress Plugin < 2.12.0 Local File Inclusion via step parameter"
  },
  "CVE-2017-20290": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Discourse",
   "cna_vendor": "Discourse",
   "cvss_score": 5.1,
@@ -15243,7 +15243,7 @@
    "CWE-79"
   ],
   "date_published": "2026-10-22T10:57:24.711Z",
-  "date_updated": "2026-11-05T17:17:02.518Z",
+  "date_updated": "2026-12-23T20:05:38.217Z",
   "description": "Discourse 1.9.0.beta2 before 1.9.0.beta13 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the email parameter of /email/unsubscribed. Attackers can craft GET requests with SVG onload payloads, which unsubscribed.html.erb renders unescaped via html_safe, executing JavaScript in victims' browsers. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Discourse < 1.9.0.beta13 Reflected XSS via /email/unsubscribed"
  },
@@ -18999,7 +18999,7 @@
   "title": "Softneta MedDream PACS Server Premium 6.7.1.1 Directory Traversal"
  },
  "CVE-2018-25438": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Group-Office",
   "cna_vendor": "Intermesh",
   "cvss_score": 8.7,
@@ -19009,12 +19009,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:25.404Z",
-  "date_updated": "2026-10-28T18:00:29.939Z",
+  "date_updated": "2026-12-23T20:05:39.617Z",
   "description": "Intermesh Group-Office 3.3.0 before 3.5.5 contains an unauthenticated path traversal vulnerability in compress.php that allows remote attackers to read arbitrary files by manipulating the 'file' parameter. Attackers can send GET requests to /compress.php with '../' sequences in the 'file' parameter, which is appended to the cache path and passed to readfile(), to read files such as /etc/passwd. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-21.",
   "title": "Intermesh Group-Office < 3.5.5 Path Traversal via compress.php"
  },
  "CVE-2018-25439": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "MetInfo",
   "cna_vendor": "MetInfo",
   "cvss_score": 8.7,
@@ -19024,12 +19024,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:26.044Z",
-  "date_updated": "2026-10-29T11:09:34.251Z",
+  "date_updated": "2026-12-23T20:05:41.040Z",
   "description": "MetInfo CMS 6.0.0 before 6.1.1 contains a path traversal vulnerability in /include/thumb.php that allows unauthenticated attackers to read arbitrary files via the dir parameter. Attackers can send crafted requests with backslash sequences bypassing the str_replace filter to read files like config_db.php on Windows. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "MetInfo CMS < 6.1.1 Unauthenticated Path Traversal via thumb.php dir Parameter"
  },
  "CVE-2018-25442": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "UEditor",
   "cna_vendor": "Baidu",
   "cvss_score": 6.9,
@@ -19039,12 +19039,12 @@
    "CWE-918"
   ],
   "date_published": "2026-11-18T15:35:20.265Z",
-  "date_updated": "2026-11-21T04:00:35.545Z",
+  "date_updated": "2026-12-23T20:05:42.457Z",
   "description": "Baidu UEditor 1.4.0 before 1.4.3.1 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make arbitrary requests via the source[] parameter in /ueditor/jsp/controller.jsp?action=catchimage. Attackers can supply crafted URLs that the ImageHunter component fetches through url.openConnection() to reach internal services and bypass network restrictions. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-07-03.",
   "title": "Baidu UEditor 1.4.0 < 1.4.3.1 SSRF via controller.jsp catchimage"
  },
  "CVE-2018-25443": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "UEditor",
   "cna_vendor": "Baidu",
   "cvss_score": 9.3,
@@ -19054,7 +19054,7 @@
    "CWE-434"
   ],
   "date_published": "2026-11-18T15:35:19.600Z",
-  "date_updated": "2026-11-19T18:34:34.281Z",
+  "date_updated": "2026-12-23T20:05:44.522Z",
   "description": "Baidu UEditor 1.4.0 through 1.4.3.3 contains an unrestricted file upload vulnerability in the catchimage action of /ueditor/net/controller.ashx that only validates the Content-Type header. Unauthenticated attackers can supply a source[] URL like x.jpg?.aspx to retain a malicious extension and write an executable .aspx file for remote code execution. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-17.",
   "title": "Baidu UEditor 1.4.0-1.4.3.3 Unrestricted File Upload via controller.ashx"
  },
@@ -23280,7 +23280,7 @@
   "title": "ASP-CMS SQL Injection via commentList.asp id Parameter"
  },
  "CVE-2019-25776": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "E-cology",
   "cna_vendor": "Weaver Network Co., Ltd.",
   "cvss_score": 8.7,
@@ -23290,12 +23290,12 @@
    "CWE-89"
   ],
   "date_published": "2026-09-18T18:59:02.474Z",
-  "date_updated": "2026-11-17T22:00:05.600Z",
+  "date_updated": "2026-12-23T20:05:45.896Z",
   "description": "Weaver E-cology contains an unauthenticated SQL injection vulnerability that allows remote attackers to execute arbitrary SQL queries by submitting malicious input through the userIdentifiers GET parameter in the mobile plugin endpoint. Attackers can bypass space-based filter controls by wrapping SQL keywords in parentheses to perform UNION-based injection and extract sensitive data including administrator credential hashes from the database. Exploitation evidence was first observed by the Shadowserver Foundation on 2022-07-28.",
   "title": "Weaver E-cology SQL Injection via SyncUserInfo.jsp"
  },
  "CVE-2019-25778": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "SeaCMS",
   "cna_vendor": "SeaCMS",
   "cvss_score": 8.8,
@@ -23305,12 +23305,12 @@
    "CWE-89"
   ],
   "date_published": "2026-10-22T10:57:26.733Z",
-  "date_updated": "2026-10-23T21:16:06.927Z",
+  "date_updated": "2026-12-23T20:05:47.471Z",
   "description": "SeaCMS through 8.7 contains an unauthenticated SQL injection vulnerability that allows remote attackers to manipulate database queries by injecting SQL through the rlist[] array parameter. Attackers can send GET requests to /comment/api/index.php with crafted rlist[] values using backtick-quoted variables and extractvalue to extract database information via error messages. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "SeaCMS 8.7 SQL Injection via comment/api/index.php rlist Parameter"
  },
  "CVE-2019-25779": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Diarise",
   "cna_vendor": "WooThemes",
   "cvss_score": 8.7,
@@ -23320,12 +23320,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:27.435Z",
-  "date_updated": "2026-11-03T17:11:14.071Z",
+  "date_updated": "2026-12-23T20:05:49.813Z",
   "description": "WooThemes Diarise through 1.5.9 contains a file read vulnerability that allows unauthenticated attackers to read arbitrary files through the calendar parameter of download.php. Attackers can send GET requests with file:// scheme paths to the calendar parameter to disclose sensitive files like /etc/passwd. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "WooThemes Diarise 1.5.9 Local File Disclosure via download.php"
  },
  "CVE-2019-25782": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "ThinkPHP",
   "cna_vendor": "TopThink",
   "cvss_score": 9.3,
@@ -23335,12 +23335,12 @@
    "CWE-470"
   ],
   "date_published": "2026-11-18T15:35:18.909Z",
-  "date_updated": "2026-11-18T17:48:13.011Z",
+  "date_updated": "2026-12-23T20:05:51.207Z",
   "description": "ThinkPHP 5.0.0 before 5.0.24 contains a code injection vulnerability that allows unauthenticated attackers to execute commands by setting _method=__construct in POST data to overwrite the Request filter property. Attackers can send POST requests to endpoints reached via ?s=captcha or ?s=index/index/index with filter[]=system and server[REQUEST_METHOD] values to execute arbitrary system commands. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "ThinkPHP 5.0.0 < 5.0.24 RCE via _method construct in Request.php"
  },
  "CVE-2019-25783": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Tiny Tiny RSS",
   "cna_vendor": "Tiny Tiny RSS",
   "cvss_score": 5.3,
@@ -23350,12 +23350,12 @@
    "CWE-601"
   ],
   "date_published": "2026-11-18T15:35:18.203Z",
-  "date_updated": "2026-11-18T16:36:43.173Z",
+  "date_updated": "2026-12-23T20:05:52.620Z",
   "description": "Tiny Tiny RSS before commit c68ac04 (2019-03-03) contains an open redirect vulnerability that allows unauthenticated attackers to redirect users through the unvalidated 'return' parameter. Attackers can craft requests to /public.php?op=login with an absolute external URL in 'return', which is placed in the Location header to send victims to attacker-controlled sites. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-02-26.",
   "title": "Tiny Tiny RSS Open Redirect via public.php return Parameter"
  },
  "CVE-2019-25784": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "FineCMS",
   "cna_vendor": "dayrui",
   "cvss_score": 8.8,
@@ -23365,12 +23365,12 @@
    "CWE-89"
   ],
   "date_published": "2026-11-18T15:35:17.521Z",
-  "date_updated": "2026-11-21T03:58:45.358Z",
+  "date_updated": "2026-12-23T20:05:54.096Z",
   "description": "FineCMS versions 5.0.4 before 5.0.11 contain an unauthenticated SQL injection vulnerability in the data2 API action handled by list_tag in libraries/Template.php. Attackers can send GET requests to index.php?c=api&m=data2 with a valid auth hash and the param action=sql sql='...' to execute arbitrary SELECT queries and extract database information. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "FineCMS 5.0.4 < 5.0.11 SQL Injection via api data2 param"
  },
  "CVE-2019-25785": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "FineReport",
   "cna_vendor": "FanRuan",
   "cvss_score": 8.7,
@@ -23380,12 +23380,12 @@
    "CWE-22"
   ],
   "date_published": "2026-11-18T15:35:16.677Z",
-  "date_updated": "2026-11-19T18:33:10.605Z",
+  "date_updated": "2026-12-23T20:05:55.609Z",
   "description": "FineReport 8.0 contains a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files through the resourcepath parameter of the /WebReport/ReportServer endpoint. Attackers can send GET requests with op=chart and cmd=get_geo_json to read sensitive files like privilege.xml and extract admin credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "FineReport 8.0 Unauthenticated File Read via ReportServer resourcepath"
  },
  "CVE-2019-25786": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "gnuboard5",
   "cna_vendor": "SIR (gnuboard)",
   "cvss_score": 5.1,
@@ -23395,7 +23395,7 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:35:15.993Z",
-  "date_updated": "2026-11-20T12:29:16.454Z",
+  "date_updated": "2026-12-23T20:05:57.099Z",
   "description": "Gnuboard5 5.0.1 before 5.3.3.3 and 5.4.0.1 before 5.4.0.2 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the arr_ajax_msg parameter. Attackers can craft GET requests to /plugin/sms5/ajax.sms_emoticon.php, where common.php's @extract($_GET) injects the value into the echoed JSON output, executing script in victims' browsers. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "Gnuboard5 < 5.3.3.3 / 5.4.0.2 Reflected XSS via ajax.sms_emoticon.php arr_ajax_msg"
  },
@@ -29107,7 +29107,7 @@
   "title": "Weaver e-Bridge Unauthenticated Arbitrary File Read via saveYZJFile"
  },
  "CVE-2020-37284": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Sickbeard",
   "cna_vendor": "midgetspy",
   "cvss_score": 5.1,
@@ -29117,12 +29117,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-22T10:57:28.307Z",
-  "date_updated": "2026-10-28T18:01:16.689Z",
+  "date_updated": "2026-12-23T20:05:58.556Z",
   "description": "Sickbeard through build-507 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the pattern parameter of /config/postProcessing/testNaming. Attackers can craft GET requests with malicious SVG onload payloads that the testNaming handler returns unescaped, executing JavaScript in victims' browsers. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-22.",
   "title": "Sickbeard build-507 Reflected XSS via testNaming pattern Parameter"
  },
  "CVE-2020-37290": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Kiwi TCMS",
   "cna_vendor": "Kiwi TCMS",
   "cvss_score": 6.9,
@@ -29132,7 +29132,7 @@
    "CWE-862"
   ],
   "date_published": "2026-11-18T15:35:15.311Z",
-  "date_updated": "2026-11-18T16:36:02.310Z",
+  "date_updated": "2026-12-23T20:05:59.955Z",
   "description": "Kiwi TCMS before 8.6 contains a missing authorization vulnerability in the User.filter JSON-RPC method that allows unauthenticated attackers to retrieve user account information. Attackers can send a POST request to /json-rpc/ invoking User.filter with a query parameter to disclose sensitive user data without authentication. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Kiwi TCMS < 8.6 Information Disclosure via User.filter JSON-RPC"
  },
@@ -38487,7 +38487,7 @@
   "title": "GeoVision Geowebserver 5.3.3 - Local FIle Inclusion"
  },
  "CVE-2021-48008": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "CRM",
   "cna_vendor": "Chanjet Information Technology Co., Ltd.",
   "cvss_score": 8.7,
@@ -38497,12 +38497,12 @@
    "CWE-89"
   ],
   "date_published": "2026-09-18T18:59:43.420Z",
-  "date_updated": "2026-11-17T22:00:08.442Z",
+  "date_updated": "2026-12-23T20:06:01.375Z",
   "description": "Chanjet CRM contains an unauthenticated SQL injection vulnerability that allows remote attackers to execute arbitrary SQL queries by manipulating the site_id GET parameter in the webservice endpoint. Attackers can exploit the lack of input sanitization or parameterization through UNION-based injection techniques to extract sensitive data from the underlying database. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-18.",
   "title": "Chanjet CRM SQL Injection via get_usedspace.php"
  },
  "CVE-2021-48013": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "E-cology",
   "cna_vendor": "Weaver Network Co., Ltd.",
   "cvss_score": 8.7,
@@ -38512,12 +38512,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:29.018Z",
-  "date_updated": "2026-10-29T11:13:18.528Z",
+  "date_updated": "2026-12-23T20:06:02.804Z",
   "description": "Weaver E-cology 8.0 contains a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files through the fpath parameter of the /weaver/ln.FileDownload endpoint. Attackers can send crafted GET requests with directory traversal sequences in fpath to retrieve sensitive files such as WEB-INF/web.xml from the server. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-18.",
   "title": "Weaver E-cology 8.0 Unauthenticated Path Traversal via ln.FileDownload"
  },
  "CVE-2021-48014": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "FineReport",
   "cna_vendor": "FanRuan",
   "cvss_score": 9.3,
@@ -38527,12 +38527,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:29.782Z",
-  "date_updated": "2026-10-23T21:15:46.961Z",
+  "date_updated": "2026-12-23T20:06:04.218Z",
   "description": "FineReport 9.0 contains a path traversal vulnerability in the /WebReport/ReportServer design_save_svg operation that allows unauthenticated attackers to write arbitrary files via the filePath parameter. Attackers can send a POST request with directory traversal sequences in filePath and a __CONTENT__ payload to write a JSP webshell and achieve remote code execution. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "FineReport 9.0 Unauthenticated Path Traversal File Write via ReportServer"
  },
  "CVE-2021-48015": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "JeeWMS",
   "cna_vendor": "erzhongxmu",
   "cvss_score": 8.7,
@@ -38542,12 +38542,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:30.531Z",
-  "date_updated": "2026-11-05T15:59:12.806Z",
+  "date_updated": "2026-12-23T20:06:05.587Z",
   "description": "JeeWMS before commit 0a610e8 contains an unauthenticated path traversal vulnerability that allows remote attackers to read arbitrary files via the dbPath parameter. Attackers can send GET requests to /systemController/showOrDownByurl.do with ../ sequences in dbPath, which bypasses AuthInterceptor, to retrieve files like win.ini. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-17.",
   "title": "JeeWMS Path Traversal via showOrDownByurl.do"
  },
  "CVE-2021-48016": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "DedeCMS",
   "cna_vendor": "DedeCMS",
   "cvss_score": 9.3,
@@ -38557,12 +38557,12 @@
    "CWE-94"
   ],
   "date_published": "2026-10-22T10:57:31.176Z",
-  "date_updated": "2026-10-29T02:06:05.908Z",
+  "date_updated": "2026-12-23T20:06:06.984Z",
   "description": "DedeCMS through 5.8.1-beta contains a PHP code injection vulnerability in ShowMsg() where the HTTP Referer header is written into a DedeTemplate string and included. Unauthenticated attackers can send a crafted Referer to /plus/flink.php?dopost=save with an empty validate code to execute arbitrary PHP and system commands. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "DedeCMS 5.8.1-beta Unauthenticated RCE via plus/flink.php"
  },
  "CVE-2021-48017": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "BSCW Server",
   "cna_vendor": "OrbiTeam",
   "cvss_score": 8.7,
@@ -38572,12 +38572,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:31.855Z",
-  "date_updated": "2026-10-29T11:16:33.337Z",
+  "date_updated": "2026-12-23T20:06:08.367Z",
   "description": "OrbiTeam BSCW Server 5.x before 5.2.5 and 7.x before 7.4.4 contains an unauthenticated path traversal vulnerability in the style_name parameter of the theme operation. Attackers can send GET requests to /pub/bscw.cgi/<id>?op=theme with ../ sequences in style_name to read local files such as /etc/passwd. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-22.",
   "title": "OrbiTeam BSCW Server < 5.2.5 / 7.4.4 Path Traversal via bscw.cgi"
  },
  "CVE-2021-48021": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Chamilo LMS",
   "cna_vendor": "Chamilo",
   "cvss_score": 8.8,
@@ -38587,12 +38587,12 @@
    "CWE-89"
   ],
   "date_published": "2026-11-18T15:35:14.477Z",
-  "date_updated": "2026-11-21T03:57:36.678Z",
+  "date_updated": "2026-12-23T20:06:09.778Z",
   "description": "Chamilo LMS 1.11.10 before 1.11.16 contains an unauthenticated SQL injection vulnerability in the searchOptionsFromTags function through the options parameter of extra_field.ajax.php. Attackers can send POST requests with a malicious JSON options array to inject SQL into the IN clause and extract database information. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "Chamilo LMS 1.11.10 < 1.11.16 SQL Injection via extra_field.ajax.php"
  },
  "CVE-2021-48022": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Rocket.Chat",
   "cna_vendor": "Rocket.Chat",
   "cvss_score": 8.7,
@@ -38602,12 +38602,12 @@
    "CWE-639"
   ],
   "date_published": "2026-11-18T15:35:13.795Z",
-  "date_updated": "2026-11-19T18:31:24.575Z",
+  "date_updated": "2026-12-23T20:06:11.183Z",
   "description": "Rocket.Chat versions 0.61.0 before 3.11.4, 3.12.x before 3.12.4 and 3.13.x before 3.13.2 contain a missing authorization vulnerability allowing unauthenticated attackers to read any room's messages via the livechat:loadHistory Meteor method. Attackers can mint a guest token through livechat:registerGuest and send POST requests to /api/v1/method.callAnon with a target rid parameter to retrieve message history without membership checks. Exploitation evidence was first observed by the Shadowserver Foundation on 2025-02-13.",
   "title": "Rocket.Chat < 3.13.2 Unauthenticated IDOR via livechat:loadHistory"
  },
  "CVE-2021-48023": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "E-cology",
   "cna_vendor": "Weaver Network Co., Ltd.",
   "cvss_score": 9.3,
@@ -38617,12 +38617,12 @@
    "CWE-434"
   ],
   "date_published": "2026-11-18T15:35:13.115Z",
-  "date_updated": "2026-11-18T17:48:31.955Z",
+  "date_updated": "2026-12-23T20:06:12.618Z",
   "description": "Weaver E-cology 9.0 contains an unrestricted file upload vulnerability in /page/exportImport/uploadOperation.jsp that allows unauthenticated attackers to upload arbitrary JSP files. Attackers can send a crafted multipart POST request with a JSP webshell written to /page/exportImport/fileTransfer/ to achieve remote code execution. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-20.",
   "title": "Weaver E-cology 9.0 Unrestricted File Upload via uploadOperation.jsp"
  },
  "CVE-2021-48025": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "OpenSNS",
   "cna_vendor": "Jiaxing Xiangtian Information Technology",
   "cvss_score": 9.3,
@@ -38632,12 +38632,12 @@
    "CWE-470"
   ],
   "date_published": "2026-11-18T15:35:12.433Z",
-  "date_updated": "2026-11-18T16:35:11.772Z",
+  "date_updated": "2026-12-23T20:06:14.018Z",
   "description": "OpenSNS 3.2.1 contains an unauthenticated code injection vulnerability in the shareBox method of ShareController that allows attackers to invoke arbitrary model methods via the query parameter. Attackers can send crafted GET requests to /index.php?s=weibo/Share/shareBox abusing parse_str and ShareModel::getInfo to reach Schedule::runSchedule and execute code through assert. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "OpenSNS 3.2.1 Unauthenticated RCE via weibo/Share/shareBox"
  },
  "CVE-2021-48026": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Zhongqing Naboo Education Cloud Platform",
   "cna_vendor": "Beijing Zhongqing Modern Technology",
   "cvss_score": 6.9,
@@ -38647,12 +38647,12 @@
    "CWE-306"
   ],
   "date_published": "2026-11-18T15:35:11.753Z",
-  "date_updated": "2026-11-21T03:56:32.263Z",
+  "date_updated": "2026-12-23T20:06:15.480Z",
   "description": "Zhongqing Naboo Education Cloud Platform builds through 2021-07-09 contain a missing authentication vulnerability in the /api/TeacherQuery/SearchTeacherInSiteWithPagerRecords endpoint that allows unauthenticated attackers to access sensitive teacher data. Attackers can send unauthenticated GET requests to this endpoint to retrieve user names, login names, and admin ids from the JSON response. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-11-15.",
   "title": "Zhongqing Naboo Education Cloud Platform Missing Authentication via TeacherQuery API"
  },
  "CVE-2021-48027": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "OTOBO",
   "cna_vendor": "Rother OSS",
   "cvss_score": 5.3,
@@ -38662,12 +38662,12 @@
    "CWE-601"
   ],
   "date_published": "2026-11-18T15:35:11.074Z",
-  "date_updated": "2026-11-19T18:29:53.786Z",
+  "date_updated": "2026-12-23T20:06:16.915Z",
   "description": "OTOBO 10.0.1 before 10.0.13 contains an open redirect vulnerability that allows unauthenticated attackers to redirect users by supplying arbitrary URLs to the ExternalURLJump action. Attackers can craft GET requests to /otobo/index.pl?Action=ExternalURLJump with a malicious URL parameter, which the ExternalURLJump.pm module redirects to without an allow-list check, enabling phishing attacks. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "Rother OSS OTOBO 10.0.1 < 10.0.13 Open Redirect via ExternalURLJump Action"
  },
  "CVE-2021-48028": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Open Journal Systems",
   "cna_vendor": "Public Knowledge Project",
   "cvss_score": 5.3,
@@ -38677,7 +38677,7 @@
    "CWE-601"
   ],
   "date_published": "2026-11-18T15:35:10.385Z",
-  "date_updated": "2026-11-18T17:48:40.171Z",
+  "date_updated": "2026-12-23T20:06:18.457Z",
   "description": "Open Journal Systems 2.1.0 before 3.0.0 contains an open redirect vulnerability that allows unauthenticated attackers to redirect users to external domains by abusing the source parameter. Attackers can send GET requests to /index.php/index/user/setLocale/<locale> with a source value beginning with '@', which UserHandler.inc.php appends to the server host, redirecting victims to attacker-controlled sites for phishing. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-12-05.",
   "title": "Open Journal Systems 2.1.0 < 3.0.0 Open Redirect via setLocale"
  },
@@ -46159,7 +46159,7 @@
   "title": "Weaver E-cology 8.0 / 9.0 SQL Injection via HrmCareerApplyPerView.jsp"
  },
  "CVE-2022-51021": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "NotificationX",
   "cna_vendor": "WPDeveloper",
   "cvss_score": 8.8,
@@ -46169,12 +46169,12 @@
    "CWE-89"
   ],
   "date_published": "2026-10-22T10:57:32.517Z",
-  "date_updated": "2026-10-23T21:15:37.175Z",
+  "date_updated": "2026-12-23T20:06:19.829Z",
   "description": "NotificationX plugin for WordPress 2.0.0 before 2.3.12 contains an unauthenticated SQL injection vulnerability that allows remote attackers to manipulate database queries by supplying an array-form 'id' parameter to /wp-json/notificationx/v1/notification/{id}. Attackers can pass id[1] with crafted SQL, such as time-based SLEEP payloads, along with an api_key derived from md5(home_url()), which flows unsanitized into Database::get_where_query to extract database contents. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-18.",
   "title": "NotificationX WordPress Plugin < 2.3.12 Unauthenticated SQL Injection via notification REST endpoint"
  },
  "CVE-2022-51022": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "YiShaAdmin",
   "cna_vendor": "liukuo362573",
   "cvss_score": 8.8,
@@ -46184,12 +46184,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:33.205Z",
-  "date_updated": "2026-11-03T16:20:23.419Z",
+  "date_updated": "2026-12-23T20:06:21.232Z",
   "description": "YiShaAdmin 2.2 through 3.1, fixed in commit 025b062, contains an unauthenticated path traversal vulnerability in the /admin/File/DownloadFile endpoint that allows attackers to read and delete arbitrary files via the filePath parameter. Attackers can send crafted GET requests with directory traversal sequences in filePath and set the delete parameter to read or remove system files like etc/passwd. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-20.",
   "title": "YiShaAdmin 3.1 Unauthenticated Path Traversal via DownloadFile endpoint"
  },
  "CVE-2022-51023": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "PHPOK",
   "cna_vendor": "PHPOK",
   "cvss_score": 8.8,
@@ -46199,12 +46199,12 @@
    "CWE-89"
   ],
   "date_published": "2026-10-22T10:57:33.897Z",
-  "date_updated": "2026-10-29T02:04:37.497Z",
+  "date_updated": "2026-12-23T20:06:22.712Z",
   "description": "PHPOK 4.5.000 before 5.4.081 contains an SQL injection vulnerability that allows unauthenticated attackers to manipulate ORDER BY clauses via the sort parameter. Attackers can send GET requests to /api.php?c=project&f=index with extractvalue payloads in sort to extract database information through error messages. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "PHPOK < 5.4.081 SQL Injection via api.php sort Parameter"
  },
  "CVE-2022-51024": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Kavita",
   "cna_vendor": "Kareadita",
   "cvss_score": 8.7,
@@ -46214,12 +46214,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:34.599Z",
-  "date_updated": "2026-10-29T11:17:48.365Z",
+  "date_updated": "2026-12-23T20:06:24.135Z",
   "description": "Kavita 0.5.2 before 0.5.4.1 contains a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files by supplying '../' sequences in the filename parameter. Attackers can send GET requests to /api/image/cover-upload with filename values like ../appsettings.json to retrieve configuration files outside the temp directory. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-18.",
   "title": "Kavita < 0.5.4.1 Unauthenticated Path Traversal via cover-upload Endpoint"
  },
  "CVE-2022-51025": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "WAPPLES",
   "cna_vendor": "Penta Security Systems",
   "cvss_score": 7.1,
@@ -46229,12 +46229,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:35.298Z",
-  "date_updated": "2026-10-23T21:15:30.156Z",
+  "date_updated": "2026-12-23T20:06:25.555Z",
   "description": "Penta Security WAPPLES 4.0.54.1, 5.0, and 6.0 contains a path traversal vulnerability that allows authenticated attackers to download arbitrary files via the name parameter of /webapi/file/transfer. Attackers can send GET requests with type=db_backup and ../ sequences in name to read files like /etc/passwd, and a hardcoded systemi account makes authentication effectively trivial. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Penta Security WAPPLES 4.0.54.1 / 5.0 / 6.0 Path Traversal via /webapi/file/transfer"
  },
  "CVE-2022-51027": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "MeterSphere",
   "cna_vendor": "FIT2CLOUD",
   "cvss_score": 9.3,
@@ -46244,12 +46244,12 @@
    "CWE-306"
   ],
   "date_published": "2026-11-18T15:35:09.696Z",
-  "date_updated": "2026-11-18T16:34:29.151Z",
+  "date_updated": "2026-12-23T20:06:27.118Z",
   "description": "MeterSphere versions 1.13.0 before 1.14.7 and 1.15.0 before 1.16.4 contain a pre-authentication code injection vulnerability due to the /plugin/** endpoints being exposed with anonymous access. Attackers can upload a malicious jar via POST /plugin/add and invoke it through POST /plugin/customMethod using the 'entry' and 'request' parameters, which are passed to Class.forName and method invocation for remote code execution. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "MeterSphere < 1.14.7 / 1.16.4 Pre-Auth RCE via /plugin/customMethod"
  },
  "CVE-2022-51028": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "CmsEasy",
   "cna_vendor": "CmsEasy",
   "cvss_score": 8.8,
@@ -46259,12 +46259,12 @@
    "CWE-89"
   ],
   "date_published": "2026-11-18T15:35:08.989Z",
-  "date_updated": "2026-11-21T03:52:56.351Z",
+  "date_updated": "2026-12-23T20:06:29.031Z",
   "description": "CmsEasy 7.7.5_20210919 contains an unauthenticated SQL injection vulnerability in the execsql_action function at /?case=crossall&act=execsql that executes attacker-supplied queries decrypted with the hardcoded key 'cmseasy_sql'. Attackers can send a crafted 'sql' parameter to run arbitrary SQL and dump the admin username and password hash. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-22.",
   "title": "CmsEasy 7.7.5_20210919 Unauthenticated SQL Injection via crossall execsql"
  },
  "CVE-2022-51029": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Synway SMG Gateway Management Software",
   "cna_vendor": "Synway Information Engineering Co., Ltd.",
   "cvss_score": 8.7,
@@ -46274,12 +46274,12 @@
    "CWE-22"
   ],
   "date_published": "2026-11-18T15:35:08.279Z",
-  "date_updated": "2026-11-19T18:18:21.389Z",
+  "date_updated": "2026-12-23T20:06:30.571Z",
   "description": "Synway SMG Gateway Management Software builds through 2022-03-15 contain a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files via the downfile parameter in /down.php. Attackers can send a multipart POST request to /down.php with a traversal path in downfile to retrieve sensitive files like /etc/passwd. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-20.",
   "title": "Synway SMG Gateway Management Software Unauthenticated File Read via down.php"
  },
  "CVE-2022-51030": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "QiboCMS",
   "cna_vendor": "Qibosoft",
   "cvss_score": 8.7,
@@ -46289,12 +46289,12 @@
    "CWE-22"
   ],
   "date_published": "2026-11-18T15:35:07.602Z",
-  "date_updated": "2026-11-18T17:48:48.382Z",
+  "date_updated": "2026-12-23T20:06:32.001Z",
   "description": "QiboCMS V7 contains an arbitrary file download vulnerability in inc/job/download.php that allows unauthenticated attackers to read files by supplying a base64-encoded url parameter to /do/job.php?job=download. Attackers can bypass the .php extension check using the Windows 'ph<' wildcard to download sensitive files such as configuration files containing database credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-18.",
   "title": "QiboCMS V7 Arbitrary File Download via job.php download endpoint"
  },
  "CVE-2022-51031": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "PMB",
   "cna_vendor": "PMB Services",
   "cvss_score": 5.1,
@@ -46304,12 +46304,12 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:35:06.924Z",
-  "date_updated": "2026-11-18T16:24:25.990Z",
+  "date_updated": "2026-12-23T20:06:33.396Z",
   "description": "PMB 7.3.1 before 7.3.15 and 7.4.x before 7.4.5 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject script through unescaped POST parameter names. Attackers can send crafted parameter names to opac_css/index.php extended_search, which empr.inc.php and languages.inc.php reflect into hidden form inputs to execute JavaScript. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "PMB < 7.3.15 / 7.4.5 Reflected XSS via OPAC POST Parameter Names"
  },
  "CVE-2022-51032": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "reddit-top-rss",
   "cna_vendor": "johnwarne",
   "cvss_score": 5.1,
@@ -46319,12 +46319,12 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:35:06.258Z",
-  "date_updated": "2026-11-21T03:53:28.632Z",
+  "date_updated": "2026-12-23T20:06:34.771Z",
   "description": "Reddit Top RSS through commit 5e38bfd contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the unescaped score GET parameter. Attackers can craft links with a score value that closes the input value attribute in html.php, executing JavaScript in victims' browsers. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Reddit Top RSS Reflected XSS via score Parameter in html.php"
  },
  "CVE-2022-51033": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "JoomBri Careers",
   "cna_vendor": "JoomBri",
   "cvss_score": 5.1,
@@ -46334,12 +46334,12 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:35:05.595Z",
-  "date_updated": "2026-11-19T18:14:38.030Z",
+  "date_updated": "2026-12-23T20:06:36.213Z",
   "description": "JoomBri Careers 3.3.0 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the 'keyword' parameter of the /for-jobseekers/search-jobs endpoint in com_jbcareers. Attackers can craft malicious URLs using an attribute-breakout payload with onfocus and autofocus to execute arbitrary JavaScript and steal session tokens or credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "JoomBri Careers 3.3.0 Reflected XSS via search-jobs keyword parameter"
  },
  "CVE-2022-51034": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Reservoir Safety Supervision Platform",
   "cna_vendor": "Tangshan Pingsheng Electronic Technology Development Co., Ltd.",
   "cvss_score": 8.8,
@@ -46349,12 +46349,12 @@
    "CWE-89"
   ],
   "date_published": "2026-11-18T15:35:04.935Z",
-  "date_updated": "2026-11-18T17:48:56.019Z",
+  "date_updated": "2026-12-23T20:06:37.610Z",
   "description": "Tangshan Pingsheng Reservoir Safety Supervision Platform builds through 2022-11-30 contain an unauthenticated SQL injection vulnerability in the simcardId parameter of /WebServices/SIMMaintainService.asmx/GetAllRechargeRecordsBySIMCardId. Attackers can send crafted POST requests with time-based MSSQL payloads to extract database information including user, version, and database name. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-07-30.",
   "title": "Reservoir Safety Supervision Platform SQL Injection via SIMMaintainService.asmx"
  },
  "CVE-2022-51035": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Senayan Library Management System",
   "cna_vendor": "SLiMS",
   "cvss_score": 5.1,
@@ -46364,12 +46364,12 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:35:04.241Z",
-  "date_updated": "2026-11-18T16:30:14.810Z",
+  "date_updated": "2026-12-23T20:06:38.970Z",
   "description": "SLiMS Senayan Library Management System 9.4.0 before 9.4.2 contains a reflected cross-site scripting vulnerability in the destination parameter of /index.php?p=member, which is echoed unmodified into the login form action attribute. Unauthenticated attackers can craft a malicious destination value to inject script and hijack PHPSESSID sessions of victims who access the link. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "SLiMS 9.4.0 < 9.4.2 Reflected XSS via member login destination parameter"
  },
  "CVE-2022-51036": {
-  "checked_at": "2026-12-17T21:42:26.498544+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Landray Office Automation (OA)",
   "cna_vendor": "Shenzhen Landray Software Co., Ltd.",
   "cvss_score": 9.3,
@@ -46380,7 +46380,7 @@
    "CWE-306"
   ],
   "date_published": "2026-12-17T19:05:50.343Z",
-  "date_updated": "2026-12-17T19:05:50.343Z",
+  "date_updated": "2026-12-23T20:41:28.428Z",
   "description": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-06-26 (UTC).",
   "title": "Landray OA Unauthenticated Remote Code Execution via treexml.tmpl"
  },
@@ -54350,7 +54350,7 @@
   "title": "Yonyou U8 Cloud Java Deserialization RCE via FileManageServlet"
  },
  "CVE-2023-54399": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "e-HR",
   "cna_vendor": "Hongjing",
   "cvss_score": 9.3,
@@ -54360,12 +54360,12 @@
    "CWE-89"
   ],
   "date_published": "2026-09-18T18:58:28.593Z",
-  "date_updated": "2026-09-21T20:48:30.092Z",
+  "date_updated": "2026-12-23T20:06:40.350Z",
   "description": "Hongjing e-HR before 8.2 contains a SQL injection vulnerability in the /servlet/codesettree endpoint where the categories query parameter is passed to a database query without sanitization after HRMS-encoding is stripped. An unauthenticated remote attacker can supply a crafted UNION SELECT payload to read arbitrary database content, including credential tables such as operuser. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "Hongjing e-HR < 8.2 SQL Injection via /servlet/codesettree"
  },
  "CVE-2023-54400": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Fumeng Cloud",
   "cna_vendor": "Fumasoft",
   "cvss_score": 9.3,
@@ -54375,12 +54375,12 @@
    "CWE-89"
   ],
   "date_published": "2026-09-29T15:13:10.616Z",
-  "date_updated": "2026-11-17T22:00:09.859Z",
+  "date_updated": "2026-12-23T20:06:41.811Z",
   "description": "Fumasoft Fumeng Cloud contains a SQL injection vulnerability in the AjaxMethod.ashx endpoint that allows unauthenticated remote attackers to inject arbitrary SQL through the Name parameter of the getEmpByname action without any authentication. Attackers can exploit UNION-based SQL injection techniques against the Microsoft SQL Server backend to extract, disclose, and modify database contents, with potential for further compromise of the underlying server. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-18.",
   "title": "Fumeng Cloud SQL Injection via AjaxMethod.ashx getEmpByname"
  },
  "CVE-2023-54402": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "iDocView",
   "cna_vendor": "iDocView",
   "cvss_score": 8.7,
@@ -54390,12 +54390,12 @@
    "CWE-918"
   ],
   "date_published": "2026-09-30T20:22:33.022Z",
-  "date_updated": "2026-11-17T22:00:10.562Z",
+  "date_updated": "2026-12-23T20:06:44.305Z",
   "description": "iDocView contains a server-side request forgery vulnerability in its /doc/upload endpoint that allows remote unauthenticated attackers to fetch arbitrary URLs by supplying a hardcoded default token value (testtoken) to bypass authentication. Attackers can exploit the unrestricted URL scheme handling, including file:// URIs, to read arbitrary local files such as operating-system and application configuration files, and to reach internal network hosts and services not otherwise accessible. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-03-26.",
   "title": "iDocView SSRF via /doc/upload Endpoint Hardcoded Token"
  },
  "CVE-2023-54403": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "U8 CRM",
   "cna_vendor": "Yonyou",
   "cvss_score": 8.7,
@@ -54405,7 +54405,7 @@
    "CWE-22"
   ],
   "date_published": "2026-09-30T20:25:40.223Z",
-  "date_updated": "2026-10-02T16:34:42.297Z",
+  "date_updated": "2026-12-23T20:06:45.695Z",
   "description": "Yonyou U8 CRM before V16.5 and V18 contains an arbitrary file read vulnerability in /ajax/getemaildata.php that allows unauthenticated attackers to bypass authentication using the DontCheckLogin=1 parameter and read arbitrary files via an unvalidated filePath parameter. Attackers can exploit this flaw to read sensitive files outside the web application directory, including configuration files containing database or service credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "Yonyou U8 CRM Arbitrary File Read via getemaildata.php"
  },
@@ -54425,7 +54425,7 @@
   "title": "H3C CVM Unauthenticated File Upload via fileUpload/upload Token"
  },
  "CVE-2023-54413": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "WPML Multilingual CMS",
   "cna_vendor": "OnTheGoSystems",
   "cvss_score": 5.1,
@@ -54435,12 +54435,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-22T10:57:35.997Z",
-  "date_updated": "2026-11-03T17:09:26.147Z",
+  "date_updated": "2026-12-23T20:06:47.082Z",
   "description": "WPML Multilingual CMS plugin for WordPress before 4.6.1 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject script by supplying crafted input in the wp_lang parameter. Attackers can lure users to /wp-login.php with a wp_lang value injecting an image input with an obfuscated onfocus handler to execute JavaScript in the victim's browser. Exploitation evidence was first observed by the Shadowserver Foundation on 2025-11-12.",
   "title": "WPML Multilingual CMS WordPress Plugin < 4.6.1 Reflected XSS via wp-login.php wp_lang"
  },
  "CVE-2023-54416": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Tiki Wiki CMS Groupware",
   "cna_vendor": "Tiki Software Community Association",
   "cvss_score": 5.1,
@@ -54450,12 +54450,12 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:35:03.482Z",
-  "date_updated": "2026-11-21T03:54:02.056Z",
+  "date_updated": "2026-12-23T20:06:48.506Z",
   "description": "Tiki Wiki CMS Groupware 12.12 through 12.14, 15.5 before 18.10, 19.0 before 21.9, 22.0 before 24.3, and 25.0 contain a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the objectId parameter of tiki-ajax_services.php. Attackers can send a crafted GET request with the comment controller and list action to execute arbitrary JavaScript and steal session tokens or credentials. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Tiki Wiki CMS Groupware < 25.1 Reflected XSS via tiki-ajax_services.php"
  },
  "CVE-2023-54417": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "nuxt",
   "cna_vendor": "Nuxt",
   "cvss_score": 8.7,
@@ -54465,12 +54465,12 @@
    "CWE-22"
   ],
   "date_published": "2026-11-18T15:35:02.785Z",
-  "date_updated": "2026-11-19T16:37:41.944Z",
+  "date_updated": "2026-12-23T20:06:49.909Z",
   "description": "Nuxt 3.0.0 before 3.4.2 contains a semi-arbitrary file read vulnerability in the vite-node dev server middleware that allows unauthenticated attackers to read files by supplying an absolute path as the moduleId. Attackers can send GET requests to /__nuxt_vite_node__/module/ with an absolute file path to read sensitive system files. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-19.",
   "title": "Nuxt 3.0.0 < 3.4.2 Unauthenticated File Read via vite-node Dev Server"
  },
  "CVE-2023-54418": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "nuxt",
   "cna_vendor": "Nuxt",
   "cvss_score": 8.7,
@@ -54480,12 +54480,12 @@
    "CWE-552"
   ],
   "date_published": "2026-11-18T15:35:02.094Z",
-  "date_updated": "2026-11-18T17:49:05.937Z",
+  "date_updated": "2026-12-23T20:06:51.496Z",
   "description": "Nuxt 3.0.0-rc.1 before 3.0.0-rc.13 contains an arbitrary file read vulnerability caused by the Vite dev server default setting vite.server.fs.strict=false. Unauthenticated attackers can request /_nuxt/@fs/<absolute path> with a raw query to read arbitrary files like /etc/passwd from the system. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-18.",
   "title": "Nuxt 3.0.0-rc.1 < 3.0.0-rc.13 Unauthenticated Arbitrary File Read via Vite Dev Server"
  },
  "CVE-2023-54419": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "nginxWebUI",
   "cna_vendor": "cym1102",
   "cvss_score": 9.3,
@@ -54495,12 +54495,12 @@
    "CWE-178"
   ],
   "date_published": "2026-11-18T15:35:01.446Z",
-  "date_updated": "2026-11-18T16:29:17.872Z",
+  "date_updated": "2026-12-23T20:06:53.797Z",
   "description": "nginxWebUI 3.0.0 before 3.5.8 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach the /AdminPage/conf/runCmd endpoint by using a case-variant path that evades the case-sensitive /adminPage/ login filter. Attackers can pass OS commands through the cmd parameter, which are executed via /bin/sh with insufficient filtering of & and $() characters, achieving remote code execution. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-14.",
   "title": "nginxWebUI 3.0.0 < 3.5.8 Authentication Bypass RCE via runCmd"
  },
  "CVE-2023-54420": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "LiveBOS",
   "cna_vendor": "Fujian Apex Software Co., Ltd.",
   "cvss_score": 8.7,
@@ -54510,12 +54510,12 @@
    "CWE-22"
   ],
   "date_published": "2026-11-18T15:35:00.786Z",
-  "date_updated": "2026-11-21T03:48:28.718Z",
+  "date_updated": "2026-12-23T20:06:55.260Z",
   "description": "LiveBOS builds through 2023-08-16 contain a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files via the imgName parameter in /feed/ShowImage.do using a ';.js.jsp' suffix bypass. Attackers can send crafted GET requests with directory traversal sequences in imgName to read system files such as /etc/passwd. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-30.",
   "title": "LiveBOS Unauthenticated Path Traversal File Read via ShowImage.do"
  },
  "CVE-2023-54421": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "phpLDAPadmin",
   "cna_vendor": "phpLDAPadmin",
   "cvss_score": 5.1,
@@ -54525,12 +54525,12 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:35:00.095Z",
-  "date_updated": "2026-11-19T14:13:58.572Z",
+  "date_updated": "2026-12-23T20:06:56.669Z",
   "description": "phpLDAPadmin 1.1.0 before 1.2.5 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the dn parameter of cmd.php?cmd=template_engine. Attackers can supply an unparseable dn value that pretty_print_dn returns unescaped in the 'No such entry' error, executing JavaScript in victims' browsers. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-10-23.",
   "title": "phpLDAPadmin 1.1.0 < 1.2.5 Reflected XSS via cmd.php dn Parameter"
  },
  "CVE-2023-54422": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "iDocView",
   "cna_vendor": "iDocView",
   "cvss_score": 9.3,
@@ -54540,12 +54540,12 @@
    "CWE-434"
   ],
   "date_published": "2026-11-18T15:34:59.422Z",
-  "date_updated": "2026-11-18T17:49:16.390Z",
+  "date_updated": "2026-12-23T20:06:58.079Z",
   "description": "iDocView before 13.10.1_20231115 contains an unrestricted file upload vulnerability in the /html/2word endpoint that allows unauthenticated attackers to write arbitrary files by supplying a malicious url parameter. Attackers can send a crafted GET request with the url parameter to download linked resources with an unsanitized path and unblocked .jsp extension, achieving remote code execution. Exploitation evidence was first observed by the Shadowserver Foundation on 2023-11-22.",
   "title": "iDocView < 13.10.1_20231115 Unrestricted File Upload RCE via /html/2word"
  },
  "CVE-2023-54424": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "JieLink+ Intelligent Terminal Operation Platform",
   "cna_vendor": "JIESHUN",
   "cvss_score": 8.7,
@@ -54555,12 +54555,12 @@
    "CWE-89"
   ],
   "date_published": "2026-11-30T18:35:35.243Z",
-  "date_updated": "2026-12-01T21:33:12.302Z",
+  "date_updated": "2026-12-23T20:06:59.427Z",
   "description": "JIESHUN JieLink+ Intelligent Terminal Operation Platform contains a SQL injection vulnerability that allows unauthenticated attackers to execute arbitrary SQL queries through the deviceId parameter of the /mobile/Remote/GetParkController endpoint. Attackers can send POST requests with crafted deviceId values using error-based techniques such as extractvalue() to extract database contents, including sensitive parking and user records. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-12-05.",
   "title": "JIESHUN JieLink+ Unauthenticated SQL Injection via GetParkController deviceId"
  },
  "CVE-2023-54425": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Phoenix Surveillance Platform",
   "cna_vendor": "Kedacom",
   "cvss_score": 9.3,
@@ -54570,7 +54570,7 @@
    "CWE-22"
   ],
   "date_published": "2026-11-30T18:35:44.965Z",
-  "date_updated": "2026-12-03T15:09:32.345Z",
+  "date_updated": "2026-12-23T20:07:00.814Z",
   "description": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers can send a multipart POST request with path traversal sequences in the uploadDir parameter and an arbitrary uploadName, such as a .php file with an image Content-Type, to place a web shell in the web root and execute arbitrary code on the server. Exploitation evidence was first observed by the Shadowserver Foundation on 2025-01-20.",
   "title": "Kedacom Phoenix Surveillance Platform Unauthenticated Arbitrary File Upload via upload_fcgi"
  },
@@ -65338,7 +65338,7 @@
   "title": "Yonyou U8 CRM SQL Injection via fillbacksettingedit.php"
  },
  "CVE-2024-58387": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Haiyue HCM Cloud",
   "cna_vendor": "Inspur",
   "cvss_score": 8.7,
@@ -65348,7 +65348,7 @@
    "CWE-22"
   ],
   "date_published": "2026-09-30T20:24:25.915Z",
-  "date_updated": "2026-11-17T22:00:19.087Z",
+  "date_updated": "2026-12-23T20:07:02.276Z",
   "description": "Inspur Haiyue HCM Cloud contains an arbitrary file read vulnerability in the /api/model_report/file/download endpoint that allows unauthenticated remote attackers to read arbitrary files by supplying unvalidated path parameters index and ext. Attackers can craft requests such as /api/model_report/file/download?index=/&ext=<path> to traverse the filesystem and disclose sensitive files including /etc/passwd, application database files, and system configuration files. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-11-04 .",
   "title": "Inspur HCM Cloud Arbitrary File Read via file/download Endpoint"
  },
@@ -65366,7 +65366,7 @@
   "title": null
  },
  "CVE-2024-58393": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Readymade Unilevel Ecommerce MLM",
   "cna_vendor": "i-Netsolution",
   "cvss_score": 8.8,
@@ -65376,12 +65376,12 @@
    "CWE-89"
   ],
   "date_published": "2026-10-22T10:57:36.699Z",
-  "date_updated": "2026-10-29T02:05:25.721Z",
+  "date_updated": "2026-12-23T20:07:03.754Z",
   "description": "i-Netsolution Readymade Unilevel Ecommerce MLM (2024-03-15 build) contains an SQL injection vulnerability that allows unauthenticated attackers to manipulate database queries through the 'id' parameter. Attackers can send GET requests to /product-details.php with boolean-based, stacked, or time-based SLEEP payloads in 'id' to extract database information. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-09-14.",
   "title": "i-Netsolution Readymade Unilevel Ecommerce MLM SQL Injection via product-details.php"
  },
  "CVE-2024-58394": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Retool",
   "cna_vendor": "Retool",
   "cvss_score": 5.1,
@@ -65391,12 +65391,12 @@
    "CWE-79"
   ],
   "date_published": "2026-10-22T10:57:37.409Z",
-  "date_updated": "2026-10-29T21:15:10.024Z",
+  "date_updated": "2026-12-23T20:07:05.215Z",
   "description": "Retool before 3.88.0 contains a cross-site scripting vulnerability that allows unauthenticated attackers to execute scripts by proxying malicious SVG files through /api/imageProxy. Attackers can supply an attacker-hosted SVG in the url parameter, which is served from the Retool origin without a Content Security Policy, executing JavaScript in victims' sessions. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-10-15.",
   "title": "Retool < 3.88.0 XSS via /api/imageProxy SVG Proxying"
  },
  "CVE-2024-58396": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "CPAS Audit Management System",
   "cna_vendor": "YouDataSum",
   "cvss_score": 8.7,
@@ -65406,12 +65406,12 @@
    "CWE-22"
   ],
   "date_published": "2026-10-22T10:57:38.109Z",
-  "date_updated": "2026-10-23T21:15:23.595Z",
+  "date_updated": "2026-12-23T20:07:06.656Z",
   "description": "YouDataSum CPAS Audit Management System V4 contains a path traversal vulnerability that allows unauthenticated attackers to read arbitrary files by manipulating the fileId parameter. Attackers can send GET requests to /cpasm4/plugInManController/downPlugs with ../ sequences in fileId to retrieve system files like /etc/passwd. Exploitation evidence was first observed by the Shadowserver Foundation on 2025-01-13.",
   "title": "YouDataSum CPAS Audit Management System V4 Path Traversal via downPlugs fileId"
  },
  "CVE-2024-58401": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Bagisto",
   "cna_vendor": "Webkul",
   "cvss_score": 5.1,
@@ -65421,12 +65421,12 @@
    "CWE-1336"
   ],
   "date_published": "2026-11-18T15:34:58.732Z",
-  "date_updated": "2026-11-18T16:28:43.640Z",
+  "date_updated": "2026-12-23T20:07:08.065Z",
   "description": "Bagisto 2.1.0 before 2.2.1 contains a client-side template injection vulnerability in the search page where the 'query' parameter is rendered unescaped inside a Vue app root. Unauthenticated attackers can send crafted VueJS template expressions to the /bagisto-common/search endpoint via the 'query' parameter to execute arbitrary JavaScript in victims' browsers. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-07-30.",
   "title": "Bagisto 2.1.0 < 2.2.1 Client-Side Template Injection via search query"
  },
  "CVE-2024-58402": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Azon Dominator",
   "cna_vendor": "DevWebister",
   "cvss_score": 8.8,
@@ -65436,12 +65436,12 @@
    "CWE-89"
   ],
   "date_published": "2026-11-18T15:34:58.044Z",
-  "date_updated": "2026-11-21T03:55:07.594Z",
+  "date_updated": "2026-12-23T20:07:09.535Z",
   "description": "Azon Dominator releases through 2024-06-03 contain an SQL injection vulnerability that allows unauthenticated attackers to manipulate database queries through the cid parameter in /fetch_products.php. Attackers can send crafted POST requests with boolean-based or time-based blind payloads to extract sensitive database information. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-07-30.",
   "title": "Azon Dominator SQL Injection via fetch_products.php cid parameter"
  },
  "CVE-2024-58403": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "AnyShare",
   "cna_vendor": "Shanghai Aishu Information Technology Co., Ltd.",
   "cvss_score": 8.7,
@@ -65451,7 +65451,7 @@
    "CWE-306"
   ],
   "date_published": "2026-11-18T15:34:57.361Z",
-  "date_updated": "2026-11-19T14:12:37.307Z",
+  "date_updated": "2026-12-23T20:07:10.953Z",
   "description": "AnyShare builds through 2024-11 contain a missing authentication vulnerability in the /api/ShareMgnt/Usrm_GetAllUsers endpoint that exposes user records including password fields. Attackers can send unauthenticated POST requests with a [start,limit] body to retrieve usernames, passwords, and department information for all users. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-12-25.",
   "title": "AnyShare Information Disclosure via Usrm_GetAllUsers Endpoint"
  },
@@ -74577,7 +74577,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-23T18:32:45.196965+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -77111,7 +77111,7 @@
   "title": "Flowise - Arbitrary File Access via Missing Chat Flow ID Validation"
  },
  "CVE-2025-71434": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "E-cology",
   "cna_vendor": "Weaver Network Co., Ltd.",
   "cvss_score": 8.8,
@@ -77121,7 +77121,7 @@
    "CWE-89"
   ],
   "date_published": "2026-10-22T10:57:38.815Z",
-  "date_updated": "2026-11-03T17:14:02.932Z",
+  "date_updated": "2026-12-23T20:07:12.460Z",
   "description": "Weaver E-cology 8.0, 9.0, and 10.0 prior to 10.76 contains an unauthenticated SQL injection vulnerability in the /api/doc/out/more/list endpoint via the elementmore parameter with srcType=2. Attackers can inject SQL through doc_datefrom/doc_dateto fields and read results via /api/ec/dev/table/counts to extract database information. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-07-19.",
   "title": "Weaver E-cology < 10.76 Unauthenticated SQL Injection via doc/out/more/list"
  },
@@ -79414,6 +79414,21 @@
   "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikRentCar vikrentcar allows Stored XSS.This issue affects VikRentCar: from n/a through 1.4.8.",
   "title": "WordPress VikRentCar plugin <= 1.4.8 - Cross Site Scripting (XSS) vulnerability"
  },
+ "CVE-2026-114410": {
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
+  "cna_product": "ShortPixel Image Optimizer",
+  "cna_vendor": "Unknown",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": [
+   "CWE-502"
+  ],
+  "date_published": "2026-12-23T06:00:10.037Z",
+  "date_updated": "2026-12-23T06:00:10.037Z",
+  "description": "The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not re-serialize a value after rewriting it in its database-wide URL replacer, allowing a user with Subscriber-level access to store a crafted serialized string that the replacer converts into a raw serialized object, which WordPress then instantiates when the metadata is later read, resulting in PHP object injection.",
+  "title": "ShortPixel Image Optimizer 6.5.6 - 6.6.1 - Subscriber+ PHP Object Injection via URL Replacer"
+ },
  "CVE-2026-114432": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Contact Form 7",
@@ -80420,7 +80435,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-23T18:32:45.196965+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -81009,7 +81024,7 @@
   "title": null
  },
  "CVE-2026-125615": {
-  "checked_at": "2026-12-23T20:06:05.962521+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Movable Type; Movable Type Advanced; Movable Type Premium; Movable Type Premium Advanced Edition; PowerCMS",
   "cna_vendor": "Six Apart Ltd.; Alfasado Inc.",
   "cvss_score": 9.3,
@@ -81019,7 +81034,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-01T07:37:36.603Z",
-  "date_updated": "2026-12-23T18:43:56.262Z",
+  "date_updated": "2026-12-23T20:58:24.339Z",
   "description": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
   "title": null
  },
@@ -81250,7 +81265,7 @@
   "title": "Ninja Forms - File Uploads <= 3.3.36 - Unauthenticated Arbitrary File Deletion via 'files[].data.file_path' Parameter via 'extra.saveProgress'"
  },
  "CVE-2026-126751": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Retool",
   "cna_vendor": "Retool",
   "cvss_score": 5.1,
@@ -81260,12 +81275,12 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:34:56.727Z",
-  "date_updated": "2026-11-18T17:49:25.086Z",
+  "date_updated": "2026-12-23T20:07:13.871Z",
   "description": "Retool versions 3.253.0 before 3.253.19, 3.254.0 before 3.284.12, and 3.285.0 before 3.300.4 contain a DOM-based cross-site scripting vulnerability in the custom-component-collections.html postMessage handler that imports received code without origin validation. Unauthenticated attackers can send crafted postMessage events that load attacker-controlled code via data:text/javascript URIs to execute arbitrary JavaScript in the victim's context. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-04-22.",
   "title": "Retool < 3.300.4 DOM XSS via custom-component-collections.html postMessage"
  },
  "CVE-2026-126752": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Dagu",
   "cna_vendor": "dagu-org",
   "cvss_score": 9.3,
@@ -81275,12 +81290,12 @@
    "CWE-306"
   ],
   "date_published": "2026-11-18T15:34:56.020Z",
-  "date_updated": "2026-11-18T16:27:23.554Z",
+  "date_updated": "2026-12-23T20:07:15.345Z",
   "description": "Dagu 1.23.0 before 2.0.0 defaults auth.mode to none, allowing unauthenticated attackers to execute OS commands through the /api/v2/dag-runs endpoint. Attackers can send a POST request with an inline spec defining steps containing arbitrary shell commands to achieve remote code execution. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-03-11.",
   "title": "Dagu 1.23.0 < 2.0.0 Unauthenticated RCE via /api/v2/dag-runs"
  },
  "CVE-2026-126753": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "LimeSurvey",
   "cna_vendor": "LimeSurvey",
   "cvss_score": 5.3,
@@ -81290,12 +81305,12 @@
    "CWE-601"
   ],
   "date_published": "2026-11-18T15:34:55.291Z",
-  "date_updated": "2026-11-21T03:42:24.206Z",
+  "date_updated": "2026-12-23T20:07:16.843Z",
   "description": "LimeSurvey 6.5.0 before 6.16.11 contains an open redirect vulnerability that allows unauthenticated attackers to redirect users by supplying arbitrary values to the url parameter. Attackers can send crafted GET requests to index.php?r=editorLink, where EditorLinkController concatenates url and route unvalidated, redirecting victims to attacker-controlled sites for phishing. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-03-20.",
   "title": "LimeSurvey 6.5.0 < 6.16.11 Open Redirect via editorLink url Parameter"
  },
  "CVE-2026-126754": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "cPanel & WHM",
   "cna_vendor": "cPanel, L.L.C.",
   "cvss_score": 5.1,
@@ -81305,12 +81320,12 @@
    "CWE-79"
   ],
   "date_published": "2026-11-18T15:34:54.591Z",
-  "date_updated": "2026-11-19T14:11:40.651Z",
+  "date_updated": "2026-12-23T20:07:18.279Z",
   "description": "cPanel & WHM 11.134.0.13 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the mpidentity parameter of /mailman/listinfo. Attackers can send crafted requests with a script-context breakout payload in mpidentity to execute arbitrary JavaScript in the victim's browser. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-06-08.",
   "title": "cPanel & WHM 11.134.0.13 Reflected XSS via mailman listinfo mpidentity"
  },
  "CVE-2026-126755": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "ArangoDB",
   "cna_vendor": "ArangoDB",
   "cvss_score": 9.3,
@@ -81320,7 +81335,7 @@
    "CWE-288"
   ],
   "date_published": "2026-11-18T15:34:53.889Z",
-  "date_updated": "2026-11-18T17:49:40.127Z",
+  "date_updated": "2026-12-23T20:07:19.682Z",
   "description": "ArangoDB before 3.12.11 contains an authentication bypass vulnerability caused by a parser differential between the raw path authentication gate and the URL-decoded dispatch logic. Attackers can send requests with a %5f-encoded leading underscore to endpoints like /_db/_system/%5fapi/simple/first-example to reach /_api/* actions as superuser without authentication. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-09-16.",
   "title": "ArangoDB < 3.12.11 Authentication Bypass via URL-Encoded Underscore"
  },
@@ -83142,7 +83157,7 @@
   "title": "F5 AI Guardrails and Red Team Vulnerability"
  },
  "CVE-2026-144980": {
-  "checked_at": "2026-12-23T20:06:05.962521+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Movable Type; Movable Type Advanced; Movable Type Premium; Movable Type Premium Advanced Edition",
   "cna_vendor": "Six Apart Ltd.",
   "cvss_score": 8.7,
@@ -83152,7 +83167,7 @@
    "CWE-203"
   ],
   "date_published": "2026-12-23T05:51:56.575Z",
-  "date_updated": "2026-12-23T18:43:56.438Z",
+  "date_updated": "2026-12-23T20:58:24.649Z",
   "description": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
   "title": null
  },
@@ -84182,7 +84197,7 @@
   "title": "Custom Block Builder \u2013 Lazy Blocks <= 4.2.0 - Authenticated (Contributor+) Remote Code Execution"
  },
  "CVE-2026-156441": {
-  "checked_at": "2026-12-23T20:06:05.962521+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "CatDV",
   "cna_vendor": "Quantum",
   "cvss_score": 9.1,
@@ -84192,12 +84207,12 @@
    "CWE-306"
   ],
   "date_published": "2026-12-21T01:45:39.178Z",
-  "date_updated": "2026-12-23T18:43:56.095Z",
+  "date_updated": "2026-12-23T20:58:23.985Z",
   "description": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
   "title": null
  },
  "CVE-2026-156442": {
-  "checked_at": "2026-12-23T20:06:05.962521+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "CatDV",
   "cna_vendor": "Quantum",
   "cvss_score": 7.7,
@@ -84207,7 +84222,7 @@
    "CWE-89"
   ],
   "date_published": "2026-12-21T01:54:01.954Z",
-  "date_updated": "2026-12-23T18:43:55.952Z",
+  "date_updated": "2026-12-23T20:58:23.664Z",
   "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
   "title": null
  },
@@ -87853,7 +87868,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-23T18:32:45.196965+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88171,7 +88186,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-23T18:32:45.196965+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88321,7 +88336,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-23T18:32:45.196965+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -90569,6 +90584,21 @@
   "description": "FreePBX is an open source IP PBX. Prior to versions 16.0.10 and 17.0.5, a critical vulnerability exists in the sound language upload and conversion functionality that allows an authenticated attacker to perform arbitrary file writes, leading directly to remote code execution (RCE). Authentication with a known username is required. The vulnerability stems from insufficient path sanitization in the file conversion process, enabling path traversal attacks that place malicious PHP files in the web server's root directory. This issue has been patched in versions 16.0.10 and 17.0.5.",
   "title": "FreePBX: Authenticated Remote Code Execution via File Upload and Convert in Soundlang Module"
  },
+ "CVE-2026-54814": {
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
+  "cna_product": "Motors",
+  "cna_vendor": "StylemixThemes",
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-98"
+  ],
+  "date_published": "2026-06-17T13:41:12.426Z",
+  "date_updated": "2026-12-23T21:26:30.106Z",
+  "description": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in StylemixThemes Motors motors-car-dealership-classified-listings allows PHP Local File Inclusion.This issue affects Motors: from n/a through 1.4.109.",
+  "title": "WordPress Motors plugin <= 1.4.109 - Local File Inclusion vulnerability"
+ },
  "CVE-2026-54825": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "wpDataTables",
@@ -92522,7 +92552,7 @@
   "title": null
  },
  "CVE-2026-72772": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "n8n",
   "cna_vendor": "n8n-io",
   "cvss_score": 8.9,
@@ -92532,7 +92562,7 @@
    "CWE-640"
   ],
   "date_published": "2026-08-11T12:17:11.295Z",
-  "date_updated": "2026-10-29T21:16:45.174Z",
+  "date_updated": "2026-12-23T22:31:49.769Z",
   "description": "n8n before 2.32.1 (and before 2.31.5) is vulnerable to account takeover via the Token Exchange Embed Login feature. When a validly-signed incoming token was matched to a local account by its email claim, the service did not verify that the email claim was verified, nor that the trusted key's permitted role ceiling covered that account. As a result, anyone able to obtain a token accepted by a configured trusted key (for example, a trusted issuer emitting unverified email addresses) could authenticate as any existing user and gain full account control. This issue only affects instances where the embed login feature is enabled and at least one trusted key source is configured.",
   "title": "n8n before 2.32.1 Authentication Bypass via Token Exchange"
  },
@@ -94758,7 +94788,7 @@
   "title": "Dolibarr 23.0.4 < 24.0.1 Authorization Bypass via hashp Parameter in document.php"
  },
  "CVE-2026-89026": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Issabel Framework",
   "cna_vendor": "Issabel Foundation",
   "cvss_score": 9.3,
@@ -94768,7 +94798,7 @@
    "CWE-321"
   ],
   "date_published": "2026-09-15T16:41:39.363Z",
-  "date_updated": "2026-09-17T19:27:44.069Z",
+  "date_updated": "2026-12-23T20:07:21.057Z",
   "description": "The Issabel Framework, the web framework supporting Issabel PBX software, before commit b97dbaf contains a hard-coded HS256 JWT signing key in the pbxapi index.php file that is identical across every installation, allowing unauthenticated remote attackers to forge valid bearer tokens. Attackers can use the forged token to call the manager originate endpoint with the System application parameter, causing Asterisk to execute arbitrary OS commands as the Asterisk user. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-09-09.",
   "title": "Issabel Framework Hard-coded JWT Key RCE via pbxapi/manager/originate"
  },
@@ -95298,6 +95328,21 @@
   "date_updated": "2026-09-23T18:46:50.982Z",
   "description": "Authorization Bypass Through User-Controlled Key vulnerability in YITH YITH WooCommerce Request A Quote allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects YITH WooCommerce Request A Quote: from n/a before 4.46.1.",
   "title": "WordPress YITH WooCommerce Request A Quote plugin < 4.46.1 - Insecure Direct Object References (IDOR) vulnerability"
+ },
+ "CVE-2026-95606": {
+  "checked_at": "2026-12-24T01:09:14.967999+00:00",
+  "cna_product": "The Events Calendar",
+  "cna_vendor": "Liquid Web / StellarWP",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-502"
+  ],
+  "date_published": "2026-10-07T17:07:23.189Z",
+  "date_updated": "2026-12-23T21:25:46.475Z",
+  "description": "Deserialization of Untrusted Data vulnerability in Liquid Web / StellarWP The Events Calendar the-events-calendar allows Object Injection.This issue affects The Events Calendar: from n/a through 6.17.4.",
+  "title": "WordPress The Events Calendar plugin <= 6.17.4 - PHP Object Injection vulnerability"
  },
  "CVE-2026-95610": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
