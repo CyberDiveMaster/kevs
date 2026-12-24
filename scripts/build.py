@@ -271,6 +271,9 @@ def main():
     # The day Shadowserver's list is for. A build that could not fetch the
     # list keeps the day of the one it is showing.
     shadowserver_observed_on = fetch_shadowserver.observed_on or previous_meta.get("shadowserver_observed_on")
+    # Where the list came from: Shadowserver's Dashboard, or CIRCL's mirror
+    # of it (about a day behind) when the Dashboard could not be read.
+    shadowserver_via = fetch_shadowserver.via or previous_meta.get("shadowserver_via")
 
     all_cve_ids = sorted(set(cisa) | set(enisa) | set(circl) | set(vulncheck) | set(shadowserver))
     print(f"Union: {len(all_cve_ids)} unique CVEs")
@@ -394,6 +397,8 @@ def main():
         # The day Shadowserver's list is for: the latest day a row's
         # shadowserver_last_seen could be.
         "shadowserver_observed_on": shadowserver_observed_on,
+        # "dashboard" or "mirror" (see fetch_shadowserver.py).
+        "shadowserver_via": shadowserver_via,
         # When each source (the catalogs, and "epss") was last
         # actually fetched, and the ones this build could not fetch and
         # shows as they were then (normally none). The viewer says so

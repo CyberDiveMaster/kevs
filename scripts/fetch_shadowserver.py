@@ -50,6 +50,17 @@ Where it is read from
    -- an attack that was seen has been seen -- and a date, once given, is
    only ever replaced by an earlier one.
 
+When the Dashboard cannot be read
+---------------------------------
+The list is then the mirror's, about a day behind (see `via`). This is
+not a rare case: on GitHub's hosted runners, where the scheduled build
+runs, the Dashboard could not be reached when this was first deployed.
+The run of 2026-12-24 01:02 UTC had all three of its connection attempts
+time out (ConnectTimeout), while the same request from an office network
+at 01:14 UTC was answered in ten seconds. The Dashboard is still tried
+first on every run, briefly (DASHBOARD_TIMEOUT, DASHBOARD_TRIES), so that
+its list is used wherever and whenever it can be reached.
+
 What the date is
 ----------------
 date_added is the first day Shadowserver's honeypots saw the vulnerability
@@ -77,6 +88,12 @@ DASHBOARD_HEADERS = {"Accept": "application/json", "Accept-Language": "en"}
 # has changed (or has started cutting the list to its top 100): better to
 # keep the previous build's entries than to take a fragment for the list.
 MIN_ROWS = 500
+# (seconds to connect, seconds to answer) and how many times to try. Kept
+# short on the connecting side: where the Dashboard cannot be reached at
+# all, every run pays this before it turns to the mirror -- 3 tries of
+# 120s each made the first run with this source six minutes longer.
+DASHBOARD_TIMEOUT = (15, 120)
+DASHBOARD_TRIES = 2
 
 MIRROR_URL = "https://vulnerability.circl.lu/api/kev/"
 MIRROR_PER_PAGE = 1000
@@ -91,9 +108,11 @@ _LIST_DAY = re.compile(r"Showing results for\s+(\d{4}-\d{2}-\d{2})")
 # build.py hands fetch() what the previous build had for this catalog.
 REMEMBERS = True
 
-# Set by fetch(): the day the Dashboard's list is for ("YYYY-MM-DD") --
-# the latest day anything on it could have been seen.
+# Set by fetch(): the day the list is for ("YYYY-MM-DD") -- the latest day
+# anything on it could have been seen -- and where the list came from:
+# "dashboard", or "mirror" when the Dashboard could not be read.
 observed_on = None
+via = None
 
 
 def _day(text):
@@ -193,7 +212,8 @@ def parse_dashboard(payload):
 
 
 def fetch_dashboard():
-    return parse_dashboard(get_json(DASHBOARD_URL, headers=DASHBOARD_HEADERS, params=DASHBOARD_PARAMS, timeout=120))
+    return parse_dashboard(get_json(DASHBOARD_URL, headers=DASHBOARD_HEADERS, params=DASHBOARD_PARAMS,
+                                    retries=DASHBOARD_TRIES, timeout=DASHBOARD_TIMEOUT))
 
 
 def fetch_mirror():
@@ -264,28 +284,47 @@ def fetch(previous=None):
     """See merge() for what comes back. `previous` is the same thing from
     the previous build ({} or None on the first one).
 
-    Raises when the Dashboard cannot be read: build.py then keeps the
-    previous build's entries as they are. The mirror failing only costs
-    the dates it would have added, so the list is built without it."""
-    global observed_on
+    The Dashboard and the mirror are both asked. With both, the Dashboard
+    decides what is listed and the mirror adds the first-seen days. With
+    the Dashboard alone, CVEs new to the list are dated by their row
+    until the mirror can be read again. With the mirror alone, the list is
+    the mirror's, about a day behind. With neither, this raises, and
+    build.py keeps the previous build's entries as they are."""
+    global observed_on, via
     previous = previous or {}
-    listed, day = fetch_dashboard()
+    listed, day, dashboard_error = {}, None, None
+    try:
+        listed, day = fetch_dashboard()
+    except Exception as exc:  # noqa: BLE001 -- whatever went wrong, the mirror is next
+        dashboard_error = exc
     try:
         mirror = fetch_mirror()
         if not mirror:
             raise RuntimeError("the mirror came back empty")
     except Exception as exc:  # noqa: BLE001 -- whatever went wrong, the answer is the same
+        if dashboard_error is not None:
+            raise dashboard_error from exc
         # The kind of error only: workflow annotations are public.
         print(f"::warning::Shadowserver's first-seen dates could not be read from CIRCL's mirror "
               f"({type(exc).__name__}); CVEs new to the list are dated by the Dashboard alone until it can be read again")
         mirror = {}
-    observed_on = day
     result = merge(listed, day, mirror, previous)
-    new = sorted(cve_id for cve_id in listed if cve_id not in previous) if previous else []
-    print(f"  Dashboard: {len(listed)} CVEs seen in the 90 days to {day}; "
-          f"mirror: {len(mirror)}; kept from the previous build only: "
-          f"{sum(1 for c in result if c not in listed and c not in mirror)}"
-          + (f"; new to the list: {', '.join(new[:20])}{' ...' if len(new) > 20 else ''}" if new else ""))
+    if dashboard_error is None:
+        via = "dashboard"
+        new = sorted(cve_id for cve_id in listed if cve_id not in previous) if previous else []
+        print(f"  Dashboard: {len(listed)} CVEs seen in the 90 days to {day}; "
+              f"mirror: {len(mirror)}; kept from the previous build only: "
+              f"{sum(1 for c in result if c not in listed and c not in mirror)}"
+              + (f"; new to the list: {', '.join(new[:20])}{' ...' if len(new) > 20 else ''}" if new else ""))
+    else:
+        # Not a warning: where the Dashboard cannot be reached, this is
+        # what every run does, and meta.json says so (shadowserver_via).
+        via = "mirror"
+        day = max((entry["last_seen"] for entry in result.values() if entry["last_seen"]), default=None)
+        print(f"  Dashboard could not be read ({type(dashboard_error).__name__}); "
+              f"the list is CIRCL's mirror of it: {len(mirror)} CVEs, latest sighting {day}; "
+              f"kept from the previous build only: {sum(1 for c in result if c not in mirror)}")
+    observed_on = day
     return result
 
 
