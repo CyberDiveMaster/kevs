@@ -46369,7 +46369,7 @@
   "title": "SLiMS 9.4.0 < 9.4.2 Reflected XSS via member login destination parameter"
  },
  "CVE-2022-51036": {
-  "checked_at": "2026-12-24T01:09:14.967999+00:00",
+  "checked_at": "2026-12-25T09:47:10.382291+00:00",
   "cna_product": "Landray Office Automation (OA)",
   "cna_vendor": "Shenzhen Landray Software Co., Ltd.",
   "cvss_score": 9.3,
@@ -46380,7 +46380,7 @@
    "CWE-306"
   ],
   "date_published": "2026-12-17T19:05:50.343Z",
-  "date_updated": "2026-12-23T20:41:28.428Z",
+  "date_updated": "2026-12-25T03:20:25.507Z",
   "description": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-06-26 (UTC).",
   "title": "Landray OA Unauthenticated Remote Code Execution via treexml.tmpl"
  },
@@ -74592,7 +74592,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-25T01:00:41.662254+00:00",
+  "checked_at": "2026-12-25T09:47:10.382291+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -80480,7 +80480,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-25T01:00:41.662254+00:00",
+  "checked_at": "2026-12-25T09:47:10.382291+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88019,7 +88019,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-25T01:00:41.662254+00:00",
+  "checked_at": "2026-12-25T09:47:10.382291+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88337,7 +88337,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-25T01:00:41.662254+00:00",
+  "checked_at": "2026-12-25T09:47:10.382291+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88487,7 +88487,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-25T01:00:41.662254+00:00",
+  "checked_at": "2026-12-25T09:47:10.382291+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
