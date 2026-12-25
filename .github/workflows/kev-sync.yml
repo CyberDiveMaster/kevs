@@ -15,6 +15,16 @@ on:
     # often skipped: it was 12 of the 41 that ran in the two weeks to
     # 2026-12-11.
     - cron: "30 14 * * *"
+    # One more run a day -- 01:17 UTC, a quarter of an hour after CIRCL's
+    # vulnerability-lookup records the day's Shadowserver entries (01:00
+    # UTC; see scripts/fetch_shadowserver.py). While the Dashboard cannot
+    # be reached from GitHub's hosted runners, that copy is where the
+    # Shadowserver column comes from, and the runs GitHub actually starts
+    # leave a gap here: in the four weeks to 2026-12-25 the first run
+    # after 01:00 UTC started 2.8 hours later (median; 11.6 hours at
+    # worst). Not on the hour: GitHub's documentation names the start of
+    # every hour as a time when scheduled runs are delayed or dropped.
+    - cron: "17 1 * * *"
   workflow_dispatch: {}
 
 concurrency:
