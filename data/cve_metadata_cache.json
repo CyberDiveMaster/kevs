@@ -82505,6 +82505,22 @@
   "description": "A vulnerability was determined in Tenda RX3 16.03.13.11_multi. Impacted is the function R7WebsSecurityHandler of the component httpd. Executing a manipulation can lead to improper authentication. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.",
   "title": "Tenda RX3 httpd R7WebsSecurityHandler improper authentication"
  },
+ "CVE-2026-136549": {
+  "checked_at": "2026-12-26T09:19:32.307490+00:00",
+  "cna_product": "RX3",
+  "cna_vendor": "Tenda",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-77",
+   "CWE-74"
+  ],
+  "date_published": "2026-11-25T05:30:17.472Z",
+  "date_updated": "2026-12-01T15:15:46.526Z",
+  "description": "A security flaw has been discovered in Tenda RX3 16.03.13.11_multi. The impacted element is the function formSetSafeWanWebMan of the file /goform/SetRemoteWebCfg. The manipulation of the argument remoteIp results in command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.",
+  "title": "Tenda RX3 SetRemoteWebCfg formSetSafeWanWebMan command injection"
+ },
  "CVE-2026-136716": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Drupal core",
