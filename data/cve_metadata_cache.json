@@ -55223,7 +55223,7 @@
   "title": null
  },
  "CVE-2023-7028": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-26T07:19:45.491337+00:00",
   "cna_product": "GitLab",
   "cna_vendor": "GitLab",
   "cvss_score": 10,
@@ -55233,7 +55233,7 @@
    "CWE-640"
   ],
   "date_published": "2024-01-12T13:56:41.726Z",
-  "date_updated": "2026-08-15T04:10:51.207Z",
+  "date_updated": "2026-12-26T04:09:22.878Z",
   "description": "An issue has been discovered in GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6, 16.2 prior to 16.2.9, 16.3 prior to 16.3.7, 16.4 prior to 16.4.5, 16.5 prior to 16.5.6, 16.6 prior to 16.6.4, and 16.7 prior to 16.7.2 in which user account password reset emails could be delivered to an unverified email address.",
   "title": "Weak Password Recovery Mechanism for Forgotten Password in GitLab"
  },
@@ -74592,7 +74592,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-26T00:48:56.051368+00:00",
+  "checked_at": "2026-12-26T07:19:45.491337+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -79063,6 +79063,21 @@
   "description": "The Ninja Forms \u2013 Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'formData.extra' parameter in all versions up to, and including, 3.15.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The nf_ajax_submit endpoint issues a valid nonce to any requester on failure, effectively neutralizing the nonce check and making exploitation trivially achievable in a single unauthenticated request.",
   "title": "Ninja Forms <= 3.15.5 - Unauthenticated Stored Cross-Site Scripting via 'extra' Parameter via Metadata Key Normalization"
  },
+ "CVE-2026-110245": {
+  "checked_at": "2026-12-26T07:19:45.491337+00:00",
+  "cna_product": "Langflow OSS",
+  "cna_vendor": "IBM",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-287"
+  ],
+  "date_published": "2026-10-29T15:15:02.023Z",
+  "date_updated": "2026-11-04T01:18:05.107Z",
+  "description": "IBM Langflow OSS 1.0.0 through 1.12.4 could allow a remote attacker to obtain sensitive information due to improper authentication.",
+  "title": "Langflow OSS is affected by multiple vulnerabilities"
+ },
  "CVE-2026-110372": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "OttoKit",
@@ -80480,7 +80495,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-26T00:48:56.051368+00:00",
+  "checked_at": "2026-12-26T07:19:45.491337+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88019,7 +88034,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-26T00:48:56.051368+00:00",
+  "checked_at": "2026-12-26T07:19:45.491337+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88337,7 +88352,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-26T00:48:56.051368+00:00",
+  "checked_at": "2026-12-26T07:19:45.491337+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88487,7 +88502,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-26T00:48:56.051368+00:00",
+  "checked_at": "2026-12-26T07:19:45.491337+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -93697,6 +93712,21 @@
   "description": "OS Command Injection Remote Code Execution Vulnerability in API in Progress ADC Products allows an un-authenticated attacker to execute arbitrary commands on the LoadMaster appliance by exploiting unsanitized input in multiple command endpoints",
   "title": "OS Command Injection Remote Code Execution Vulnerability in Progress LoadMaster, ECS Connection Manager, Object Scale Connection Manager & MOVEit WAF"
  },
+ "CVE-2026-80428": {
+  "checked_at": "2026-12-26T07:19:45.491337+00:00",
+  "cna_product": "ILIAS",
+  "cna_vendor": "ILIAS-eLearning e.V.",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-502"
+  ],
+  "date_published": "2026-08-26T15:44:55.917Z",
+  "date_updated": "2026-09-30T16:39:08.178Z",
+  "description": "ILIAS before versions 9.22, 10.10, and 11.3 contains an unauthenticated PHP object injection vulnerability that allows unauthenticated attackers to execute arbitrary code by injecting serialized objects through the LTI authentication endpoint and triggering deserialization via the Shibboleth back-channel logout endpoint. Attackers can write arbitrary serialized objects into session storage, then exploit an available POP gadget through the logout endpoint's unrestricted deserialization to write attacker-controlled PHP content to a web-accessible path and achieve remote code execution as the web server user.",
+  "title": "ILIAS PHP Object Injection via Shibboleth Logout"
+ },
  "CVE-2026-8054": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "dotCMS Core",
@@ -93771,6 +93801,21 @@
   "date_updated": "2026-11-03T15:07:08.414Z",
   "description": "The CryptoPayment Gateway WordPress plugin from 1.2.1 to 1.2.2 does not apply an authorization check on one of its AJAX endpoints, allowing unauthenticated users to invoke administrative operations, including deleting arbitrary files on the server, overwriting the payment gateway configuration and recovering stored wallet credentials in cleartext.",
   "title": "CryptoPayment Gateway 1.2.1 - 1.2.2 - Unauthenticated Arbitrary File Deletion and Settings Update via Unguarded AJAX Router"
+ },
+ "CVE-2026-81735": {
+  "checked_at": "2026-12-26T07:19:45.491337+00:00",
+  "cna_product": "UI-TARS-desktop",
+  "cna_vendor": "bytedance",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-306"
+  ],
+  "date_published": "2026-08-27T14:51:20.291Z",
+  "date_updated": "2026-09-24T14:19:51.924Z",
+  "description": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a run_command tool that hands its caller-supplied command string to promisify(child_process.exec), so any unauthenticated client able to reach the port could run arbitrary commands as the user running the server, and the filesystem server exposed its file read and write tools on the same terms. The listen default became 127.0.0.1 in commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168; the package version stayed a",
+  "title": "UI-TARS-desktop @agent-infra MCP Servers Bind Every Interface Without Authentication, Exposing Arbitrary Command Execution"
  },
  "CVE-2026-81775": {
   "checked_at": "2026-12-19T03:31:24.996719+00:00",
