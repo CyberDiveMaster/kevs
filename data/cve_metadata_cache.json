@@ -74618,7 +74618,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-27T12:30:50.769517+00:00",
+  "checked_at": "2026-12-27T19:01:24.986112+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -80536,7 +80536,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-27T12:30:50.769517+00:00",
+  "checked_at": "2026-12-27T19:01:24.986112+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -83483,6 +83483,22 @@
   "date_updated": "2026-12-24T02:06:53.648Z",
   "description": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move sg.curr, so the next copy wrote into those pages. Commit c5a595000e26 (\"net: tls, update curr on splice as well\") fixed that by making the splice path leave sg.curr at sg.end with copybreak 0. That is only correct if the clone adds a new element. sk_msg_clone() instead grows the last element when the cloned range is contiguous with it, so sg.end does not move, and the copy starts at an unused slot, wraps",
   "title": "tls: set the copy cursor before cloning plaintext"
+ },
+ "CVE-2026-146670": {
+  "checked_at": "2026-12-27T19:01:24.986112+00:00",
+  "cna_product": "Web Access Manager; Web Access Manager (SaaS)",
+  "cna_vendor": "Evidian",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-306",
+   "CWE-639"
+  ],
+  "date_published": "2026-12-22T21:20:04.106Z",
+  "date_updated": "2026-12-23T14:21:31.395Z",
+  "description": "Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise and SaaS deployments. A remote attacker could register an attacker-controlled FIDO2 authenticator on an arbitrary existing account and then successfully authenticate as that user, leading to account takeover.",
+  "title": "Evidian Web Access Manager WebAuthn API Missing Authentication"
  },
  "CVE-2026-146673": {
   "checked_at": "2026-12-21T20:41:14.005436+00:00",
@@ -88121,7 +88137,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-27T12:30:50.769517+00:00",
+  "checked_at": "2026-12-27T19:01:24.986112+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88439,7 +88455,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-27T12:30:50.769517+00:00",
+  "checked_at": "2026-12-27T19:01:24.986112+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88589,7 +88605,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-27T12:30:50.769517+00:00",
+  "checked_at": "2026-12-27T19:01:24.986112+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
