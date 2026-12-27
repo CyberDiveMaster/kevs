@@ -55249,7 +55249,7 @@
   "title": null
  },
  "CVE-2023-7028": {
-  "checked_at": "2026-12-26T07:19:45.491337+00:00",
+  "checked_at": "2026-12-27T07:19:18.844277+00:00",
   "cna_product": "GitLab",
   "cna_vendor": "GitLab",
   "cvss_score": 10,
@@ -55259,7 +55259,7 @@
    "CWE-640"
   ],
   "date_published": "2024-01-12T13:56:41.726Z",
-  "date_updated": "2026-12-26T04:09:22.878Z",
+  "date_updated": "2026-12-27T04:08:10.107Z",
   "description": "An issue has been discovered in GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6, 16.2 prior to 16.2.9, 16.3 prior to 16.3.7, 16.4 prior to 16.4.5, 16.5 prior to 16.5.6, 16.6 prior to 16.6.4, and 16.7 prior to 16.7.2 in which user account password reset emails could be delivered to an unverified email address.",
   "title": "Weak Password Recovery Mechanism for Forgotten Password in GitLab"
  },
