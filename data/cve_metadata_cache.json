@@ -79030,7 +79030,7 @@
   "title": "RCE via stale global state"
  },
  "CVE-2026-109878": {
-  "checked_at": "2026-12-28T08:13:32.659037+00:00",
+  "checked_at": "2026-12-28T10:44:39.809002+00:00",
   "cna_product": "Elementor Website Builder",
   "cna_vendor": "Elementor",
   "cvss_score": 7.1,
@@ -83485,19 +83485,19 @@
   "title": "tls: set the copy cursor before cloning plaintext"
  },
  "CVE-2026-146670": {
-  "checked_at": "2026-12-27T19:01:24.986112+00:00",
+  "checked_at": "2026-12-28T10:44:39.809002+00:00",
   "cna_product": "Web Access Manager; Web Access Manager (SaaS)",
   "cna_vendor": "Evidian",
   "cvss_score": 9.3,
-  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A",
   "cvss_version": "4.0",
   "cwes": [
    "CWE-306",
    "CWE-639"
   ],
   "date_published": "2026-12-22T21:20:04.106Z",
-  "date_updated": "2026-12-23T14:21:31.395Z",
-  "description": "Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise and SaaS deployments. A remote attacker could register an attacker-controlled FIDO2 authenticator on an arbitrary existing account and then successfully authenticate as that user, leading to account takeover.",
+  "date_updated": "2026-12-28T10:43:16.075Z",
+  "description": "Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise and SaaS deployments. A remote attacker could register an attacker-controlled FIDO2 authenticator on an arbitrary existing account and then successfully authenticate as that user, leading to account takeover. This vulnerability has been exploited in the wild.",
   "title": "Evidian Web Access Manager WebAuthn API Missing Authentication"
  },
  "CVE-2026-146673": {
