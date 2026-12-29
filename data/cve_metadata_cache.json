@@ -20083,30 +20083,30 @@
   "title": null
  },
  "CVE-2018-8581": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
-  "cna_product": "Microsoft Exchange Server",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "Microsoft Exchange Server 2010; Microsoft Exchange Server 2013; Microsoft Exchange Server 2016; Microsoft Exchange Server 2019",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.4,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
   "cvss_version": "3.1",
   "cwes": null,
   "date_published": "2018-11-14T01:00:00.000Z",
-  "date_updated": "2025-10-21T23:45:47.294Z",
-  "description": "An elevation of privilege vulnerability exists in Microsoft Exchange Server, aka \"Microsoft Exchange Server Elevation of Privilege Vulnerability.\" This affects Microsoft Exchange Server.",
-  "title": null
+  "date_updated": "2026-12-29T18:23:13.575Z",
+  "description": "An elevation of privilege vulnerability exists in Microsoft Exchange Server. An attacker who successfully exploited this vulnerability could attempt to impersonate any other user of the Exchange server. To exploit the vulnerability, an attacker would need to execute a man-in-the-middle attack to forward an authentication request to a Microsoft Exchange Server, thereby allowing impersonation of another Exchange user. To address this vulnerability, a registry value which enables NTLM authentication on the network loopback adapter needs to be removed. Future cumulative updates will ensure that this registry setting is configured correctly during installation of the cumulative update.",
+  "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability"
  },
  "CVE-2018-8589": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
-  "cna_product": "Windows Server 2008; Windows 7; Windows Server 2008 R2",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "Windows 7; Windows 7 Service Pack 1; Windows Server 2008 R2 Service Pack 1; Windows Server 2008 R2 Service Pack 1 (Server Core installation); Windows Server 2008 R2 Systems Service Pack 1; Windows Server 2008 Service Pack 2; Windows Server 2008 Service Pack 2 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
   "cvss_version": "3.1",
   "cwes": null,
   "date_published": "2018-11-14T01:00:00.000Z",
-  "date_updated": "2025-10-21T23:45:47.156Z",
-  "description": "An elevation of privilege vulnerability exists when Windows improperly handles calls to Win32k.sys, aka \"Windows Win32k Elevation of Privilege Vulnerability.\" This affects Windows Server 2008, Windows 7, Windows Server 2008 R2.",
-  "title": null
+  "date_updated": "2026-12-29T18:23:24.376Z",
+  "description": "An elevation of privilege vulnerability exists when Windows improperly handles calls to Win32k.sys. An attacker who successfully exploited this vulnerability could run arbitrary code in the security context of the local system. An attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. To exploit this vulnerability, an attacker would first have to log on to the system. An attacker could then run a specially crafted application that could exploit the vulnerability and take control over an affected system. The update addresses the vulnerability by correcting how Windows handles calls to Win32k.",
+  "title": "Windows Win32k Elevation of Privilege Vulnerability"
  },
  "CVE-2018-8595": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -26480,7 +26480,7 @@
   "title": null
  },
  "CVE-2020-15175": {
-  "checked_at": "2026-12-29T21:27:24.594725+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "glpi",
   "cna_vendor": "glpi-project",
   "cvss_score": 7.4,
@@ -69279,7 +69279,7 @@
   "title": "Junos OS: An local attacker with shell access can execute arbitrary code"
  },
  "CVE-2025-21756": {
-  "checked_at": "2026-12-22T02:30:50.979896+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 7.8,
@@ -69289,7 +69289,7 @@
    "CWE-416"
   ],
   "date_published": "2025-02-27T02:18:11.547Z",
-  "date_updated": "2026-12-21T23:24:17.198Z",
+  "date_updated": "2026-12-29T16:27:48.843Z",
   "description": "In the Linux kernel, the following vulnerability has been resolved: vsock: Keep the binding until socket destruction Preserve sockets bindings; this includes both resulting from an explicit bind() and those implicitly bound through autobind during connect(). Prevents socket unbinding during a transport reassignment, which fixes a use-after-free: 1. vsock_create() (refcnt=1) calls vsock_insert_unbound() (refcnt=2) 2. transport->release() calls vsock_remove_bound() without checking if sk was bound and moved to bound list (refcnt=1) 3. vsock_bind() assumes sk is in unbound list and before __vsock_insert_bound(vsock_bound_sockets()) calls __vsock_remove_bound() which does: list_del_init(&vsk->bound_table); // nop sock_put(&vsk->sk); // refcnt=0 BUG: KASAN: slab-use-after-free in __vsock_bind+0x62e/0x730 Read of size 4 at addr ffff88816b46a74c by task a.out/2057 dump_stack_lvl+0x68/0x90 print_report+0x174/0x4f6 kasan_report+0xb9/0x190 __vsock_bind+0x62e/0x730 vsock_bind+0x97/0xe0 __sys_bind",
   "title": "vsock: Keep the binding until socket destruction"
  },
@@ -74734,7 +74734,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-29T14:24:21.718947+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -77819,7 +77819,7 @@
   "title": "DCN DCME-720 Web Management Backend ip_block.php os command injection"
  },
  "CVE-2025-9491": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Windows",
   "cna_vendor": "Microsoft",
   "cvss_score": 4.6,
@@ -77829,7 +77829,7 @@
    "CWE-451"
   ],
   "date_published": "2025-08-26T16:25:15.179Z",
-  "date_updated": "2025-12-05T16:28:39.831Z",
+  "date_updated": "2026-12-29T20:17:36.487Z",
   "description": "Microsoft Windows LNK File UI Misrepresentation Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of .LNK files. Crafted data in an .LNK file can cause hazardous content in the file to be invisible to a user who inspects the file via the Windows-provided user interface. An attacker can leverage this vulnerability to execute code in the context of the current user. Was ZDI-CAN-25373.",
   "title": "Microsoft Windows LNK File UI Misrepresentation Remote Code Execution Vulnerability"
  },
@@ -78728,7 +78728,7 @@
   "title": "EmbedPress < 4.6.1 - Unauthenticated Blind SSRF"
  },
  "CVE-2026-105484": {
-  "checked_at": "2026-12-15T11:36:12.058529+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "X6000R",
   "cna_vendor": "TOTOLINK",
   "cvss_score": 10,
@@ -78739,12 +78739,12 @@
    "CWE-77"
   ],
   "date_published": "2026-10-06T01:00:19.684Z",
-  "date_updated": "2026-12-15T05:58:35.469Z",
+  "date_updated": "2026-12-29T16:04:02.619Z",
   "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.652_B20230116. The impacted element is the function firmware_check of the file /cgi-bin/cstecgi.cgi of the component UploadFirmwareFile Handler. Such manipulation of the argument file_name leads to os command injection. The attack may be performed from remote.",
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
  },
  "CVE-2026-105519": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -78754,7 +78754,7 @@
    "CWE-41"
   ],
   "date_published": "2026-12-10T19:17:29.320Z",
-  "date_updated": "2026-12-29T01:53:07.300Z",
+  "date_updated": "2026-12-29T18:32:57.372Z",
   "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
  },
@@ -79401,6 +79401,21 @@
   "description": "A vulnerability has been identified in Siemens Software Center (All versions < V4.0.9.8). The affected application loads dynamic-link libraries (DLLs) from an uncontrolled search path. This could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application.",
   "title": null
  },
+ "CVE-2026-111058": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "mercury",
+  "cna_vendor": "mljar",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-10-19T16:06:22.646Z",
+  "date_updated": "2026-10-19T17:06:53.899Z",
+  "description": "Mercury is a Python framework for sharing Jupyter notebooks as web applications and dashboards. Prior to 3.2.6, default tokenless deployments allow anonymous clients to create Jupyter kernels and send execute_request messages containing arbitrary Python. The endpoint blocklist does not cover /api/kernels, and the websocket wrapper previously tracked idle activity without authorizing executable messages. This issue is fixed in version 3.2.6.",
+  "title": "Mercury: Unauthenticated Remote Code Execution via /api/kernels"
+ },
  "CVE-2026-111094": {
   "checked_at": "2026-12-29T05:35:48.911750+00:00",
   "cna_product": "TeamCity",
@@ -79675,6 +79690,21 @@
   "date_updated": "2026-11-18T17:53:36.524Z",
   "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikRentCar vikrentcar allows Stored XSS.This issue affects VikRentCar: from n/a through 1.4.8.",
   "title": "WordPress VikRentCar plugin <= 1.4.8 - Cross Site Scripting (XSS) vulnerability"
+ },
+ "CVE-2026-113491": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "GeoDirectory",
+  "cna_vendor": "Unknown",
+  "cvss_score": 6.4,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-22"
+  ],
+  "date_published": "2026-10-24T06:00:19.319Z",
+  "date_updated": "2026-10-24T14:36:54.057Z",
+  "description": "The GeoDirectory WordPress plugin before 2.8.194 does not validate a user-supplied image URL before using it as a local file path when saving a front-end listing, allowing users with Subscriber-level access and above to read files from outside the web root and to delete files on the server, limited to file names that carry an allowed media extension. A disclosed file is re-published at a public URL and its original is deleted as a side effect.",
+  "title": "GeoDirectory < 2.8.194 - Subscriber+ Media File Disclosure and Deletion via Path Traversal"
  },
  "CVE-2026-114410": {
   "checked_at": "2026-12-28T21:54:12.731893+00:00",
@@ -80198,6 +80228,21 @@
   "date_updated": "2026-11-05T18:22:21.746Z",
   "description": "Jenkins 2.587 and earlier, LTS 2.580.1 and earlier converts the launch commands in older agent configurations into launchers provided by the Command Agent Launcher Plugin without checking whether they have been approved by an administrator, allowing attackers with Agent/Configure permission to execute arbitrary code in the context of the Jenkins controller JVM.",
   "title": null
+ },
+ "CVE-2026-118058": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "Testimonial \u2013 Testimonial Slider and Showcase Plugin",
+  "cna_vendor": "techlabpro1",
+  "cvss_score": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-12-15T06:44:55.985Z",
+  "date_updated": "2026-12-15T11:16:24.296Z",
+  "description": "The Testimonial \u2013 Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'tss_testimonial' parameter in all versions up to, and including, 3.0.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The plugin emits the required nonce on every page carrying the submission or grid shortcode, enabling unauthenticated attackers to retrieve it without any prior authentication; the stored payload is triggered via a delegated mouseover handler that reads the attacker-controlled data-filter-counter attribute and appends it as raw HTML, and fires once an administrator approves the pending testimonial post.",
+  "title": "Testimonial <= 3.0.4 - Unauthenticated Stored DOM-Based Cross-Site Scripting via 'tss_testimonial' Parameter"
  },
  "CVE-2026-118066": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -80774,7 +80819,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-29T14:24:21.718947+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -81183,7 +81228,7 @@
   "title": "rConfig Core 8.0.0 before 8.2.19 and rConfig Pro before 8.4.1 RCE via Unauthenticated Redis Queue Poisoning"
  },
  "CVE-2026-124194": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Microsoft 365 Apps for Enterprise; Microsoft Office LTSC 2021; Microsoft Office LTSC 2024",
   "cna_vendor": "Microsoft",
   "cvss_score": 6.5,
@@ -81193,7 +81238,7 @@
    "CWE-356"
   ],
   "date_published": "2026-11-10T18:22:22.493Z",
-  "date_updated": "2026-12-29T01:55:17.921Z",
+  "date_updated": "2026-12-29T18:34:56.097Z",
   "description": "Product ui does not warn user of unsafe actions in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Outlook Spoofing Vulnerability"
  },
@@ -82648,6 +82693,21 @@
   "description": "N-able MailAssure (SpamExperts) before 20261121.1943 does not restrict the destination of the LDAP synchronisation connection check performed when a relay is configured. An authenticated API user can cause the server to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
   "title": "MailAssure / SpamExperts: Server-Side Request Forgery in relay LDAP synchronisation connection check"
  },
+ "CVE-2026-134637": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "webmin",
+  "cna_vendor": "webmin",
+  "cvss_score": 8.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-319"
+  ],
+  "date_published": "2026-11-25T03:20:59.270Z",
+  "date_updated": "2026-11-30T18:23:17.797Z",
+  "description": "Webmin through 2.670 contains a STARTTLS downgrade vulnerability in send_mail in mailboxes/boxes-lib.pl that continues over plaintext when STARTTLS is rejected. Man-in-the-middle attackers can strip or reject STARTTLS to capture configured SMTP AUTH credentials, crackable CRAM-MD5 exchanges, and the content of sent mail.",
+  "title": "Webmin through 2.670 STARTTLS Downgrade via send_mail in boxes-lib.pl"
+ },
  "CVE-2026-134643": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "webmin",
@@ -82936,6 +82996,21 @@
   "description": "The E2Pdf \u2013 Export Pdf Tool for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-name (or any CF7 field referenced in the action's error_message/condition)' parameter in all versions up to, and including, 2.00.05 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires a typical deployment where an E2Pdf action with a 'PDF Access By URL' error message references a submitted Contact Form 7 field, as the payload is seeded via a single unauthenticated CF7 submission and triggered by any visitor who opens the resulting shareable download URL.",
   "title": "E2Pdf <= 2.00.05 - Unauthenticated Stored Cross-Site Scripting via 'PDF Access By URL' Error Message"
  },
+ "CVE-2026-137121": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "Testimonial \u2013 Testimonial Slider and Showcase Plugin",
+  "cna_vendor": "techlabpro1",
+  "cvss_score": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-12-15T06:44:57.260Z",
+  "date_updated": "2026-12-15T11:15:58.403Z",
+  "description": "The Testimonial \u2013 Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'tss_testimonial' parameter in all versions up to, and including, 3.0.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires an administrator to publish the submitted testimonial, and execution is triggered by a deliberate click on the attacker-forged control rather than on page load alone.",
+  "title": "Testimonial <= 3.0.4 - Unauthenticated Stored Cross-Site Scripting via 'tss_testimonial' Parameter"
+ },
  "CVE-2026-13731": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "WPBot \u2013 AI ChatBot for Live Support, Lead Generation, AI Services",
@@ -83194,8 +83269,23 @@
   "description": "BaaRai ARTEX 0.4.0 before 0.7.1 contains an information disclosure vulnerability in its go-mitmproxy based recording proxy that forwards later plain-HTTP keep-alive requests to the first upstream host. A remote host contacted first while traffic capture is enabled can receive the agent's subsequent requests for other hosts, including paths, bodies, Cookie and Authorization headers.",
   "title": "BaaRai ARTEX 0.4.0 before 0.7.1 Credential Leak via Recording Proxy Keep-Alive Reuse"
  },
+ "CVE-2026-139821": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "Open Journal Systems; Open Monograph Press; Open Preprint Systems",
+  "cna_vendor": "Public Knowledge Project",
+  "cvss_score": 8.7,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-266"
+  ],
+  "date_published": "2026-12-29T11:19:52.992Z",
+  "date_updated": "2026-12-29T14:34:28.522Z",
+  "description": "Public Knowledge ProjectOpen Journal Systems (OJS), Open Monograph Press (OMP) and Open Preprint Systems (OPS) are vulnerable to incorrect privilege assignment in the \"Create New Reviewer\" functionality. The user group identifier (userGroupId) submitted with the request is accepted without verifying that the group has the reviewer role. An authenticated attacker with editor privileges can supply the ID of the site administrator group, creating a new account with site administrator privileges (vertical privilege escalation). All products has been fixed in versions: 3_3_0-24, 3_4_0-12 and 3_5_0-6.",
+  "title": "Incorrect privilege assignment in PKP OJS/OMP/OPS"
+ },
  "CVE-2026-139934": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Azure API Management (APIM)",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -83205,7 +83295,7 @@
    "CWE-863"
   ],
   "date_published": "2026-12-03T23:20:54.796Z",
-  "date_updated": "2026-12-29T01:53:20.211Z",
+  "date_updated": "2026-12-29T18:33:10.486Z",
   "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
   "title": "Azure API Management Elevation of Privilege Vulnerability"
  },
@@ -83498,7 +83588,7 @@
   "title": "FireBox <= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover"
  },
  "CVE-2026-142748": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -83508,7 +83598,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-08T17:59:34.908Z",
-  "date_updated": "2026-12-29T02:00:08.858Z",
+  "date_updated": "2026-12-29T18:39:59.229Z",
   "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
   "title": ".NET Framework Remote Code Execution Vulnerability"
  },
@@ -83586,6 +83676,21 @@
   "date_updated": "2026-12-15T20:59:45.158Z",
   "description": "Unrestricted Upload of File with Dangerous Type vulnerability in Pdfcrowd Dev Team Save as PDF save-as-pdf-by-pdfcrowd allows Using Malicious Files.This issue affects Save as PDF: from n/a before 5.0.1.",
   "title": "WordPress Save as PDF plugin < 5.0.1 - Arbitrary File Upload vulnerability"
+ },
+ "CVE-2026-144079": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "Testimonial Slider",
+  "cna_vendor": "Mamunur Rashid",
+  "cvss_score": 7.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-12-09T10:00:13.256Z",
+  "date_updated": "2026-12-29T06:55:14.355Z",
+  "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Testimonial Slider testimonial-slider-and-showcase allows Stored XSS.This issue affects Testimonial Slider: from n/a before 3.0.5.",
+  "title": "WordPress Testimonial Slider plugin < 3.0.5 - Cross Site Scripting (XSS) vulnerability"
  },
  "CVE-2026-144233": {
   "checked_at": "2026-12-17T17:31:07.367925+00:00",
@@ -83708,7 +83813,7 @@
   "title": "BerriAI LiteLLM before 1.88.6 File Read and RCE via /utils/transform_request"
  },
  "CVE-2026-145693": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Microsoft Exchange Server Subscription Edition RTM",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.3,
@@ -83718,12 +83823,12 @@
    "CWE-79"
   ],
   "date_published": "2026-12-07T18:51:33.669Z",
-  "date_updated": "2026-12-29T01:53:33.509Z",
+  "date_updated": "2026-12-29T18:33:23.942Z",
   "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
  "CVE-2026-145705": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.5,
@@ -83733,7 +83838,7 @@
    "CWE-125"
   ],
   "date_published": "2026-12-08T17:52:34.031Z",
-  "date_updated": "2026-12-29T01:53:05.867Z",
+  "date_updated": "2026-12-29T18:32:55.896Z",
   "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
   "title": "Windows HTTP.sys Information Disclosure Vulnerability"
  },
@@ -83830,7 +83935,7 @@
   "title": "Advanced Order Export For WooCommerce <= 4.1.4 - Authenticated (Subscriber+) Stored DOM-Based Cross-Site Scripting via User 'display_name' Parameter"
  },
  "CVE-2026-146857": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.2,
@@ -83840,12 +83945,12 @@
    "CWE-89"
   ],
   "date_published": "2026-12-18T15:26:32.633Z",
-  "date_updated": "2026-12-19T04:55:30.169Z",
+  "date_updated": "2026-12-29T21:20:56.835Z",
   "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146859": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.2,
@@ -83855,12 +83960,12 @@
    "CWE-78"
   ],
   "date_published": "2026-12-18T15:29:06.451Z",
-  "date_updated": "2026-12-19T04:55:29.521Z",
+  "date_updated": "2026-12-29T21:20:56.689Z",
   "description": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146868": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "MiCollab; MiVoice Business Solution Virtual Instance (MiVB SVI)",
   "cna_vendor": "Mitel",
   "cvss_score": 9.9,
@@ -83870,12 +83975,12 @@
    "CWE-434"
   ],
   "date_published": "2026-12-18T15:00:01.958Z",
-  "date_updated": "2026-12-19T04:55:28.872Z",
+  "date_updated": "2026-12-29T21:11:00.257Z",
   "description": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146879": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 6.5,
@@ -83885,12 +83990,12 @@
    "CWE-798"
   ],
   "date_published": "2026-12-18T15:34:25.350Z",
-  "date_updated": "2026-12-19T04:55:28.206Z",
+  "date_updated": "2026-12-29T21:10:49.490Z",
   "description": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-146888": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 9,
@@ -83900,7 +84005,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-18T15:19:58.488Z",
-  "date_updated": "2026-12-19T04:55:27.549Z",
+  "date_updated": "2026-12-29T21:10:37.919Z",
   "description": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
@@ -84160,7 +84265,7 @@
   "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
  },
  "CVE-2026-149358": {
-  "checked_at": "2026-12-29T14:24:21.718947+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -84201,6 +84306,21 @@
   "date_updated": "2026-09-04T02:24:12.544Z",
   "description": "The WP File Download plugin for WordPress is vulnerable to arbitrary file deletion due to insufficient file path validation in the delete function in all versions. This makes it possible for authenticated attackers, with subscriber-level access and above, to delete arbitrary files on the server, which can easily lead to remote code execution when the right file is deleted (such as wp-config.php). The two-stage exploit requires a first request to the file.save task to persist the path-traversal string into file metadata, followed by a second request to the file.delete task to trigger the unlink call \u2014 both endpoints lack capability checks and nonce enforcement.",
   "title": "WP File Download <= 6.3.4 - Authenticated (Subscriber+) Arbitrary File Deletion via 'remoteurl' Parameter"
+ },
+ "CVE-2026-150054": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "NG, MF",
+  "cna_vendor": "PaperCut",
+  "cvss_score": 6.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-341"
+  ],
+  "date_published": "2026-12-28T23:33:41.436Z",
+  "date_updated": "2026-12-29T14:23:29.054Z",
+  "description": "An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attacker to obtain a token during initialization where the release station interface is network-reachable. This allows an attacker to bypass station-level authorization checks to interact with held print jobs and register unauthorized internal users, when user management is enabled.",
+  "title": "Insecure token generation"
  },
  "CVE-2026-150101": {
   "checked_at": "2026-12-22T20:29:15.431312+00:00",
@@ -84673,7 +84793,7 @@
   "title": "XWiki Platform Attachment Application vulnerable to remote code execution via the cssClass parameter of the AttachmentSelector macro"
  },
  "CVE-2026-155111": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 8.1,
@@ -84683,12 +84803,12 @@
    "CWE-1188"
   ],
   "date_published": "2026-12-18T15:23:48.595Z",
-  "date_updated": "2026-12-19T04:55:31.538Z",
+  "date_updated": "2026-12-29T21:20:57.216Z",
   "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-155112": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 8.8,
@@ -84698,12 +84818,12 @@
    "CWE-78"
   ],
   "date_published": "2026-12-18T15:21:51.622Z",
-  "date_updated": "2026-12-19T04:55:32.189Z",
+  "date_updated": "2026-12-29T21:20:57.401Z",
   "description": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
  "CVE-2026-155117": {
-  "checked_at": "2026-12-19T11:21:49.349766+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.8,
@@ -84713,7 +84833,7 @@
    "CWE-426"
   ],
   "date_published": "2026-12-18T15:11:59.426Z",
-  "date_updated": "2026-12-19T04:55:30.849Z",
+  "date_updated": "2026-12-29T21:20:56.984Z",
   "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "title": null
  },
@@ -84733,20 +84853,20 @@
   "title": null
  },
  "CVE-2026-155261": {
-  "checked_at": "2026-12-29T08:23:32.299430+00:00",
-  "cna_product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "Rocket Terminal Emulator Web Edition (RTE Web); Rocket Web Deployment Manager (WDM)",
   "cna_vendor": "Rocket Software",
   "cvss_score": 6.9,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
   "cvss_version": "4.0",
   "cwes": [
-   "CWE-306",
-   "CWE-441"
+   "CWE-441",
+   "CWE-1390"
   ],
   "date_published": "2026-12-18T17:05:37.023Z",
-  "date_updated": "2026-12-29T04:55:38.162Z",
-  "description": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
-  "title": "Rocket Terminal Emulator Web Edition (RTE Web) unauthenticated WebSocket"
+  "date_updated": "2026-12-29T19:06:41.259Z",
+  "description": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilities. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. Fixed in 10.3.1.5.",
+  "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) unauthenticated WebSocket proxy"
  },
  "CVE-2026-1557": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -84837,6 +84957,21 @@
   "date_updated": "2026-12-24T04:55:48.516Z",
   "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
   "title": null
+ },
+ "CVE-2026-156569": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "webmin",
+  "cna_vendor": "webmin",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-287"
+  ],
+  "date_published": "2026-12-21T14:28:12.540Z",
+  "date_updated": "2026-12-21T17:51:31.834Z",
+  "description": "Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands.",
+  "title": "Webmin through 2.680 Authentication Bypass via PAM Conversation Login Field Injection"
  },
  "CVE-2026-156898": {
   "checked_at": "2026-12-22T20:29:15.431312+00:00",
@@ -84930,7 +85065,7 @@
   "title": "User Profile Builder <= 3.16.4 - Unauthenticated Authentication Bypass via Type Confusion to Administrator Account Takeover via 'username' Parameter"
  },
  "CVE-2026-158844": {
-  "checked_at": "2026-12-28T21:54:12.731893+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "GROWI",
   "cna_vendor": "GROWI, Inc.",
   "cvss_score": 8.6,
@@ -84940,7 +85075,7 @@
    "CWE-862"
   ],
   "date_published": "2026-12-28T03:22:37.499Z",
-  "date_updated": "2026-12-28T03:22:37.499Z",
+  "date_updated": "2026-12-29T17:49:07.615Z",
   "description": "A missing authorization vulnerability exists in GROWI. If this vulnerability is exploited, a user with a valid login session on the affected product may be able to remove the restrictions set by an administrator on the user's own account. As a result, the user may view or edit pages restricted by the administrator.",
   "title": null
  },
@@ -85004,6 +85139,96 @@
   "description": "An authentication bypass in Ivanti Endpoint Manager before version 2024 SU5 allows a remote unauthenticated attacker to leak specific stored credential data.",
   "title": null
  },
+ "CVE-2026-160616": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "NG, MF",
+  "cna_vendor": "PaperCut",
+  "cvss_score": 7.1,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-1220"
+  ],
+  "date_published": "2026-12-28T23:24:06.325Z",
+  "date_updated": "2026-12-29T00:28:38.126Z",
+  "description": "An external API in PaperCut MF/NG doesn\u2019t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+  "title": "Configuration can be changed by non-privileged users"
+ },
+ "CVE-2026-160617": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "NG, MF",
+  "cna_vendor": "PaperCut",
+  "cvss_score": 7.1,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-184"
+  ],
+  "date_published": "2026-12-28T23:26:13.512Z",
+  "date_updated": "2026-12-29T00:28:14.887Z",
+  "description": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
+  "title": "Sensitive settings exposure"
+ },
+ "CVE-2026-160618": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "NG, MF",
+  "cna_vendor": "PaperCut",
+  "cvss_score": 5.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-73"
+  ],
+  "date_published": "2026-12-28T23:30:52.276Z",
+  "date_updated": "2026-12-29T00:25:25.876Z",
+  "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API. On servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
+  "title": "Scan destination validation"
+ },
+ "CVE-2026-160619": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "NG, MF",
+  "cna_vendor": "PaperCut",
+  "cvss_score": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-502"
+  ],
+  "date_published": "2026-12-28T23:17:01.480Z",
+  "date_updated": "2026-12-29T04:55:41.772Z",
+  "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+  "title": null
+ },
+ "CVE-2026-160620": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "PaperCut NG, PaperCut MF",
+  "cna_vendor": "PaperCut",
+  "cvss_score": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-176"
+  ],
+  "date_published": "2026-12-28T23:21:32.279Z",
+  "date_updated": "2026-12-29T04:55:42.569Z",
+  "description": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+  "title": "Privilege escalation via improper Unicode handling"
+ },
+ "CVE-2026-160621": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "NG, MF",
+  "cna_vendor": "PaperCut",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-453"
+  ],
+  "date_published": "2026-12-28T23:27:31.955Z",
+  "date_updated": "2026-12-29T04:55:41.003Z",
+  "description": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
+  "title": "Insufficient restrictions on card number conversion scripts"
+ },
  "CVE-2026-160777": {
   "checked_at": "2026-12-28T23:55:38.088781+00:00",
   "cna_product": "HaloPSA",
@@ -85020,7 +85245,7 @@
   "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets"
  },
  "CVE-2026-160790": {
-  "checked_at": "2026-12-28T23:55:38.088781+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "MikoPBX",
   "cna_vendor": "MIKO",
   "cvss_score": 8.7,
@@ -85030,12 +85255,27 @@
    "CWE-22"
   ],
   "date_published": "2026-12-28T22:18:50.829Z",
-  "date_updated": "2026-12-28T22:18:50.829Z",
+  "date_updated": "2026-12-29T16:07:20.007Z",
   "description": "MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers can read arbitrary files from the appliance, including /etc/passwd and the mikopbx.db configuration database that stores SIP trunk and extension credentials. This vulnerability bypasses the fixes for GHSA-29cw-5q24-xq86 and GHSA-v6rc-m82g-g2hx. Exploitation evidence was first observed by VulnCheck Canary Intelligence on 2026-12-19.",
   "title": "MikoPBX <= 2026.11.1 Unauthenticated Path Traversal via CDR v2 Playback Endpoint"
  },
+ "CVE-2026-160795": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "SOPE; SOGo; mailcow-dockerized",
+  "cna_vendor": "Alinto; mailcow",
+  "cvss_score": 8.7,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-22"
+  ],
+  "date_published": "2026-12-29T18:23:52.181Z",
+  "date_updated": "2026-12-29T18:23:52.181Z",
+  "description": "SOPE through 5.12.14, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.",
+  "title": "SOPE through 5.12.14 Unauthenticated Path Traversal File Read via WOResourceRequestHandler"
+ },
  "CVE-2026-161211": {
-  "checked_at": "2026-12-29T08:23:32.299430+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "validator; vnu-jar",
   "cna_vendor": "validator; nu.validator",
   "cvss_score": 9.8,
@@ -85046,7 +85286,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-28T21:11:30.633Z",
-  "date_updated": "2026-12-29T04:55:36.075Z",
+  "date_updated": "2026-12-29T20:58:23.857Z",
   "description": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account\u2019s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.",
   "title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas"
  },
@@ -88586,7 +88826,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-29T14:24:21.718947+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88904,7 +89144,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-29T14:24:21.718947+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89054,7 +89294,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-29T14:24:21.718947+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89616,7 +89856,7 @@
   "title": "WeePie Cookie Allow <= 3.4.11 - Unauthenticated SQL Injection via 'consent' Parameter"
  },
  "CVE-2026-43284": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 8.8,
@@ -89626,7 +89866,7 @@
    "CWE-123"
   ],
   "date_published": "2026-05-08T07:21:47.524Z",
-  "date_updated": "2026-10-15T01:19:19.235Z",
+  "date_updated": "2026-12-29T20:47:47.894Z",
   "description": "In the Linux kernel, the following vulnerability has been resolved: xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP marks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(), so later paths that may modify packet data can first make a private copy. The IPv4/IPv6 datagram append paths did not set this flag when splicing pages into UDP skbs. That leaves an ESP-in-UDP packet made from shared pipe pages looking like an ordinary uncloned nonlinear skb. ESP input then takes the no-COW fast path for uncloned skbs without a frag_list and decrypts in place over data that is not owned privately by the skb. Mark IPv4/IPv6 datagram splice frags with SKBFL_SHARED_FRAG, matching TCP. Also make ESP input fall back to skb_cow_data() when the flag is present, so ESP does not decrypt externally backed frags in place. Private nonlinear skb frags still use the existing fast path. This intentionally does not change ESP ou",
   "title": "xfrm: esp: avoid in-place decrypt on shared skb frags"
  },
@@ -89677,7 +89917,7 @@
   "title": "rtmutex: Use waiter::task instead of current in remove_waiter()"
  },
  "CVE-2026-43500": {
-  "checked_at": "2026-12-22T02:30:50.979896+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 7.8,
@@ -89688,7 +89928,7 @@
    "CWE-123"
   ],
   "date_published": "2026-05-11T06:26:45.838Z",
-  "date_updated": "2026-12-21T23:32:56.793Z",
+  "date_updated": "2026-12-29T16:27:50.924Z",
   "description": "In the Linux kernel, the following vulnerability has been resolved: rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present The DATA-packet handler in rxrpc_input_call_event() and the RESPONSE handler in rxrpc_verify_response() copy the skb to a linear one before calling into the security ops only when skb_cloned() is true. An skb that is not cloned but still carries externally-owned paged fragments (e.g. SKBFL_SHARED_FRAG set by splice() into a UDP socket via __ip_append_data, or a chained skb_has_frag_list()) falls through to the in-place decryption path, which binds the frag pages directly into the AEAD/skcipher SGL via skb_to_sgvec(). Extend the gate to also unshare when skb_has_frag_list() or skb_has_shared_frag() is true. This catches the splice-loopback vector and other externally-shared frag sources while preserving the zero-copy fast path for skbs whose frags are kernel-private (e.g. NIC page_pool RX, GRO). The OOM/trace handling already in place is reused.",
   "title": "rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present"
  },
@@ -90974,6 +91214,22 @@
   "date_updated": "2026-06-16T12:19:02.095Z",
   "description": "Unauthenticated Broken Access Control in SEO Plugin by Squirrly SEO <= 12.4.16 versions.",
   "title": "WordPress SEO Plugin by Squirrly SEO plugin <= 12.4.16 - Broken Access Control vulnerability"
+ },
+ "CVE-2026-52728": {
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "cna_product": "genericobject",
+  "cna_vendor": "pluginsGLPI",
+  "cvss_score": 8.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-78",
+   "CWE-94"
+  ],
+  "date_published": "2026-12-23T18:41:56.054Z",
+  "date_updated": "2026-12-29T20:58:24.176Z",
+  "description": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
+  "title": "GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file"
  },
  "CVE-2026-52806": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -92578,7 +92834,7 @@
   "title": "fastapi-code-generator: Import-time RCE via route path -> unescaped @app.get('...') decorator"
  },
  "CVE-2026-63520": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -92588,7 +92844,7 @@
    "CWE-20"
   ],
   "date_published": "2026-08-11T17:03:31.370Z",
-  "date_updated": "2026-12-29T01:51:00.287Z",
+  "date_updated": "2026-12-29T18:24:31.097Z",
   "description": "Improper input validation in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Server Remote Code Execution Vulnerability"
  },
@@ -92758,7 +93014,7 @@
   "title": "Traefik before v2.11.52 Authentication Bypass via ReplacePathRegex"
  },
  "CVE-2026-65660": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -92768,7 +93024,7 @@
    "CWE-94"
   ],
   "date_published": "2026-08-11T17:04:55.666Z",
-  "date_updated": "2026-12-29T01:52:06.304Z",
+  "date_updated": "2026-12-29T18:25:37.073Z",
   "description": "Improper control of generation of code ('code injection') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Server Remote Code Execution Vulnerability"
  },
@@ -93149,7 +93405,7 @@
   "title": "Sandbox Escape in ServiceNow AI Platform"
  },
  "CVE-2026-68820": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7,
@@ -93159,7 +93415,7 @@
    "CWE-416"
   ],
   "date_published": "2026-08-11T17:05:15.930Z",
-  "date_updated": "2026-12-29T01:52:22.677Z",
+  "date_updated": "2026-12-29T18:25:53.684Z",
   "description": "Use after free in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
   "title": "Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability"
  },
@@ -93209,7 +93465,7 @@
   "title": null
  },
  "CVE-2026-69836": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Microsoft Entra",
   "cna_vendor": "Microsoft",
   "cvss_score": 10,
@@ -93219,7 +93475,7 @@
    "CWE-502"
   ],
   "date_published": "2026-08-20T21:43:12.611Z",
-  "date_updated": "2026-12-29T01:51:07.264Z",
+  "date_updated": "2026-12-29T18:24:37.971Z",
   "description": "Deserialization of untrusted data in Microsoft Entra ID allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Entra ID Remote Code Execution Vulnerability"
  },
@@ -94445,7 +94701,7 @@
   "title": "Burst Statistics 3.4.0 - 3.4.1.1 - Authentication Bypass to Admin Account Takeover"
  },
  "CVE-2026-81963": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -94456,7 +94712,7 @@
    "CWE-284"
   ],
   "date_published": "2026-09-08T17:19:13.121Z",
-  "date_updated": "2026-12-29T01:53:43.967Z",
+  "date_updated": "2026-12-29T18:33:10.184Z",
   "description": "Improper link resolution before file access ('link following') in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
   "title": "Windows Update Stack Elevation of Privilege Vulnerability"
  },
@@ -95095,7 +95351,7 @@
   "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in GitLab"
  },
  "CVE-2026-85880": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -95106,7 +95362,7 @@
    "CWE-908"
   ],
   "date_published": "2026-09-08T17:14:21.465Z",
-  "date_updated": "2026-12-29T01:49:49.872Z",
+  "date_updated": "2026-12-29T18:29:15.989Z",
   "description": "Heap-based buffer overflow in Windows ALPC allows an authorized attacker to elevate privileges locally.",
   "title": "Windows Advanced Local Procedure Call (ALPC) Elevation of Privilege Vulnerability"
  },
@@ -96333,7 +96589,7 @@
   "title": "WordPress GiveWP plugin <= 4.16.9 - Sensitive Data Exposure vulnerability"
  },
  "CVE-2026-96951": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Microsoft Edge (Chromium-based); Outlook.com; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -96343,7 +96599,7 @@
    "CWE-77"
   ],
   "date_published": "2026-10-13T19:01:26.801Z",
-  "date_updated": "2026-12-29T01:57:46.537Z",
+  "date_updated": "2026-12-29T18:37:19.597Z",
   "description": "Improper neutralization of special elements used in a command ('command injection') in Windows Shell allows an unauthorized attacker to bypass a security feature over a network.",
   "title": "Windows Shell Security Feature Bypass Vulnerability"
  },
@@ -96468,15 +96724,17 @@
   "title": "Apache TomEE: Path traversal in embedded HTTP server static resource handling"
  },
  "CVE-2026-98432": {
-  "checked_at": "2026-12-23T09:27:33.009551+00:00",
+  "checked_at": "2026-12-29T21:41:43.116719+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cvss_version": "3.1",
-  "cwes": null,
+  "cwes": [
+   "CWE-416"
+  ],
   "date_published": "2026-10-15T12:08:22.205Z",
-  "date_updated": "2026-12-23T04:55:21.788Z",
+  "date_updated": "2026-12-29T14:21:48.756Z",
   "description": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue: it holds a reference on its request socket, and inet_csk_reqsk_queue_drop() calls timer_delete_sync() before the child can be freed. Since commit 079096f103fa (\"tcp/dccp: install syn_recv requests into ehash table\"), request sockets are processed without holding the listener lock, so nothing prevents the child socket from being freed while the SYNACK is still being built. TCP child sockets do not h",
   "title": "ipv4: free inet_opt and ireq_opt after an RCU grace period"
  },
