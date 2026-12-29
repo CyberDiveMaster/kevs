@@ -83165,7 +83165,7 @@
   "title": "Azure API Management Elevation of Privilege Vulnerability"
  },
  "CVE-2026-139968": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T08:23:32.299430+00:00",
   "cna_product": "Movable Type; Movable Type Advanced; Movable Type Premium; Movable Type Premium Advanced Edition",
   "cna_vendor": "Six Apart Ltd.",
   "cvss_score": 9.3,
@@ -84432,7 +84432,7 @@
   "title": "WordPress Brooklyn theme < 5.01 - Cross Site Scripting (XSS) vulnerability"
  },
  "CVE-2026-152654": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T08:23:32.299430+00:00",
   "cna_product": "SMA1000",
   "cna_vendor": "SonicWall",
   "cvss_score": 9.8,
@@ -84688,7 +84688,7 @@
   "title": null
  },
  "CVE-2026-155261": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T08:23:32.299430+00:00",
   "cna_product": "Rocket Terminal Emulator Web Edition (RTE Web)",
   "cna_vendor": "Rocket Software",
   "cvss_score": 6.9,
@@ -84900,7 +84900,7 @@
   "title": null
  },
  "CVE-2026-159194": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T08:23:32.299430+00:00",
   "cna_product": "Forgejo",
   "cna_vendor": "Forgejo",
   "cvss_score": 9.9,
@@ -84990,7 +84990,7 @@
   "title": "MikoPBX <= 2026.11.1 Unauthenticated Path Traversal via CDR v2 Playback Endpoint"
  },
  "CVE-2026-161211": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T08:23:32.299430+00:00",
   "cna_product": "validator; vnu-jar",
   "cna_vendor": "validator; nu.validator",
   "cvss_score": 9.8,
@@ -92561,6 +92561,21 @@
   "date_updated": "2026-05-11T16:25:31.022Z",
   "description": "The Custom css-js-php WordPress plugin through 2.0.7 does not properly sanitize user input before using it in a SQL query, and the result is passed to eval(), allowing unauthenticated users to execute arbitrary PHP code on the server.",
   "title": "Custom CSS JS PHP <= 2.0.7 - Unauthenticated SQL Injection to RCE"
+ },
+ "CVE-2026-6460": {
+  "checked_at": "2026-12-29T08:23:32.299430+00:00",
+  "cna_product": "PostgreSQL",
+  "cna_vendor": "n/a",
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-843"
+  ],
+  "date_published": "2026-11-12T14:15:32.415Z",
+  "date_updated": "2026-11-13T05:02:34.185Z",
+  "description": "Type confusion in PostgreSQL allows an object creator to execute arbitrary code as the operating system user running the database, via ALTER ... SET DATA TYPE primarily. Other DDL attack routes exist, such as \"ALTER TABLE ... ADD COLUMN; ROLLBACK; ALTER TABLE ... ADD COLUMN\". The system had inadequate tracking of typed values, and values were not self-identifying. Stale values could appear in data dictionary entries, PL/pgSQL variables, and many other parts of the system. PostgreSQL Versions before PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25 are affected.",
+  "title": "PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code"
  },
  "CVE-2026-64638": {
   "checked_at": "2026-12-21T20:41:14.005436+00:00",
