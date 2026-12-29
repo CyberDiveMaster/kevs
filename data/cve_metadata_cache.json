@@ -26479,6 +26479,21 @@
   "description": "Sophos XG Firewall 17.x through v17.5 MR12 allows a Buffer Overflow and remote code execution via the HTTP/S Bookmarks feature for clientless access. Hotfix HF062020.1 was published for all firewalls running v17.x.",
   "title": null
  },
+ "CVE-2020-15175": {
+  "checked_at": "2026-12-29T21:27:24.594725+00:00",
+  "cna_product": "glpi",
+  "cna_vendor": "glpi-project",
+  "cvss_score": 7.4,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-552"
+  ],
+  "date_published": "2020-10-07T18:45:14.000Z",
+  "date_updated": "2026-12-29T20:58:24.524Z",
+  "description": "In GLPI before version 9.5.2, the `\u200bpluginimage.send.php\u200b` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in \u201c/files/\u201d. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
+  "title": "Unauthenticated File Deletion in GLPI"
+ },
  "CVE-2020-15227": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "application",
