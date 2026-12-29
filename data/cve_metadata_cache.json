@@ -74719,7 +74719,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T14:24:21.718947+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -74729,6 +74729,21 @@
   "date_published": null,
   "date_updated": null,
   "description": null,
+  "title": null
+ },
+ "CVE-2025-53652": {
+  "checked_at": "2026-12-29T14:24:21.718947+00:00",
+  "cna_product": "Jenkins Git Parameter Plugin",
+  "cna_vendor": "Jenkins Project",
+  "cvss_score": 8.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-20"
+  ],
+  "date_published": "2025-07-09T15:39:27.816Z",
+  "date_updated": "2025-11-04T21:11:55.418Z",
+  "description": "Jenkins Git Parameter Plugin 439.vb_0e46ca_14534 and earlier does not validate that the Git parameter value submitted to the build matches one of the offered choices, allowing attackers with Item/Build permission to inject arbitrary values into Git parameters.",
   "title": null
  },
  "CVE-2025-53690": {
@@ -80154,6 +80169,21 @@
   "description": "Electrum before 4.8.3 fails to verify signatures of wallet-owned inputs in unconfirmed mempool transactions, allowing malicious servers to replace a just-broadcast transaction with a conflicting one. Attackers can swallow the user's transaction and display an invalid zero-fee copy paying an attacker address, tricking users into RBF fee-bumping and signing it.",
   "title": "Electrum before 4.8.3 Missing Signature Verification of Mempool Transactions"
  },
+ "CVE-2026-117614": {
+  "checked_at": "2026-12-29T14:24:21.718947+00:00",
+  "cna_product": "Jenkins",
+  "cna_vendor": "Jenkins Project",
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-10-28T16:48:30.245Z",
+  "date_updated": "2026-11-05T18:22:21.746Z",
+  "description": "Jenkins 2.587 and earlier, LTS 2.580.1 and earlier converts the launch commands in older agent configurations into launchers provided by the Command Agent Launcher Plugin without checking whether they have been approved by an administrator, allowing attackers with Agent/Configure permission to execute arbitrary code in the context of the Jenkins controller JVM.",
+  "title": null
+ },
  "CVE-2026-118066": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Appointment Booking Plugin \u2013 LatePoint | Calendar & Scheduling for WordPress",
@@ -80729,7 +80759,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T14:24:21.718947+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -84115,7 +84145,7 @@
   "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
  },
  "CVE-2026-149358": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T14:24:21.718947+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85562,6 +85592,21 @@
   "date_updated": "2026-08-23T15:33:42.017Z",
   "description": "The Tutor LMS WordPress plugin before 4.0.6 does not validate a stored file path before using it to stream media, allowing users with the instructor role to read arbitrary files on the server, including files outside the web root. The readable files include the WordPress configuration file, which exposes the database credentials and the authentication keys and salts, so authentication cookies can be forged.",
   "title": "Tutor LMS < 4.0.6 - Instructor+ Arbitrary File Read via Video Path"
+ },
+ "CVE-2026-19295": {
+  "checked_at": "2026-12-29T14:24:21.718947+00:00",
+  "cna_product": "Langflow OSS",
+  "cna_vendor": "IBM",
+  "cvss_score": 9.9,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-95"
+  ],
+  "date_published": "2026-08-28T20:53:00.278Z",
+  "date_updated": "2026-09-01T03:56:11.091Z",
+  "description": "IBM Langflow OSS 1.0.0 through 1.11.1 allows an authenticated attacker to execute arbitrary operating system commands in the server process by saving a flow with a crafted type field value and triggering a build of a wrapper flow that references it. This allowed privilege escalation from \"authenticated flow user\" to arbitrary OS-level command execution under the server process identity, bypassing the LANGFLOW_ALLOW_CUSTOM_COMPONENTS=false policy control.",
+  "title": "Langflow is affected by multiple remote code execution vulnerabilities due to insufficient code-execution policy enforcement"
  },
  "CVE-2026-1937": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -88526,7 +88571,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T14:24:21.718947+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88844,7 +88889,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T14:24:21.718947+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88994,7 +89039,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-29T14:24:21.718947+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
