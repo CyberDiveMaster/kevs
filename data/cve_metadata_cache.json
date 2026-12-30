@@ -26480,7 +26480,7 @@
   "title": null
  },
  "CVE-2020-15175": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-30T07:58:11.586362+00:00",
   "cna_product": "glpi",
   "cna_vendor": "glpi-project",
   "cvss_score": 7.4,
@@ -26490,7 +26490,7 @@
    "CWE-552"
   ],
   "date_published": "2020-10-07T18:45:14.000Z",
-  "date_updated": "2026-12-29T20:58:24.524Z",
+  "date_updated": "2026-12-30T04:56:06.662Z",
   "description": "In GLPI before version 9.5.2, the `\u200bpluginimage.send.php\u200b` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in \u201c/files/\u201d. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
   "title": "Unauthenticated File Deletion in GLPI"
  },
@@ -84870,7 +84870,7 @@
   "title": null
  },
  "CVE-2026-155261": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T07:58:11.586362+00:00",
   "cna_product": "Rocket Terminal Emulator Web Edition (RTE Web); Rocket Web Deployment Manager (WDM)",
   "cna_vendor": "Rocket Software",
   "cvss_score": 6.9,
@@ -84881,7 +84881,7 @@
    "CWE-1390"
   ],
   "date_published": "2026-12-18T17:05:37.023Z",
-  "date_updated": "2026-12-29T19:06:41.259Z",
+  "date_updated": "2026-12-30T04:56:05.196Z",
   "description": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilities. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. Fixed in 10.3.1.5.",
   "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) unauthenticated WebSocket proxy"
  },
@@ -85292,7 +85292,7 @@
   "title": "SOPE through 5.12.14 Unauthenticated Path Traversal File Read via WOResourceRequestHandler"
  },
  "CVE-2026-161211": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-30T07:58:11.586362+00:00",
   "cna_product": "validator; vnu-jar",
   "cna_vendor": "validator; nu.validator",
   "cvss_score": 9.8,
@@ -85303,7 +85303,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-28T21:11:30.633Z",
-  "date_updated": "2026-12-29T20:58:23.857Z",
+  "date_updated": "2026-12-30T04:56:04.158Z",
   "description": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account\u2019s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.",
   "title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas"
  },
@@ -91233,7 +91233,7 @@
   "title": "WordPress SEO Plugin by Squirrly SEO plugin <= 12.4.16 - Broken Access Control vulnerability"
  },
  "CVE-2026-52728": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-30T07:58:11.586362+00:00",
   "cna_product": "genericobject",
   "cna_vendor": "pluginsGLPI",
   "cvss_score": 8.9,
@@ -91244,7 +91244,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-23T18:41:56.054Z",
-  "date_updated": "2026-12-29T20:58:24.176Z",
+  "date_updated": "2026-12-30T04:56:05.944Z",
   "description": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
   "title": "GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file"
  },
@@ -93405,6 +93405,21 @@
   "date_updated": "2026-11-08T14:08:09.632Z",
   "description": "VaahCMS versions 2.0.0 through 2.3.4 contain a malicious obfuscated JavaScript payload embedded in the Blade template responsible for rendering security OTP emails, allowing remote attackers to execute unauthorized code in any browser that renders the affected email template with JavaScript enabled. The payload establishes a WebSocket connection to a hardcoded command-and-control endpoint, installs a password-field keylogger using MutationObserver to capture dynamically added inputs, scrapes WhatsApp Web DOM content, and accepts remote commands to redirect or overwrite the rendered page.",
   "title": "VaahCMS 2.0.0 - 2.3.4 Malicious JavaScript Supply Chain via security-otp.blade.php"
+ },
+ "CVE-2026-68524": {
+  "checked_at": "2026-12-30T07:58:11.586362+00:00",
+  "cna_product": "Apache OFBiz",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-94"
+  ],
+  "date_published": "2026-11-05T14:11:35.683Z",
+  "date_updated": "2026-11-12T10:41:07.490Z",
+  "description": "An unauthenticated attacker can exploit temporary-file handling, access an open file descriptor, and inject a \"file:\" URI to cause OFBiz to load an attacker-controlled Screen definition. The described vulnerability was discovered independantly twice, with each having a CVE assigned. See References. This issue affects Apache OFBiz: before 24.09.08. Users are recommended to upgrade to version 24.09.08, which fixes the issue.",
+  "title": "Apache OFBiz: Pre-Authentication Remote Code Execution via Attacker-Controlled Screen Definition Loading"
  },
  "CVE-2026-6875": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",

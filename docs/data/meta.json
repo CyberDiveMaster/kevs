@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-30T04:35:38+00:00",
+ "generated_at": "2026-12-30T07:57:34+00:00",
  "rules": "612f27f53633",
- "cve_count": 6630,
+ "cve_count": 6631,
  "source_counts": {
   "cisa": 1874,
   "enisa": 164,
   "circl": 31,
   "shadowserver": 1551,
-  "vulncheck": 6630
+  "vulncheck": 6631
  },
  "shadowserver_observed_on": "2026-12-28",
  "shadowserver_via": "mirror",
  "fetched_at": {
-  "cisa": "2026-12-30T04:35:38+00:00",
-  "enisa": "2026-12-30T04:35:38+00:00",
-  "circl": "2026-12-30T04:35:38+00:00",
-  "vulncheck": "2026-12-30T04:35:38+00:00",
-  "epss": "2026-12-30T04:35:38+00:00",
-  "shadowserver": "2026-12-30T04:35:38+00:00"
+  "cisa": "2026-12-30T07:57:34+00:00",
+  "enisa": "2026-12-30T07:57:34+00:00",
+  "circl": "2026-12-30T07:57:34+00:00",
+  "vulncheck": "2026-12-30T07:57:34+00:00",
+  "epss": "2026-12-30T07:57:34+00:00",
+  "shadowserver": "2026-12-30T07:57:34+00:00"
  },
  "carried_over": [],
  "epss_score_date": "2026-12-29"
