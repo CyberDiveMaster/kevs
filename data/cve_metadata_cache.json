@@ -26480,7 +26480,7 @@
   "title": null
  },
  "CVE-2020-15175": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "glpi",
   "cna_vendor": "glpi-project",
   "cvss_score": 7.4,
@@ -38539,7 +38539,7 @@
   "title": "Umbraco v8.14.1 - 'baseUrl' SSRF"
  },
  "CVE-2021-47795": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "GeoVision Geowebserver",
   "cna_vendor": "Geovision",
   "cvss_score": 8.7,
@@ -38549,7 +38549,7 @@
    "CWE-22"
   ],
   "date_published": "2026-01-15T23:25:44.158Z",
-  "date_updated": "2026-04-07T14:06:12.212Z",
+  "date_updated": "2026-12-30T02:30:43.685Z",
   "description": "GeoVision GeoWebServer 5.3.3 contains multiple vulnerabilities including local file inclusion, cross-site scripting, and remote code execution through improper input sanitization. Attackers can exploit the WebStrings.srf endpoint by manipulating path traversal and injection parameters to access system files and execute malicious scripts.",
   "title": "GeoVision Geowebserver 5.3.3 - Local FIle Inclusion"
  },
@@ -46181,7 +46181,7 @@
   "title": "Yonyou KSOA 9.0 Unauthenticated File Upload RCE via ImageUpload Servlet"
  },
  "CVE-2022-50992": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "E-cology",
   "cna_vendor": "Weaver Network Co., Ltd.",
   "cvss_score": 8.7,
@@ -46191,12 +46191,12 @@
    "CWE-22"
   ],
   "date_published": "2026-04-30T16:09:06.540Z",
-  "date_updated": "2026-07-15T01:24:48.448Z",
+  "date_updated": "2026-12-30T02:30:57.636Z",
   "description": "Weaver (Fanwei) E-cology 9.5 versions prior to 10.52 contain an arbitrary file read vulnerability in the XmlRpcServlet interface at the XML-RPC endpoint that allows unauthenticated remote attackers to read arbitrary files by supplying file paths to the WorkflowService.getAttachment and WorkflowService.LoadTemplateProp methods. Attackers can exploit these methods without authentication to retrieve sensitive files including system configuration files and database credentials from the server. Exploitation evidence was first observed by the Shadowserver Foundation on 2022-12-14 (UTC).",
   "title": "Weaver E-cology 9.5 Unauthenticated Arbitrary File Read via XmlRpcServlet"
  },
  "CVE-2022-50993": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "E-office",
   "cna_vendor": "Weaver Network Co., Ltd.",
   "cvss_score": 9.3,
@@ -46206,7 +46206,7 @@
    "CWE-434"
   ],
   "date_published": "2026-04-30T16:08:46.184Z",
-  "date_updated": "2026-07-15T01:24:49.115Z",
+  "date_updated": "2026-12-30T02:30:59.084Z",
   "description": "Weaver (Fanwei) E-office versions prior to 10.0_20221201 contain an unauthenticated arbitrary file upload vulnerability in the OfficeServer.php endpoint that allows remote attackers to upload malicious files by sending multipart POST requests with arbitrary filenames and disguised content types. Attackers can upload PHP webshells to the Document directory and execute them via HTTP GET requests to achieve remote code execution as the web server user. Exploitation evidence was first observed by the Shadowserver Foundation on 2022-10-10 (UTC).",
   "title": "Weaver E-office < 10.0_20221201 Unauthenticated Arbitrary File Read via XmlRpcServlet"
  },
@@ -69444,17 +69444,17 @@
   "title": null
  },
  "CVE-2025-23209": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "cms",
   "cna_vendor": "craftcms",
-  "cvss_score": 8.1,
+  "cvss_score": 8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
   "cvss_version": "3.1",
   "cwes": [
    "CWE-94"
   ],
   "date_published": "2025-01-18T00:32:54.954Z",
-  "date_updated": "2026-02-26T19:09:05.707Z",
+  "date_updated": "2026-12-29T23:08:16.475Z",
   "description": "Craft is a flexible, user-friendly CMS for creating custom digital experiences on the web and beyond. This is an remote code execution (RCE) vulnerability that affects Craft 4 and 5 installs where your security key has already been compromised. Anyone running an unpatched version of Craft with a compromised security key is affected. This vulnerability has been patched in Craft 5.5.8 and 4.13.8. Users who cannot update to a patched version, should rotate their security keys and ensure their privacy to help migitgate the issue.",
   "title": "Potential RCE with a compromised security key in craft/cms"
  },
@@ -69474,7 +69474,7 @@
   "title": "WordPress Post SMTP plugin <= 3.2.0 - Account Takeover Vulnerability"
  },
  "CVE-2025-24016": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "wazuh",
   "cna_vendor": "wazuh",
   "cvss_score": 9.9,
@@ -69484,7 +69484,7 @@
    "CWE-502"
   ],
   "date_published": "2025-02-10T19:08:09.058Z",
-  "date_updated": "2026-02-26T19:09:19.971Z",
+  "date_updated": "2026-12-29T23:10:03.193Z",
   "description": "Wazuh is a free and open source platform used for threat prevention, detection, and response. Starting in version 4.4.0 and prior to version 4.9.1, an unsafe deserialization vulnerability allows for remote code execution on Wazuh servers. DistributedAPI parameters are a serialized as JSON and deserialized using `as_wazuh_object` (in `framework/wazuh/core/cluster/common.py`). If an attacker manages to inject an unsanitized dictionary in DAPI request/response, they can forge an unhandled exception (`__unhandled_exc__`) to evaluate arbitrary python code. The vulnerability can be triggered by anybody with API access (compromised dashboard or Wazuh servers in the cluster) or, in certain configurations, even by a compromised agent. Version 4.9.1 contains a fix.",
   "title": "Remote code execution in Wazuh server"
  },
@@ -74734,7 +74734,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -76019,6 +76019,23 @@
   "date_updated": "2026-08-15T03:55:27.827Z",
   "description": "Improper link resolution before file access ('link following') in Host Process for Windows Tasks allows an authorized attacker to elevate privileges locally.",
   "title": "Host Process for Windows Tasks Elevation of Privilege Vulnerability"
+ },
+ "CVE-2025-60787": {
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-20",
+   "CWE-78",
+   "CWE-116"
+  ],
+  "date_published": "2025-10-03T00:00:00.000Z",
+  "date_updated": "2026-07-05T01:13:41.766Z",
+  "description": "MotionEye v0.43.1b4 and before is vulnerable to OS Command Injection in configuration parameters such as image_file_name. Unsanitized user input is written to Motion configuration files, allowing remote authenticated attackers with admin access to achieve code execution when Motion is restarted.",
+  "title": null
  },
  "CVE-2025-61155": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -78744,7 +78761,7 @@
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
  },
  "CVE-2026-105519": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -78754,7 +78771,7 @@
    "CWE-41"
   ],
   "date_published": "2026-12-10T19:17:29.320Z",
-  "date_updated": "2026-12-29T18:32:57.372Z",
+  "date_updated": "2026-12-30T02:13:55.757Z",
   "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
  },
@@ -80819,7 +80836,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -81228,7 +81245,7 @@
   "title": "rConfig Core 8.0.0 before 8.2.19 and rConfig Pro before 8.4.1 RCE via Unauthenticated Redis Queue Poisoning"
  },
  "CVE-2026-124194": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft 365 Apps for Enterprise; Microsoft Office LTSC 2021; Microsoft Office LTSC 2024",
   "cna_vendor": "Microsoft",
   "cvss_score": 6.5,
@@ -81238,7 +81255,7 @@
    "CWE-356"
   ],
   "date_published": "2026-11-10T18:22:22.493Z",
-  "date_updated": "2026-12-29T18:34:56.097Z",
+  "date_updated": "2026-12-30T02:18:25.808Z",
   "description": "Product ui does not warn user of unsafe actions in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Outlook Spoofing Vulnerability"
  },
@@ -83285,7 +83302,7 @@
   "title": "Incorrect privilege assignment in PKP OJS/OMP/OPS"
  },
  "CVE-2026-139934": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Azure API Management (APIM)",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -83295,7 +83312,7 @@
    "CWE-863"
   ],
   "date_published": "2026-12-03T23:20:54.796Z",
-  "date_updated": "2026-12-29T18:33:10.486Z",
+  "date_updated": "2026-12-30T02:14:09.451Z",
   "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
   "title": "Azure API Management Elevation of Privilege Vulnerability"
  },
@@ -83588,7 +83605,7 @@
   "title": "FireBox <= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover"
  },
  "CVE-2026-142748": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -83598,7 +83615,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-08T17:59:34.908Z",
-  "date_updated": "2026-12-29T18:39:59.229Z",
+  "date_updated": "2026-12-30T02:21:12.870Z",
   "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
   "title": ".NET Framework Remote Code Execution Vulnerability"
  },
@@ -83813,7 +83830,7 @@
   "title": "BerriAI LiteLLM before 1.88.6 File Read and RCE via /utils/transform_request"
  },
  "CVE-2026-145693": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft Exchange Server Subscription Edition RTM",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.3,
@@ -83823,12 +83840,12 @@
    "CWE-79"
   ],
   "date_published": "2026-12-07T18:51:33.669Z",
-  "date_updated": "2026-12-29T18:33:23.942Z",
+  "date_updated": "2026-12-30T02:14:24.239Z",
   "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
  "CVE-2026-145705": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.5,
@@ -83838,7 +83855,7 @@
    "CWE-125"
   ],
   "date_published": "2026-12-08T17:52:34.031Z",
-  "date_updated": "2026-12-29T18:32:55.896Z",
+  "date_updated": "2026-12-30T02:13:54.337Z",
   "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
   "title": "Windows HTTP.sys Information Disclosure Vulnerability"
  },
@@ -83935,7 +83952,7 @@
   "title": "Advanced Order Export For WooCommerce <= 4.1.4 - Authenticated (Subscriber+) Stored DOM-Based Cross-Site Scripting via User 'display_name' Parameter"
  },
  "CVE-2026-146857": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.2,
@@ -83950,7 +83967,7 @@
   "title": null
  },
  "CVE-2026-146859": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.2,
@@ -83965,7 +83982,7 @@
   "title": null
  },
  "CVE-2026-146868": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "MiCollab; MiVoice Business Solution Virtual Instance (MiVB SVI)",
   "cna_vendor": "Mitel",
   "cvss_score": 9.9,
@@ -83980,7 +83997,7 @@
   "title": null
  },
  "CVE-2026-146879": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 6.5,
@@ -83995,7 +84012,7 @@
   "title": null
  },
  "CVE-2026-146888": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 9,
@@ -84265,7 +84282,7 @@
   "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
  },
  "CVE-2026-149358": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -84793,7 +84810,7 @@
   "title": "XWiki Platform Attachment Application vulnerable to remote code execution via the cssClass parameter of the AttachmentSelector macro"
  },
  "CVE-2026-155111": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 8.1,
@@ -84808,7 +84825,7 @@
   "title": null
  },
  "CVE-2026-155112": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 8.8,
@@ -84823,7 +84840,7 @@
   "title": null
  },
  "CVE-2026-155117": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "MiCollab",
   "cna_vendor": "Mitel",
   "cvss_score": 7.8,
@@ -85275,7 +85292,7 @@
   "title": "SOPE through 5.12.14 Unauthenticated Path Traversal File Read via WOResourceRequestHandler"
  },
  "CVE-2026-161211": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "validator; vnu-jar",
   "cna_vendor": "validator; nu.validator",
   "cvss_score": 9.8,
@@ -88826,7 +88843,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89144,7 +89161,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89294,7 +89311,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89523,7 +89540,7 @@
   "title": "Thymeleaf: Improper recognition of unauthorized syntax patterns in sandboxed Thymeleaf expressions"
  },
  "CVE-2026-41940": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "cPanel; WP Squared; WHM",
   "cna_vendor": "WebPros",
   "cvss_score": 9.3,
@@ -89533,7 +89550,7 @@
    "CWE-306"
   ],
   "date_published": "2026-04-29T15:10:37.899Z",
-  "date_updated": "2026-09-30T17:20:17.713Z",
+  "date_updated": "2026-12-30T02:33:17.300Z",
   "description": "cPanel and WHM versions after 11.40 contain an authentication bypass vulnerability in the login flow that allows unauthenticated remote attackers to gain unauthorized access to the control panel.",
   "title": "WebPros cPanel and WHM Authentication Bypass via Login Flow"
  },
@@ -89780,7 +89797,7 @@
   "title": "WordPress MasterStudy LMS plugin <= 3.7.29 - SQL Injection vulnerability"
  },
  "CVE-2026-42796": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Arelle",
   "cna_vendor": "Arelle",
   "cvss_score": 9.2,
@@ -89790,7 +89807,7 @@
    "CWE-306"
   ],
   "date_published": "2026-05-04T17:19:43.020Z",
-  "date_updated": "2026-11-08T14:03:19.409Z",
+  "date_updated": "2026-12-30T02:33:22.904Z",
   "description": "Arelle before 2.39.10 contains an unauthenticated remote code execution vulnerability in the /rest/configure REST endpoint that accepts a plugins query parameter and forwards it to the plugin manager without authentication or authorization. Attackers can supply a URL to a malicious Python file through the plugins parameter, causing the Arelle webserver to download and execute the attacker-controlled code within the Arelle process with its privileges.",
   "title": "Arelle < 2.39.10 Unauthenticated RCE via /rest/configure"
  },
@@ -89856,7 +89873,7 @@
   "title": "WeePie Cookie Allow <= 3.4.11 - Unauthenticated SQL Injection via 'consent' Parameter"
  },
  "CVE-2026-43284": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Linux",
   "cna_vendor": "Linux",
   "cvss_score": 8.8,
@@ -90136,7 +90153,7 @@
   "title": "Chamilo LMS CStudio upload flow allows unauthenticated remote code execution"
  },
  "CVE-2026-45247": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Full Page Cache Warmer for Magento 2",
   "cna_vendor": "Mirasvit",
   "cvss_score": 9.3,
@@ -90146,7 +90163,7 @@
    "CWE-502"
   ],
   "date_published": "2026-05-26T14:15:33.596Z",
-  "date_updated": "2026-06-04T03:55:44.156Z",
+  "date_updated": "2026-12-30T02:33:34.432Z",
   "description": "Mirasvit Full Page Cache Warmer for Magento 2 before version 1.11.12 contains a PHP object injection vulnerability that allows unauthenticated attackers to achieve remote code execution by supplying a crafted serialized PHP object in the CacheWarmer cookie. Attackers can exploit the unrestricted call to PHP's native unserialize() function combined with gadget chains available in Magento and its dependencies to execute arbitrary code on the server.",
   "title": "Mirasvit Cache Warmer for Magento < 1.11.12 PHP Object Injection"
  },
@@ -90351,7 +90368,7 @@
   "title": null
  },
  "CVE-2026-47100": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Funnel Builder for WooCommerce Checkout",
   "cna_vendor": "FunnelKit",
   "cvss_score": 8.7,
@@ -90361,7 +90378,7 @@
    "CWE-862"
   ],
   "date_published": "2026-05-19T14:00:55.318Z",
-  "date_updated": "2026-07-28T01:48:58.037Z",
+  "date_updated": "2026-12-30T02:33:37.278Z",
   "description": "Funnel Builder for WooCommerce Checkout prior to 3.15.0.3 contains a missing authorization vulnerability in the public checkout endpoint that allows unauthenticated attackers to invoke internal methods and write arbitrary data to the plugin's External Scripts global setting. Attackers can inject malicious JavaScript through the External Scripts setting that executes in the browsers of all checkout page visitors.",
   "title": "Funnel Builder for WooCommerce Checkout < 3.15.0.3 Missing Authorization via AJAX"
  },
@@ -91050,7 +91067,7 @@
   "title": "Langflow - Path Traversal Arbitrary File Write via upload_user_file"
  },
  "CVE-2026-50522": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -91060,7 +91077,7 @@
    "CWE-502"
   ],
   "date_published": "2026-07-14T17:05:27.656Z",
-  "date_updated": "2026-12-29T01:46:08.054Z",
+  "date_updated": "2026-12-30T02:18:14.641Z",
   "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Remote Code Execution Vulnerability"
  },
@@ -91216,7 +91233,7 @@
   "title": "WordPress SEO Plugin by Squirrly SEO plugin <= 12.4.16 - Broken Access Control vulnerability"
  },
  "CVE-2026-52728": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "genericobject",
   "cna_vendor": "pluginsGLPI",
   "cvss_score": 8.9,
@@ -91450,7 +91467,7 @@
   "title": "SiYuan: Path Traversal via Double URL Encoding in /assets/*path (publish mode arbitrary file\u2500read)"
  },
  "CVE-2026-54121": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -91460,7 +91477,7 @@
    "CWE-285"
   ],
   "date_published": "2026-07-14T17:08:20.916Z",
-  "date_updated": "2026-12-29T01:48:24.222Z",
+  "date_updated": "2026-12-30T02:20:33.811Z",
   "description": "Improper authorization in Active Directory Certificate Services (AD CS) allows an authorized attacker to elevate privileges over a network.",
   "title": "Active Directory Certificate Services Elevation of Privilege Vulnerability"
  },
@@ -91634,7 +91651,7 @@
   "title": "WordPress Filter & Grids plugin <= 3.11.5 - SQL Injection vulnerability"
  },
  "CVE-2026-55040": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.1,
@@ -91644,7 +91661,7 @@
    "CWE-1390"
   ],
   "date_published": "2026-07-14T17:09:00.641Z",
-  "date_updated": "2026-12-29T01:48:56.860Z",
+  "date_updated": "2026-12-30T02:21:05.670Z",
   "description": "Weak authentication in Microsoft Office SharePoint allows an unauthorized attacker to bypass a security feature over a network.",
   "title": "Microsoft SharePoint Server Security Feature Bypass Vulnerability"
  },
@@ -91879,7 +91896,7 @@
   "title": "WordPress Advance Product Search plugin <= 1.4.4 - SQL Injection vulnerability"
  },
  "CVE-2026-56155": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -91889,12 +91906,12 @@
    "CWE-1220"
   ],
   "date_published": "2026-07-14T17:05:11.702Z",
-  "date_updated": "2026-12-29T01:45:55.461Z",
+  "date_updated": "2026-12-30T02:18:02.550Z",
   "description": "Insufficient granularity of access control in Active Directory Federation Services (AD FS) allows an authorized attacker to elevate privileges locally.",
   "title": "Active Directory Federation Services Elevation of Privilege Vulnerability"
  },
  "CVE-2026-56164": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 5.3,
@@ -91904,7 +91921,7 @@
    "CWE-306"
   ],
   "date_published": "2026-07-14T17:05:12.313Z",
-  "date_updated": "2026-12-29T01:45:55.885Z",
+  "date_updated": "2026-12-30T02:18:02.982Z",
   "description": "Missing authentication for critical function in Microsoft Office SharePoint allows an unauthorized attacker to elevate privileges over a network.",
   "title": "Microsoft SharePoint Server Elevation of Privilege Vulnerability"
  },
@@ -92209,7 +92226,7 @@
   "title": null
  },
  "CVE-2026-58138": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "conductor",
   "cna_vendor": "conductor-oss",
   "cvss_score": 9.3,
@@ -92219,7 +92236,7 @@
    "CWE-94"
   ],
   "date_published": "2026-06-30T18:44:12.734Z",
-  "date_updated": "2026-11-08T14:06:45.906Z",
+  "date_updated": "2026-12-30T02:36:10.976Z",
   "description": "Orkes Conductor 3.21.21 before 3.30.2 contains an unauthenticated remote code execution vulnerability that allows remote attackers to execute arbitrary OS commands by submitting inline workflow definitions containing malicious JavaScript or Python expressions to the workflow API endpoint prior to authentication. Attackers can exploit unsandboxed GraalVM evaluators configured with HostAccess.ALL or allowAllAccess(true) through INLINE, LAMBDA, DO_WHILE, and SWITCH task types to invoke arbitrary system commands via Java reflection or direct subprocess calls.",
   "title": "Orkes Conductor 3.21.21 < 3.30.2 Unauthenticated RCE via GraalVM Script Evaluators"
  },
@@ -92286,7 +92303,7 @@
   "title": "Shenzhen Aitemi M300 MT02 Unauthenticated OS Command Injection via protocol.csp"
  },
  "CVE-2026-58480": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Blocksy Companion",
   "cna_vendor": "Creative Themes",
   "cvss_score": 9.2,
@@ -92296,12 +92313,12 @@
    "CWE-434"
   ],
   "date_published": "2026-07-08T13:05:02.727Z",
-  "date_updated": "2026-07-14T22:03:17.700Z",
+  "date_updated": "2026-12-30T02:36:19.072Z",
   "description": "Blocksy Companion Pro plugin for WordPress before 2.1.47 contains an unauthenticated arbitrary file upload vulnerability that allows attackers to upload executable files by bypassing extension validation in the save_attachments function exposed through the Advanced Reviews feature. Attackers can exploit the Custom Fonts extension's flawed strpos() substring check by uploading double-extension filenames such as shell.woff2.php, causing the validation to pass on the substring match while the web server executes the file as PHP, achieving remote code execution.",
   "title": "Blocksy Companion Pro < 2.1.47 Unauthenticated File Upload via save_attachments"
  },
  "CVE-2026-58644": {
-  "checked_at": "2026-12-29T05:35:48.911750+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -92311,7 +92328,7 @@
    "CWE-502"
   ],
   "date_published": "2026-07-14T17:05:37.431Z",
-  "date_updated": "2026-12-29T01:46:14.567Z",
+  "date_updated": "2026-12-30T02:18:21.197Z",
   "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Remote Code Execution Vulnerability"
  },
@@ -92516,7 +92533,7 @@
   "title": null
  },
  "CVE-2026-60105": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Monsta FTP",
   "cna_vendor": "Monsta Limited of New Zealand",
   "cvss_score": 7.7,
@@ -92526,7 +92543,7 @@
    "CWE-918"
   ],
   "date_published": "2026-07-08T21:02:37.204Z",
-  "date_updated": "2026-07-14T22:03:32.053Z",
+  "date_updated": "2026-12-30T02:36:34.878Z",
   "description": "Monsta FTP before 2.14.5 contains a server-side request forgery vulnerability in the fetchRemoteFile action caused by an incomplete IP blocklist check in the isBlockedIP() function, which fails to detect embedded IPv4 addresses within IPv4-mapped IPv6 addresses. An unauthenticated attacker can obtain a CSRF token from the public getSystemVars endpoint and submit a fetchRemoteFile request with a source URL resolving to an IPv4-mapped address, causing the server to issue HTTP requests to internal services and write responses to an attacker-controlled FTP destination, enabling retrieval of cloud instance metadata credentials.",
   "title": "Monsta FTP < 2.14.5 SSRF via IPv4-Mapped IPv6 Address Bypass"
  },
@@ -92561,7 +92578,7 @@
   "title": "Oliver POS <= 2.4.2.6 - Unauthenticated Authorization Bypass Through User-Controlled Key to 'OliverAuth' Header"
  },
  "CVE-2026-61500": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "hfs",
   "cna_vendor": "rejetto",
   "cvss_score": 9.3,
@@ -92571,12 +92588,12 @@
    "CWE-338"
   ],
   "date_published": "2026-07-13T17:21:55.747Z",
-  "date_updated": "2026-12-01T19:38:34.840Z",
+  "date_updated": "2026-12-30T02:36:49.846Z",
   "description": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
   "title": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key"
  },
  "CVE-2026-61511": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "vBulletin",
   "cna_vendor": "vBulletin",
   "cvss_score": 9.3,
@@ -92586,7 +92603,7 @@
    "CWE-95"
   ],
   "date_published": "2026-07-27T12:39:16.085Z",
-  "date_updated": "2026-11-03T22:13:30.204Z",
+  "date_updated": "2026-12-30T02:36:58.375Z",
   "description": "vBulletin 5.x through 5.7.5 and 6.x through 6.2.1 contains an eval injection vulnerability in the vB5_Template_Runtime::runMaths() method within the template runtime that allows unauthenticated remote attackers to execute arbitrary PHP code by supplying crafted input through the pagenav[pagenumber] parameter. Attackers can exploit the insufficiently restrictive regex filter by using phpfuck-style encoding with permitted characters to inject and execute arbitrary PHP code via the unauthenticated ajax/render template route without any authentication.",
   "title": "vBulletin < 6.2.2 Eval Injection RCE via vb5/template/runtime.php"
  },
@@ -92834,7 +92851,7 @@
   "title": "fastapi-code-generator: Import-time RCE via route path -> unescaped @app.get('...') decorator"
  },
  "CVE-2026-63520": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -92844,7 +92861,7 @@
    "CWE-20"
   ],
   "date_published": "2026-08-11T17:03:31.370Z",
-  "date_updated": "2026-12-29T18:24:31.097Z",
+  "date_updated": "2026-12-30T02:16:20.941Z",
   "description": "Improper input validation in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Server Remote Code Execution Vulnerability"
  },
@@ -93014,7 +93031,7 @@
   "title": "Traefik before v2.11.52 Authentication Bypass via ReplacePathRegex"
  },
  "CVE-2026-65660": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft SharePoint Enterprise Server 2016; Microsoft SharePoint Server 2019; Microsoft SharePoint Server Subscription Edition",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -93024,7 +93041,7 @@
    "CWE-94"
   ],
   "date_published": "2026-08-11T17:04:55.666Z",
-  "date_updated": "2026-12-29T18:25:37.073Z",
+  "date_updated": "2026-12-30T02:17:30.892Z",
   "description": "Improper control of generation of code ('code injection') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
   "title": "Microsoft SharePoint Server Remote Code Execution Vulnerability"
  },
@@ -93074,7 +93091,7 @@
   "title": "Joomla Extension - balbooa.com - Authenticated arbitrary file upload in Gridbox < 2.20.2"
  },
  "CVE-2026-66047": {
-  "checked_at": "2026-12-10T09:16:15.066714+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "ProfilePress",
   "cna_vendor": "Proper Fraction",
   "cvss_score": 9.2,
@@ -93085,7 +93102,7 @@
    "CWE-330"
   ],
   "date_published": "2026-08-31T14:46:41.174Z",
-  "date_updated": "2026-10-01T15:20:16.267Z",
+  "date_updated": "2026-12-30T02:37:41.517Z",
   "description": "ProfilePress (wp-user-avatar) WordPress plugin before 4.17.2 contains an unauthenticated remote code execution vulnerability that allows unauthenticated attackers to install and activate arbitrary plugins by brute-forcing a weak 32-bit connect token via the ppress_connect_process AJAX handler. Attackers can supply a caller-controlled URL through the file request parameter to trigger silent plugin installation and activation, achieving PHP code execution as the web-server user.",
   "title": "ProfilePress WordPress Plugin < 4.17.2 Unauthenticated Arbitrary Plugin Installation RCE"
  },
@@ -93405,7 +93422,7 @@
   "title": "Sandbox Escape in ServiceNow AI Platform"
  },
  "CVE-2026-68820": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7,
@@ -93415,7 +93432,7 @@
    "CWE-416"
   ],
   "date_published": "2026-08-11T17:05:15.930Z",
-  "date_updated": "2026-12-29T18:25:53.684Z",
+  "date_updated": "2026-12-30T02:17:47.765Z",
   "description": "Use after free in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
   "title": "Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability"
  },
@@ -93465,7 +93482,7 @@
   "title": null
  },
  "CVE-2026-69836": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft Entra",
   "cna_vendor": "Microsoft",
   "cvss_score": 10,
@@ -93475,7 +93492,7 @@
    "CWE-502"
   ],
   "date_published": "2026-08-20T21:43:12.611Z",
-  "date_updated": "2026-12-29T18:24:37.971Z",
+  "date_updated": "2026-12-30T02:16:28.179Z",
   "description": "Deserialization of untrusted data in Microsoft Entra ID allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Entra ID Remote Code Execution Vulnerability"
  },
@@ -94701,7 +94718,7 @@
   "title": "Burst Statistics 3.4.0 - 3.4.1.1 - Authentication Bypass to Admin Account Takeover"
  },
  "CVE-2026-81963": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -94712,7 +94729,7 @@
    "CWE-284"
   ],
   "date_published": "2026-09-08T17:19:13.121Z",
-  "date_updated": "2026-12-29T18:33:10.184Z",
+  "date_updated": "2026-12-30T02:22:40.225Z",
   "description": "Improper link resolution before file access ('link following') in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
   "title": "Windows Update Stack Elevation of Privilege Vulnerability"
  },
@@ -95351,7 +95368,7 @@
   "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in GitLab"
  },
  "CVE-2026-85880": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows Server 2012; Windows Server 2012 (Server Core installation); Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.8,
@@ -95362,7 +95379,7 @@
    "CWE-908"
   ],
   "date_published": "2026-09-08T17:14:21.465Z",
-  "date_updated": "2026-12-29T18:29:15.989Z",
+  "date_updated": "2026-12-30T02:18:43.373Z",
   "description": "Heap-based buffer overflow in Windows ALPC allows an authorized attacker to elevate privileges locally.",
   "title": "Windows Advanced Local Procedure Call (ALPC) Elevation of Privilege Vulnerability"
  },
@@ -96589,7 +96606,7 @@
   "title": "WordPress GiveWP plugin <= 4.16.9 - Sensitive Data Exposure vulnerability"
  },
  "CVE-2026-96951": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "Microsoft Edge (Chromium-based); Outlook.com; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 version 23H2; Windows 11 Version 23H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2012 R2; Windows Server 2012 R2 (Server Core installation); Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.8,
@@ -96599,7 +96616,7 @@
    "CWE-77"
   ],
   "date_published": "2026-10-13T19:01:26.801Z",
-  "date_updated": "2026-12-29T18:37:19.597Z",
+  "date_updated": "2026-12-30T02:23:44.494Z",
   "description": "Improper neutralization of special elements used in a command ('command injection') in Windows Shell allows an unauthorized attacker to bypass a security feature over a network.",
   "title": "Windows Shell Security Feature Bypass Vulnerability"
  },
