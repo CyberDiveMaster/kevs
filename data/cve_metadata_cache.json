@@ -79202,7 +79202,7 @@
   "title": "MailOptin <= 1.2.78.6 - Unauthenticated Privilege Escalation to 'form_custom_field_mappings' Parameter"
  },
  "CVE-2026-109618": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-30T21:00:14.088535+00:00",
   "cna_product": "PHP",
   "cna_vendor": "PHP Group",
   "cvss_score": 9.2,
@@ -79221,7 +79221,7 @@
   "title": "RCE via OOM corruption"
  },
  "CVE-2026-109619": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-30T21:00:14.088535+00:00",
   "cna_product": "PHP",
   "cna_vendor": "PHP Group",
   "cvss_score": 9.2,
