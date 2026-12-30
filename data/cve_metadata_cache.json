@@ -45171,6 +45171,23 @@
   "description": "The WooCommerce Checkout Field Manager WordPress plugin before 18.0 does not validate files to be uploaded, which could allow unauthenticated attackers to upload arbitrary files such as PHP on the server",
   "title": "WooCommerce Checkout Field Manager < 18.0 - Unauthenticated Arbitrary File Upload"
  },
+ "CVE-2022-4375": {
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
+  "cna_product": "MCMS",
+  "cna_vendor": "Mingsoft",
+  "cvss_score": 6.3,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-707",
+   "CWE-74",
+   "CWE-89"
+  ],
+  "date_published": "2022-12-09T00:00:00.000Z",
+  "date_updated": "2025-04-15T13:06:55.576Z",
+  "description": "A vulnerability was found in Mingsoft MCMS up to 5.2.9. It has been classified as critical. Affected is an unknown function of the file /cms/category/list. The manipulation of the argument sqlWhere leads to sql injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 5.2.10 is able to address this issue. It is recommended to upgrade the affected component. The identifier of this vulnerability is VDB-215196.",
+  "title": "Mingsoft MCMS list sql injection"
+ },
  "CVE-2022-43769": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Pentaho Business Analytics Server",
@@ -74734,7 +74751,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -80836,7 +80853,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -81634,6 +81651,21 @@
   "date_updated": "2026-11-13T15:56:40.944Z",
   "description": "OpenEMR before 8.5.0 contains a missing authorization vulnerability in dynamic_finder_ajax.php that allows authenticated users without patients/demo permission to query patient demographics. Attackers can supply arbitrary patient_data columns via the sColumns parameter to enumerate names, dates of birth, contact details, and Social Security numbers across the practice.",
   "title": "OpenEMR before 8.5.0 Missing Authorization via dynamic_finder_ajax.php Patient Finder"
+ },
+ "CVE-2026-126473": {
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
+  "cna_product": "openemr",
+  "cna_vendor": "openemr",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-863"
+  ],
+  "date_published": "2026-11-13T09:34:58.505Z",
+  "date_updated": "2026-11-13T18:41:27.864Z",
+  "description": "OpenEMR before 8.4.0 contains OAuth scope canonicalization and containment flaws that allow unauthenticated attackers to obtain unapproved system-level FHIR access. Attackers can register a colon-form system:Patient.read client that bypasses approval, then request unregistered system/Patient.write scope to read, modify, and create Patient records.",
+  "title": "OpenEMR before 8.4.0 OAuth Authorization Bypass via Scope Canonicalization"
  },
  "CVE-2026-126486": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -83392,6 +83424,21 @@
   "description": "PraisonAI before 0.3.155 contains an authentication bypass vulnerability that allows unauthenticated attackers to access protected handlers by requesting unprefixed routes. AuthEnforcementMiddleware only checks paths under /api/, so attackers can call /agents, /teams, /sessions and /run to read configuration, create sessions and execute agents.",
   "title": "PraisonAI before 0.3.155 Authentication Bypass via Unprefixed API Routes"
  },
+ "CVE-2026-140350": {
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
+  "cna_product": "AVideo",
+  "cna_vendor": "WWBN",
+  "cvss_score": 6.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-200"
+  ],
+  "date_published": "2026-12-01T14:30:14.502Z",
+  "date_updated": "2026-12-02T19:05:36.985Z",
+  "description": "AVideo before 29.8.0 contains an information disclosure vulnerability that allows anonymous attackers to retrieve stored video passwords via the video_from_program API with a playlists_id parameter. Attackers can query public or unlisted playlists to obtain bcrypt hashes or legacy plaintext passwords for password-protected videos, enabling offline cracking or direct access.",
+  "title": "AVideo before 29.8.0 Video Password Disclosure via video_from_program API"
+ },
  "CVE-2026-1405": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Slider Future",
@@ -83951,6 +83998,21 @@
   "description": "The Advanced Order Export For WooCommerce plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'display_name / account_display_name (external \u2014 WP core user-edit or WooCommerce save_account_details)' parameter in all versions up to, and including, 4.1.4 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The server-side esc_html() encoding is rendered ineffective because _wp_specialchars is called with double_encode=false, leaving pre-existing HTML entity references intact in the HTTP response, where they are subsequently decoded back to raw markup by Select2's $option.text() read-back.",
   "title": "Advanced Order Export For WooCommerce <= 4.1.4 - Authenticated (Subscriber+) Stored DOM-Based Cross-Site Scripting via User 'display_name' Parameter"
  },
+ "CVE-2026-146758": {
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
+  "cna_product": "OneDev",
+  "cna_vendor": "theonedev",
+  "cvss_score": 9.1,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-288"
+  ],
+  "date_published": "2026-12-07T18:21:42.135Z",
+  "date_updated": "2026-12-17T21:54:26.625Z",
+  "description": "OneDev before 17.2.5 contains an authentication bypass vulnerability that lets attackers holding a user's password skip enforced two-factor authentication through HTTP Basic logins. Attackers can send an Authorization: Basic header to the RESTful API, git smart HTTP, or Git LFS to act with the victim account's privileges.",
+  "title": "OneDev before 17.2.5 Two-Factor Authentication Bypass via HTTP Basic Authentication"
+ },
  "CVE-2026-146857": {
   "checked_at": "2026-12-30T04:36:17.330402+00:00",
   "cna_product": "MiCollab",
@@ -84282,7 +84344,7 @@
   "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
  },
  "CVE-2026-149358": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -88843,7 +88905,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89161,7 +89223,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89311,7 +89373,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-30T13:31:51.184030+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
