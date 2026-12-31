@@ -74751,7 +74751,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -78928,7 +78928,7 @@
   "title": null
  },
  "CVE-2026-107101": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "Trellix HX Console",
   "cna_vendor": "Trellix",
   "cvss_score": 9.2,
@@ -78938,12 +78938,12 @@
    "CWE-290"
   ],
   "date_published": "2026-12-14T19:34:50.574Z",
-  "date_updated": "2026-12-30T20:58:24.831Z",
+  "date_updated": "2026-12-31T04:55:51.134Z",
   "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
   "title": null
  },
  "CVE-2026-107105": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "Trellix HX Console",
   "cna_vendor": "Trellix",
   "cvss_score": 9.2,
@@ -78953,7 +78953,7 @@
    "CWE-288"
   ],
   "date_published": "2026-12-14T19:31:07.098Z",
-  "date_updated": "2026-12-30T20:58:23.836Z",
+  "date_updated": "2026-12-31T04:55:49.676Z",
   "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
   "title": null
  },
@@ -80883,7 +80883,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -81817,6 +81817,21 @@
   "description": "Traccar 3.15 before 6.17.0 contains an authentication bypass vulnerability in LdapProvider.login() that fails to reject empty passwords, causing LDAP binds to be performed as unauthenticated binds when LDAP authentication is enabled. Unauthenticated attackers who know a valid username can log in via POST /api/session or HTTP Basic authentication with an empty password against directories that permit unauthenticated binds, obtaining sessions for any account including administrators.",
   "title": "Traccar 3.15 before 6.17.0 Authentication Bypass via Empty LDAP Password"
  },
+ "CVE-2026-126805": {
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "cna_product": "AVideo",
+  "cna_vendor": "WWBN",
+  "cvss_score": 8.6,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-863"
+  ],
+  "date_published": "2026-11-11T20:53:08.078Z",
+  "date_updated": "2026-11-28T15:54:50.681Z",
+  "description": "WWBN AVideo before 29.8.0 contains an incorrect authorization vulnerability that allows delegated Videos Admin users to obtain video_id_hash values bound to any video owner via encoder endpoints like aVideoEncoderStatus.json.php. Attackers can request the hash for an administrator-owned video and replay it through useVideoHashOrLogin() for password-less login, gaining plugin upload, configuration, and user management access.",
+  "title": "WWBN AVideo before 29.8.0 Privilege Escalation via Encoder video_id_hash"
+ },
  "CVE-2026-126983": {
   "checked_at": "2026-12-28T21:54:12.731893+00:00",
   "cna_product": "Samba; Red Hat Enterprise Linux 10; Red Hat Enterprise Linux 10.0 Extended Update Support; Red Hat Enterprise Linux 10.2 Extended Update Support; Red Hat Enterprise Linux 8; Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support; Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On; Red Hat Enterprise Linux 8.8 Telecommunications Update Service; Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions; Red Hat Enterprise Linux 9; Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions; Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions; Red Hat Enterprise Linux 9.6 Extended Update Support; Red Hat Enterprise Linux 9.8 Extended Update Support; Red Hat Enterprise Linux 6; Red Hat Enterprise Linux 7; Red Hat OpenShift Container Platform 4; Red Hat OpenShift Container Platform 5",
@@ -82668,7 +82683,7 @@
   "title": "OpenEMR: Missing authorization on the portal OnsiteActivityView API discloses every patient's demographics and Social Security number"
  },
  "CVE-2026-13403": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "Trellix HX Console",
   "cna_vendor": "Trellix",
   "cvss_score": 10,
@@ -82678,7 +82693,7 @@
    "CWE-918"
   ],
   "date_published": "2026-12-14T19:30:02.692Z",
-  "date_updated": "2026-12-30T20:58:24.503Z",
+  "date_updated": "2026-12-31T04:55:50.492Z",
   "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
   "title": null
  },
@@ -83861,6 +83876,36 @@
   "description": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
   "title": null
  },
+ "CVE-2026-145028": {
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "cna_product": "AVideo",
+  "cna_vendor": "WWBN",
+  "cvss_score": 8.7,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-12-04T16:11:07.683Z",
+  "date_updated": "2026-12-09T04:34:45.304Z",
+  "description": "WWBN AVideo before 29.9.0 contains a missing authorization vulnerability in the public Roku feed (feed/index.php?roku=1) that allows unauthenticated attackers to bypass video password protection. Attackers can read the feed, where rowToRoku() emits direct source URLs for password-protected videos, and fetch the media file to watch it in full.",
+  "title": "WWBN AVideo before 29.9.0 Password Protection Bypass via Roku Feed"
+ },
+ "CVE-2026-145051": {
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "cna_product": "AVideo",
+  "cna_vendor": "WWBN",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-287"
+  ],
+  "date_published": "2026-12-04T16:10:41.012Z",
+  "date_updated": "2026-12-09T04:30:44.245Z",
+  "description": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's username can POST credentials to login.json.php to take over AVideo accounts, including administrators.",
+  "title": "WWBN AVideo before 29.9.0 Authentication Bypass via LoginWordPress Plugin"
+ },
  "CVE-2026-145459": {
   "checked_at": "2026-12-23T09:27:33.009551+00:00",
   "cna_product": "iOS and iPadOS",
@@ -84389,7 +84434,7 @@
   "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
  },
  "CVE-2026-149358": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -84431,6 +84476,21 @@
   "description": "Improper isolation or compartmentalization vulnerability in Apache Syncope. Apache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core process. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4. Users are recommended to upgrade to version 4.1.5 / 4.2.0, which no longer include the bundle. On all versions, including after an upgrade, check that the CMD connector bundle JAR file is not present in the configured bundles directory, remove it if it is, and restart all Core instances.",
   "title": "Apache Syncope: Improper isolation in ConnId CMD bundle enables Remote Code Execution"
  },
+ "CVE-2026-149411": {
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "cna_product": "AVideo",
+  "cna_vendor": "WWBN",
+  "cvss_score": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-287"
+  ],
+  "date_published": "2026-12-10T14:50:34.929Z",
+  "date_updated": "2026-12-10T16:25:27.556Z",
+  "description": "WWBN AVideo from 29.1.0 before 29.10.0 contains an incomplete fix in the Meet plugin's uploadRecordedVideo.json.php endpoint, which starts an HTTP session and assigns the user selected by the uploaded filename to $_SESSION['user']. Attackers holding the Meet shared secret can upload a file named like 1-admin-session-check.mp4 and reuse the returned session cookie to act as any existing user, including the administrator.",
+  "title": "WWBN AVideo from 29.1.0 before 29.10.0 Session Hijacking via Meet Upload Endpoint"
+ },
  "CVE-2026-14955": {
   "checked_at": "2026-12-23T18:32:45.196965+00:00",
   "cna_product": "Checkout Field Editor for WooCommerce (Pro)",
@@ -84447,7 +84507,7 @@
   "title": "Checkout Field Editor for WooCommerce (Pro) <= 3.7.7 - Authenticated (Subscriber+) Path Traversal to Arbitrary File Read via 'thwcfe_legacy_file' Parameter"
  },
  "CVE-2026-149566": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "VMware vCenter; VMware Cloud Foundation (vCenter); VMware Telco Cloud Platform (vCenter); VMware Telco Cloud Infrastructure (vCenter)",
   "cna_vendor": "VMware",
   "cvss_score": 7.2,
@@ -84457,7 +84517,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-17T16:55:06.198Z",
-  "date_updated": "2026-12-30T20:58:24.142Z",
+  "date_updated": "2026-12-31T04:55:48.357Z",
   "description": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation) VMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)",
   "title": "VMware vCenter sendmail authenticated command-injection vulnerability"
  },
@@ -84566,6 +84626,21 @@
   "date_updated": "2026-08-12T19:39:17.004Z",
   "description": "The giftware WordPress plugin before 4.2.10 does not validate the type of uploaded files in one of its upload paths, allowing unauthenticated users to upload arbitrary files, including PHP code, which can lead to remote code execution.",
   "title": "Gift Cards For WooCommerce Pro < 4.2.10 - Unauthenticated Arbitrary File Upload"
+ },
+ "CVE-2026-150654": {
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "cna_product": "AVideo",
+  "cna_vendor": "WWBN",
+  "cvss_score": 8.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-12-12T14:16:39.004Z",
+  "date_updated": "2026-12-25T13:04:15.613Z",
+  "description": "WWBN AVideo through 29.20.1 contains a missing authorization vulnerability in its shipped NGINX configuration that allows unauthenticated attackers to access password-protected live streams by requesting /live HLS resources directly. Attackers who know a stream path can download the .m3u8 playlist, AES-128 key files, and segments, bypassing Live password protection and HLS encryption.",
+  "title": "WWBN AVideo through 29.20.1 Missing Authorization in NGINX /live HLS Origin"
  },
  "CVE-2026-150940": {
   "checked_at": "2026-12-21T20:41:14.005436+00:00",
@@ -85339,7 +85414,7 @@
   "title": null
  },
  "CVE-2026-160616": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "NG, MF",
   "cna_vendor": "PaperCut",
   "cvss_score": 7.1,
@@ -85349,7 +85424,7 @@
    "CWE-1220"
   ],
   "date_published": "2026-12-28T23:24:06.325Z",
-  "date_updated": "2026-12-30T20:58:25.474Z",
+  "date_updated": "2026-12-31T04:55:51.765Z",
   "description": "An external API in PaperCut MF/NG doesn\u2019t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
   "title": "Configuration can be changed by non-privileged users"
  },
@@ -85369,7 +85444,7 @@
   "title": "Sensitive settings exposure"
  },
  "CVE-2026-160618": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "NG, MF",
   "cna_vendor": "PaperCut",
   "cvss_score": 5.9,
@@ -85379,12 +85454,12 @@
    "CWE-73"
   ],
   "date_published": "2026-12-28T23:30:52.276Z",
-  "date_updated": "2026-12-30T20:58:25.793Z",
+  "date_updated": "2026-12-31T04:55:52.729Z",
   "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API. On servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
   "title": "Scan destination validation"
  },
  "CVE-2026-160619": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "NG, MF",
   "cna_vendor": "PaperCut",
   "cvss_score": 9.2,
@@ -85394,7 +85469,7 @@
    "CWE-502"
   ],
   "date_published": "2026-12-28T23:17:01.480Z",
-  "date_updated": "2026-12-30T20:58:26.113Z",
+  "date_updated": "2026-12-31T04:55:49.003Z",
   "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
   "title": null
  },
@@ -85444,7 +85519,7 @@
   "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets"
  },
  "CVE-2026-160790": {
-  "checked_at": "2026-12-29T21:41:43.116719+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "MikoPBX",
   "cna_vendor": "MIKO",
   "cvss_score": 8.7,
@@ -85454,8 +85529,8 @@
    "CWE-22"
   ],
   "date_published": "2026-12-28T22:18:50.829Z",
-  "date_updated": "2026-12-29T16:07:20.007Z",
-  "description": "MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers can read arbitrary files from the appliance, including /etc/passwd and the mikopbx.db configuration database that stores SIP trunk and extension credentials. This vulnerability bypasses the fixes for GHSA-29cw-5q24-xq86 and GHSA-v6rc-m82g-g2hx. Exploitation evidence was first observed by VulnCheck Canary Intelligence on 2026-12-19.",
+  "date_updated": "2026-12-31T03:10:16.315Z",
+  "description": "MikoPBX before 2026.12.32 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers can read arbitrary files from the appliance, including /etc/passwd and the mikopbx.db configuration database that stores SIP trunk and extension credentials. This vulnerability bypasses the fixes for GHSA-29cw-5q24-xq86 and GHSA-v6rc-m82g-g2hx. Exploitation evidence was first observed by VulnCheck Canary Intelligence on 2026-12-19.",
   "title": "MikoPBX <= 2026.11.1 Unauthenticated Path Traversal via CDR v2 Playback Endpoint"
  },
  "CVE-2026-160795": {
@@ -89025,7 +89100,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89343,7 +89418,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89493,7 +89568,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -96566,7 +96641,7 @@
   "title": "WordPress GamiPress plugin <= 8.0.2 - SQL Injection vulnerability"
  },
  "CVE-2026-94182": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "PaperCut NG/MF",
   "cna_vendor": "PaperCut",
   "cvss_score": 9.3,
@@ -96576,7 +96651,7 @@
    "CWE-1390"
   ],
   "date_published": "2026-12-10T05:08:12.772Z",
-  "date_updated": "2026-12-30T20:58:25.140Z",
+  "date_updated": "2026-12-31T04:55:47.371Z",
   "description": "A weak authentication vulnerability exists in PaperCut NG/MF\u2019s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
   "title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint"
  },
