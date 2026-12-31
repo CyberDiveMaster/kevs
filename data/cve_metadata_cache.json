@@ -56000,6 +56000,21 @@
   "description": "The Spam protection, Anti-Spam, FireWall by CleanTalk plugin for WordPress is vulnerable to unauthorized Arbitrary Plugin Installation due to an missing empty value check on the 'api_key' value in the 'perform' function in all versions up to, and including, 6.44. This makes it possible for unauthenticated attackers to install and activate arbitrary plugins which can be leveraged to achieve remote code execution if another vulnerable plugin is installed and activated.",
   "title": "Spam protection, Anti-Spam, FireWall by CleanTalk <= 6.44 - Authorization Bypass due to Missing Empty Value Check to Unauthenticated Arbitrary Plugin Installation"
  },
+ "CVE-2024-10801": {
+  "checked_at": "2026-12-31T21:00:10.547783+00:00",
+  "cna_product": "WordPress User Extra Fields",
+  "cna_vendor": "vanquish",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-434"
+  ],
+  "date_published": "2024-11-09T07:35:05.848Z",
+  "date_updated": "2026-04-08T16:58:50.291Z",
+  "description": "The WordPress User Extra Fields plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the ajax_manage_file_chunk_upload() function in all versions up to, and including, 16.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible. User registration must be enabled for this to be exploited.",
+  "title": "WordPress User Extra Fields <= 16.5 - Unauthenticated Arbitrary File Upload"
+ },
  "CVE-2024-10857": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Product Input Fields for WooCommerce",
