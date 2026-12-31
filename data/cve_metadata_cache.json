@@ -78808,7 +78808,7 @@
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
  },
  "CVE-2026-105519": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -78818,7 +78818,7 @@
    "CWE-41"
   ],
   "date_published": "2026-12-10T19:17:29.320Z",
-  "date_updated": "2026-12-30T02:13:55.757Z",
+  "date_updated": "2026-12-30T23:50:37.261Z",
   "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
  },
@@ -78928,7 +78928,7 @@
   "title": null
  },
  "CVE-2026-107101": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "Trellix HX Console",
   "cna_vendor": "Trellix",
   "cvss_score": 9.2,
@@ -78938,12 +78938,12 @@
    "CWE-290"
   ],
   "date_published": "2026-12-14T19:34:50.574Z",
-  "date_updated": "2026-12-30T16:48:08.272Z",
+  "date_updated": "2026-12-30T20:58:24.831Z",
   "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
   "title": null
  },
  "CVE-2026-107105": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "Trellix HX Console",
   "cna_vendor": "Trellix",
   "cvss_score": 9.2,
@@ -78953,7 +78953,7 @@
    "CWE-288"
   ],
   "date_published": "2026-12-14T19:31:07.098Z",
-  "date_updated": "2026-12-30T16:48:07.720Z",
+  "date_updated": "2026-12-30T20:58:23.836Z",
   "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
   "title": null
  },
@@ -79202,7 +79202,7 @@
   "title": "MailOptin <= 1.2.78.6 - Unauthenticated Privilege Escalation to 'form_custom_field_mappings' Parameter"
  },
  "CVE-2026-109618": {
-  "checked_at": "2026-12-30T21:00:14.088535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "PHP",
   "cna_vendor": "PHP Group",
   "cvss_score": 9.2,
@@ -79221,7 +79221,7 @@
   "title": "RCE via OOM corruption"
  },
  "CVE-2026-109619": {
-  "checked_at": "2026-12-30T21:00:14.088535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "PHP",
   "cna_vendor": "PHP Group",
   "cvss_score": 9.2,
@@ -82668,7 +82668,7 @@
   "title": "OpenEMR: Missing authorization on the portal OnsiteActivityView API discloses every patient's demographics and Social Security number"
  },
  "CVE-2026-13403": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "Trellix HX Console",
   "cna_vendor": "Trellix",
   "cvss_score": 10,
@@ -82678,7 +82678,7 @@
    "CWE-918"
   ],
   "date_published": "2026-12-14T19:30:02.692Z",
-  "date_updated": "2026-12-30T16:48:08.105Z",
+  "date_updated": "2026-12-30T20:58:24.503Z",
   "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
   "title": null
  },
@@ -83379,7 +83379,7 @@
   "title": "Incorrect privilege assignment in PKP OJS/OMP/OPS"
  },
  "CVE-2026-139934": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "Azure API Management (APIM)",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -83389,7 +83389,7 @@
    "CWE-863"
   ],
   "date_published": "2026-12-03T23:20:54.796Z",
-  "date_updated": "2026-12-30T02:14:09.451Z",
+  "date_updated": "2026-12-30T23:50:50.905Z",
   "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
   "title": "Azure API Management Elevation of Privilege Vulnerability"
  },
@@ -83697,7 +83697,7 @@
   "title": "FireBox <= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover"
  },
  "CVE-2026-142748": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -83707,7 +83707,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-08T17:59:34.908Z",
-  "date_updated": "2026-12-30T02:21:12.870Z",
+  "date_updated": "2026-12-30T23:57:42.263Z",
   "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
   "title": ".NET Framework Remote Code Execution Vulnerability"
  },
@@ -83922,7 +83922,7 @@
   "title": "BerriAI LiteLLM before 1.88.6 File Read and RCE via /utils/transform_request"
  },
  "CVE-2026-145693": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "Microsoft Exchange Server Subscription Edition RTM",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.3,
@@ -83932,12 +83932,12 @@
    "CWE-79"
   ],
   "date_published": "2026-12-07T18:51:33.669Z",
-  "date_updated": "2026-12-30T02:14:24.239Z",
+  "date_updated": "2026-12-30T23:51:05.078Z",
   "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
  "CVE-2026-145705": {
-  "checked_at": "2026-12-30T04:36:17.330402+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.5,
@@ -83947,7 +83947,7 @@
    "CWE-125"
   ],
   "date_published": "2026-12-08T17:52:34.031Z",
-  "date_updated": "2026-12-30T02:13:54.337Z",
+  "date_updated": "2026-12-30T23:50:35.831Z",
   "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
   "title": "Windows HTTP.sys Information Disclosure Vulnerability"
  },
@@ -84447,7 +84447,7 @@
   "title": "Checkout Field Editor for WooCommerce (Pro) <= 3.7.7 - Authenticated (Subscriber+) Path Traversal to Arbitrary File Read via 'thwcfe_legacy_file' Parameter"
  },
  "CVE-2026-149566": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "VMware vCenter; VMware Cloud Foundation (vCenter); VMware Telco Cloud Platform (vCenter); VMware Telco Cloud Infrastructure (vCenter)",
   "cna_vendor": "VMware",
   "cvss_score": 7.2,
@@ -84457,7 +84457,7 @@
    "CWE-78"
   ],
   "date_published": "2026-12-17T16:55:06.198Z",
-  "date_updated": "2026-12-30T16:48:07.917Z",
+  "date_updated": "2026-12-30T20:58:24.142Z",
   "description": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation) VMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)",
   "title": "VMware vCenter sendmail authenticated command-injection vulnerability"
  },
@@ -85339,7 +85339,7 @@
   "title": null
  },
  "CVE-2026-160616": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "NG, MF",
   "cna_vendor": "PaperCut",
   "cvss_score": 7.1,
@@ -85349,7 +85349,7 @@
    "CWE-1220"
   ],
   "date_published": "2026-12-28T23:24:06.325Z",
-  "date_updated": "2026-12-30T16:48:08.635Z",
+  "date_updated": "2026-12-30T20:58:25.474Z",
   "description": "An external API in PaperCut MF/NG doesn\u2019t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
   "title": "Configuration can be changed by non-privileged users"
  },
@@ -85369,7 +85369,7 @@
   "title": "Sensitive settings exposure"
  },
  "CVE-2026-160618": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "NG, MF",
   "cna_vendor": "PaperCut",
   "cvss_score": 5.9,
@@ -85379,12 +85379,12 @@
    "CWE-73"
   ],
   "date_published": "2026-12-28T23:30:52.276Z",
-  "date_updated": "2026-12-30T16:48:08.792Z",
+  "date_updated": "2026-12-30T20:58:25.793Z",
   "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API. On servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
   "title": "Scan destination validation"
  },
  "CVE-2026-160619": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "NG, MF",
   "cna_vendor": "PaperCut",
   "cvss_score": 9.2,
@@ -85394,7 +85394,7 @@
    "CWE-502"
   ],
   "date_published": "2026-12-28T23:17:01.480Z",
-  "date_updated": "2026-12-30T16:48:09.041Z",
+  "date_updated": "2026-12-30T20:58:26.113Z",
   "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
   "title": null
  },
@@ -85459,7 +85459,7 @@
   "title": "MikoPBX <= 2026.11.1 Unauthenticated Path Traversal via CDR v2 Playback Endpoint"
  },
  "CVE-2026-160795": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "SOPE; SOGo; mailcow-dockerized",
   "cna_vendor": "Alinto; mailcow",
   "cvss_score": 8.7,
@@ -85469,7 +85469,7 @@
    "CWE-22"
   ],
   "date_published": "2026-12-29T18:23:52.181Z",
-  "date_updated": "2026-12-30T19:07:28.341Z",
+  "date_updated": "2026-12-31T00:11:24.737Z",
   "description": "SOPE before 5.12.15, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.",
   "title": "SOPE before 5.12.15 Unauthenticated Path Traversal File Read via WOResourceRequestHandler"
  },
@@ -93046,6 +93046,24 @@
   "description": "In JetBrains TeamCity before 2026.1.3, 2025.11.7 unauthenticated remote code execution was possible via the agent polling protocol",
   "title": null
  },
+ "CVE-2026-63189": {
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "cna_product": "dialoqbase",
+  "cna_vendor": "n4ze3m",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-22",
+   "CWE-200",
+   "CWE-287",
+   "CWE-522"
+  ],
+  "date_published": "2026-11-18T15:53:57.942Z",
+  "date_updated": "2026-11-18T17:47:53.136Z",
+  "description": "Dialoqbase is an application for creating chatbots. Prior to 1.11.5, the unauthenticated GET /api/v1/view/* route in server/src/routes/api/v1/view/root.ts resolves its attacker-controlled wildcard path without normalization or containment, allowing traversal outside the intended uploads directory and arbitrary server file reads. Reading environment files can disclose DB_SECRET_KEY, the application\u2019s JWT signing key, which permits forged administrator tokens and takeover of bots, conversations, integrations, and stored third-party credentials. This issue is fixed in version 1.11.5.",
+  "title": "Dialoqbase: Unauthenticated path traversal in GET /api/v1/view/* leads to arbitrary file read and full application takeover"
+ },
  "CVE-2026-63219": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "core-geonetwork",
@@ -96548,7 +96566,7 @@
   "title": "WordPress GamiPress plugin <= 8.0.2 - SQL Injection vulnerability"
  },
  "CVE-2026-94182": {
-  "checked_at": "2026-12-30T20:51:34.007535+00:00",
+  "checked_at": "2026-12-31T01:34:22.075419+00:00",
   "cna_product": "PaperCut NG/MF",
   "cna_vendor": "PaperCut",
   "cvss_score": 9.3,
@@ -96558,7 +96576,7 @@
    "CWE-1390"
   ],
   "date_published": "2026-12-10T05:08:12.772Z",
-  "date_updated": "2026-12-30T16:48:08.469Z",
+  "date_updated": "2026-12-30T20:58:25.140Z",
   "description": "A weak authentication vulnerability exists in PaperCut NG/MF\u2019s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
   "title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint"
  },
