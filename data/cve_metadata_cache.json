@@ -7077,7 +7077,7 @@
   "title": null
  },
  "CVE-2013-0808": {
-  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -12195,7 +12195,7 @@
   "title": null
  },
  "CVE-2016-200017": {
-  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -14645,7 +14645,7 @@
   "title": null
  },
  "CVE-2017-16238": {
-  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -20163,7 +20163,7 @@
   "title": null
  },
  "CVE-2018-8616": {
-  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -23543,7 +23543,7 @@
   "title": null
  },
  "CVE-2019-3369": {
-  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -30661,7 +30661,7 @@
   "title": null
  },
  "CVE-2021-0027": {
-  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -46844,7 +46844,7 @@
   "title": null
  },
  "CVE-2023-1434": {
-  "checked_at": "2026-12-24T18:11:41.278307+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -74751,7 +74751,7 @@
   "title": null
  },
  "CVE-2025-53607": {
-  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -78808,7 +78808,7 @@
   "title": "TOTOLINK X6000R UploadFirmwareFile cstecgi.cgi firmware_check os command injection"
  },
  "CVE-2026-105519": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": "Microsoft Visual Studio 2017 version 15.9; Microsoft Visual Studio 2019 version 16.11; Microsoft Visual Studio 2022 version 17.14; Microsoft Visual Studio 2026 version 18.11; Microsoft Visual Studio 2026 version 18.13; Windows 10 Version 1607; Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2016; Windows Server 2016 (Server Core installation); Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 8.1,
@@ -78818,7 +78818,7 @@
    "CWE-41"
   ],
   "date_published": "2026-12-10T19:17:29.320Z",
-  "date_updated": "2026-12-30T23:50:37.261Z",
+  "date_updated": "2026-12-31T15:45:52.233Z",
   "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
  },
@@ -79139,6 +79139,21 @@
   "date_updated": "2026-10-13T16:04:13.730Z",
   "description": "A vulnerability was determined in Edimax BR-6208AC 1.32. This issue affects some unknown processing of the file /goform/formAutoFWupgrade. Executing a manipulation of the argument tftpsIP can lead to command injection. The attack may be performed from remote. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way. This vulnerability only affects products that are no longer supported by the maintainer.",
   "title": "Edimax BR-6208AC formAutoFWupgrade command injection"
+ },
+ "CVE-2026-109208": {
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "cna_product": "LearnPress \u2013 WordPress LMS Plugin for Create and Sell Online Courses",
+  "cna_vendor": "thimpress",
+  "cvss_score": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-10-17T02:31:06.356Z",
+  "date_updated": "2026-10-18T11:12:34.936Z",
+  "description": "The LearnPress \u2013 WordPress LMS Plugin for Create and Sell Online Courses plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'quantity (REST) / order_comments (checkout)' parameter in all versions up to, and including, 4.4.10 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. With guest checkout enabled the attack is fully unauthenticated; with guest checkout disabled, any Subscriber-level user can exploit both vectors through their own checkout.",
+  "title": "LearnPress <= 4.4.10 - Unauthenticated Stored Cross-Site Scripting via 'quantity' and 'order_comments' Parameters"
  },
  "CVE-2026-109357": {
   "checked_at": "2026-12-24T20:10:22.382152+00:00",
@@ -80883,7 +80898,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -81727,6 +81742,21 @@
   "description": "The Ninja Forms - File Uploads add-on for WordPress is vulnerable to Arbitrary File Deletion (and arbitrary file read via S3/Dropbox/Google Drive exfiltration) in versions up to, and including, 3.3.36. The flaw spans NF_FU_Fields_Upload::process() in includes/fields/upload.php \u2014 which returns early (leaving the client-supplied files[] intact) whenever a public submission carries a nonempty extra.saveProgress \u2014 and NF_FU_External_Abstracts_Service::process_upload() in includes/external/abstracts/service.php, whose authoritative-path reload only fires when the client sends upload_id. By omitting upload_id, an attacker's data[file_path] survives into the Background Upload queue and is used by both upload_file_to_s3() (as SourceFile) and the maybe_delete_server_file() unlink() call in includes/external/abstracts/backgroundupload.php, with no canonicalization or upload-directory containment check (the plugin's own is_path_within_upload_dir() helper is only applied on admin paths). This make",
   "title": "Ninja Forms - File Uploads <= 3.3.36 - Unauthenticated Arbitrary File Deletion via 'files[].data.file_path' Parameter via 'extra.saveProgress'"
  },
+ "CVE-2026-126718": {
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "cna_product": "Tablesome \u2013 Form Entries DB & Table for WPForms, CF7, Elementor & More",
+  "cna_vendor": "essekia",
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-269"
+  ],
+  "date_published": "2026-12-23T04:39:56.892Z",
+  "date_updated": "2026-12-23T13:10:59.517Z",
+  "description": "The Tablesome Table \u2013 Contact Form DB \u2013 WPForms, CF7, Gravity, Forminator, Fluent plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 1.3.0 This is due to the WP_User_Creation workflow action retrieving the role value directly from the attacker-controlled `wpforms[fields][<role_field_id>]` POST parameter and validating it only with `get_role()` \u2014 which merely confirms the role name exists on the site rather than restricting it to safe self-registration roles \u2014 before passing it to `wp_insert_user()`, with no `current_user_can()` check anywhere in the chain because the action is triggered from the public WPForms frontend submission hook `wpforms_process_entry_save`. This makes it possible for unauthenticated attackers to register a new account bearing the Administrator role, granting full site control including the `manage_options`, `edit_users`, `install_plugins`, and `unfiltered_html` capabilities. Exploitation requires a site administrator",
+  "title": "Tablesome Table <= 1.3.0 - Unauthenticated Privilege Escalation to 'wpforms[fields][<role_field_id>]' Form Submission Parameter"
+ },
  "CVE-2026-126751": {
   "checked_at": "2026-12-24T01:09:14.967999+00:00",
   "cna_product": "Retool",
@@ -82530,6 +82560,21 @@
   "date_updated": "2026-12-28T16:02:54.971Z",
   "description": "Joomla Extension - joomdonation.com - Unauthenticated SQL injection in event registration in Events Booking < 5.12.0 - The event_id submitted through the public registration form was not cast to an integer before being added to an SQL query for the registration's custom fields, allowing unauthenticated SQL injection.",
   "title": "Joomla Extension - joomdonation.com - Unauthenticated SQL injection in event registration in Events Booking < 5.12.0"
+ },
+ "CVE-2026-133401": {
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "cna_product": "Bit integrations \u2013 Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation",
+  "cna_vendor": "bitpressadmin",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-12-02T09:28:22.829Z",
+  "date_updated": "2026-12-05T02:35:22.556Z",
+  "description": "The Bit integrations \u2013 Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation plugin for WordPress is vulnerable to generic SQL Injection via the '_wpcf7' parameter in all versions up to, and including, 2.11.1 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. Exploitation requires Contact Form 7 version 5.1.8 or 5.1.9 \u2014 the only versions that preserve nested underscore-prefixed fields such as _wpcf7[operator] through get_posted_data() \u2014 and at least one active Bit Integrations CF7 workflow must be configured on the target site.",
+  "title": "Bit integrations <= 2.11.1 - Unauthenticated SQL Injection via '_wpcf7' Parameter"
  },
  "CVE-2026-133469": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -83394,7 +83439,7 @@
   "title": "Incorrect privilege assignment in PKP OJS/OMP/OPS"
  },
  "CVE-2026-139934": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": "Azure API Management (APIM)",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -83404,7 +83449,7 @@
    "CWE-863"
   ],
   "date_published": "2026-12-03T23:20:54.796Z",
-  "date_updated": "2026-12-30T23:50:50.905Z",
+  "date_updated": "2026-12-31T15:46:05.442Z",
   "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
   "title": "Azure API Management Elevation of Privilege Vulnerability"
  },
@@ -83712,7 +83757,7 @@
   "title": "FireBox <= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover"
  },
  "CVE-2026-142748": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": "Microsoft .NET Framework 3.5; Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2; Microsoft .NET Framework 3.5 AND 4.7.2; Microsoft .NET Framework 3.5 AND 4.8; Microsoft .NET Framework 3.5 AND 4.8.1; Microsoft .NET Framework 4.8; Microsoft .NET Framework 4.8.1",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.8,
@@ -83722,7 +83767,7 @@
    "CWE-94"
   ],
   "date_published": "2026-12-08T17:59:34.908Z",
-  "date_updated": "2026-12-30T23:57:42.263Z",
+  "date_updated": "2026-12-31T15:52:55.632Z",
   "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
   "title": ".NET Framework Remote Code Execution Vulnerability"
  },
@@ -83967,7 +84012,7 @@
   "title": "BerriAI LiteLLM before 1.88.6 File Read and RCE via /utils/transform_request"
  },
  "CVE-2026-145693": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": "Microsoft Exchange Server Subscription Edition RTM",
   "cna_vendor": "Microsoft",
   "cvss_score": 9.3,
@@ -83977,12 +84022,12 @@
    "CWE-79"
   ],
   "date_published": "2026-12-07T18:51:33.669Z",
-  "date_updated": "2026-12-30T23:51:05.078Z",
+  "date_updated": "2026-12-31T15:46:18.933Z",
   "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
   "title": "Microsoft Exchange Server Spoofing Vulnerability"
  },
  "CVE-2026-145705": {
-  "checked_at": "2026-12-31T01:34:22.075419+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": "Windows 10 Version 1809; Windows 10 Version 21H2; Windows 10 Version 22H2; Windows 11 Version 24H2; Windows 11 Version 25H2; Windows 11 version 26H1; Windows 11 Version 26H2; Windows Server 2019; Windows Server 2019 (Server Core installation); Windows Server 2022; Windows Server 2025; Windows Server 2025 (Server Core installation)",
   "cna_vendor": "Microsoft",
   "cvss_score": 7.5,
@@ -83992,7 +84037,7 @@
    "CWE-125"
   ],
   "date_published": "2026-12-08T17:52:34.031Z",
-  "date_updated": "2026-12-30T23:50:35.831Z",
+  "date_updated": "2026-12-31T15:45:50.791Z",
   "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
   "title": "Windows HTTP.sys Information Disclosure Vulnerability"
  },
@@ -84434,7 +84479,7 @@
   "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
  },
  "CVE-2026-149358": {
-  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -84703,6 +84748,21 @@
   "date_updated": "2026-12-22T18:12:52.606Z",
   "description": "yii2-grid is vulnerable to an unrestricted file upload in its export download endpoint. The endpoint has no access control, and its only integrity check is an HMAC signature that can be easily obtained: key defaults to a hard-coded value in the library, the request itself controls whether the export settings are covered by the signature, and a failed signature check returns an error message containing the correct signature. An unauthenticated remote attacker can submit a crafted export request that causes the PDF renderer to write a file to a chosen path. Writing a PHP file into the web root can lead to remote code execution. Maintainers of this project were notified early about this vulnerability, but did not respond with the details of the vulnerability or vulnerable version range. Only versions 3.1.8, 3.3.5 and 3.5.3 were tested and confirmed as vulnerable, other versions were not tested but might also be vulnerable.",
   "title": "Unrestricted file upload in yii2-grid"
+ },
+ "CVE-2026-151656": {
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "cna_product": "Red Hat Enterprise Linux 10; Red Hat Enterprise Linux 6; Red Hat Enterprise Linux 7; Red Hat Enterprise Linux 8; Red Hat Enterprise Linux 9",
+  "cna_vendor": "Red Hat",
+  "cvss_score": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-73"
+  ],
+  "date_published": "2026-12-23T15:52:26.555Z",
+  "date_updated": "2026-12-23T17:02:52.554Z",
+  "description": "A flaw was found in rsyslog. A local user can exploit this vulnerability to achieve privilege escalation and gain full administrative control of the system. By redirecting their session terminal path to point to an arbitrary file, an attacker causes the root-privileged logging service to overwrite that file when emergency messages are issued. This unauthorized file modification allows the local user to execute arbitrary code as the root user.",
+  "title": "Rsyslog: rsyslog: privilege escalation via arbitrary file overwrite in user message module"
  },
  "CVE-2026-151754": {
   "checked_at": "2026-12-18T11:52:14.341504+00:00",
@@ -85398,6 +85458,21 @@
   "description": "The Super Forms \u2013 Drag & Drop Form Builder plugin for WordPress is vulnerable to Arbitrary File/Directory Deletion in all versions up to, and including, 6.3.316. This is due to the `super_save_form` AJAX handler performing no capability check \u2014 allowing Subscriber-level authenticated users to create or modify Super Forms and enable the `file_upload_submission_delete` setting \u2014 combined with the `super_submit_form` handler's `submit_form` function passing the attacker-controlled `files[].subdir` value from `$_POST['data']` directly into `SUPER_Common::delete_dir()` without sanitization, and a trivially bypassed `ABSPATH` guard that a `subdir` value of `wp-config.php` defeats because `dirname(realpath(ABSPATH . $subdir))` resolves to the WordPress root while the naive `ABSPATH !== $dir` string check fails to match due to a trailing-slash mismatch. This makes it possible for authenticated attackers, with Subscriber-level access and above, to recursively delete arbitrary files and director",
   "title": "Super Forms <= 6.3.316 - Authenticated (Subscriber+) Arbitrary File/Directory Deletion via 'subdir' / 'path' Parameter"
  },
+ "CVE-2026-159932": {
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "cna_product": "Profile Builder",
+  "cna_vendor": "Cozmoslabs",
+  "cvss_score": 8.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-80"
+  ],
+  "date_published": "2026-12-31T11:00:16.406Z",
+  "date_updated": "2026-12-31T11:00:16.406Z",
+  "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cozmoslabs Profile Builder profile-builder allows Code Injection.This issue affects Profile Builder: from n/a before 4.1.1.",
+  "title": "WordPress Profile Builder plugin < 4.1.1 - Content Injection vulnerability"
+ },
  "CVE-2026-1603": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Endpoint Manager",
@@ -85504,7 +85579,7 @@
   "title": "Insufficient restrictions on card number conversion scripts"
  },
  "CVE-2026-160777": {
-  "checked_at": "2026-12-28T23:55:38.088781+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": "HaloPSA",
   "cna_vendor": "Halo Service Solutions",
   "cvss_score": 9.3,
@@ -85514,7 +85589,7 @@
    "CWE-288"
   ],
   "date_published": "2026-12-28T21:24:52.319Z",
-  "date_updated": "2026-12-28T21:24:52.319Z",
+  "date_updated": "2026-12-31T17:37:18.532Z",
   "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
   "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets"
  },
@@ -89100,7 +89175,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89418,7 +89493,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89568,7 +89643,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -93801,6 +93876,22 @@
   "description": "Flowise is a drag & drop user interface to build a customized large language model flow. Prior to 3.1.3, the CSVAgent in packages/components/nodes/agents/CSVAgent/CSVAgent.ts extracted attacker-controlled CSV data with file.split(',').pop() and interpolated it directly into executable Python as base64_string = \"${base64String}\" before calling Pyodide. The validatePythonCodeForDataFrame() denylist only checked later LLM-generated code and did not validate this initial code block. An authenticated attacker could inject a closing quote followed by Python code, use Pyodide's js bridge to load Node.js child_process, and execute arbitrary operating system commands as root in the Flowise container. This issue is fixed in version 3.1.3.",
   "title": "Flowise: CSV Agent Remote Code Execution via Pyodide Code Injection \u2014 Root Shell Verified"
  },
+ "CVE-2026-69264": {
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "cna_product": "Flowise",
+  "cna_vendor": "FlowiseAI",
+  "cvss_score": 9.4,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-94",
+   "CWE-95"
+  ],
+  "date_published": "2026-08-04T17:22:36.676Z",
+  "date_updated": "2026-08-04T17:53:00.329Z",
+  "description": "Prior to 3.1.3, Flowise CSVAgent interpolates an attacker-controlled segment of the csvFile data URI directly into a Python source-code template that is then executed by Pyodide. Because Pyodide is loaded with the default js bridge to globalThis, which on Node.js exposes eval and dynamic import, the attacker can break out of the Python string literal, hand a JavaScript string to js.eval, dynamically import Node built-in modules such as fs and child_process, and execute arbitrary file I/O or OS commands as the Flowise process. The two validator paths around this code, validatePythonCodeForDataFrame and validateCustomReadCSVFunction, are never applied to the bootstrap template. A workspace user with chatflows:create or agentflows/chatflows update permission can plant a CSV Agent node with a crafted csvFile; once the chatflow is exposed via POST /api/v1/prediction/:id, any unauthenticated request triggers host remote code execution. This issue is fixed in version 3.1.3.",
+  "title": "Flowise: RCE via CSVAgent csvFile data URI base64 segment is interpolated into Python source without validation"
+ },
  "CVE-2026-6973": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "Endpoint Manager Mobile",
@@ -95293,6 +95384,21 @@
   "date_updated": "2026-11-11T15:28:05.468Z",
   "description": "A supply chain attack compromised the official installation packages of DAEMON Tools Lite (Windows versions 12.5.0.2421 through 12.5.0.2434), distributed from the legitimate website daemon-tools.cc between approximately April 8, 2026, and May 5, 2026. Attackers gained unauthorized access to the vendor's (AVB Disc Soft) build or distribution infrastructure and trojanized three binaries: DTHelper.exe, DiscSoftBusServiceLite.exe, and DTShellHlp.exe. These files were digitally signed with the legitimate AVB Disc Soft code-signing certificate, allowing the malicious installers to appear trustworthy and bypass signature-based detection.",
   "title": null
+ },
+ "CVE-2026-84255": {
+  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "cna_product": "PrivateContent Free; Private Content",
+  "cna_vendor": "Unknown",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-287"
+  ],
+  "date_published": "2026-12-28T06:00:08.617Z",
+  "date_updated": "2026-12-28T16:56:48.821Z",
+  "description": "The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier taken from the request, allowing unauthenticated attackers to obtain a session as any user, including administrators.",
+  "title": "PrivateContent Free < 1.6.0 and PrivateContent 7.0 - 9.3.9 - Unauthenticated Account Takeover"
  },
  "CVE-2026-8441": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
