@@ -30425,6 +30425,19 @@
   "description": "Django 1.11 before 1.11.29, 2.2 before 2.2.11, and 3.0 before 3.0.4 allows SQL Injection if untrusted data is used as a tolerance parameter in GIS functions and aggregates on Oracle. By passing a suitably crafted tolerance to GIS functions and aggregates on Oracle, it was possible to break escaping and inject malicious SQL.",
   "title": null
  },
+ "CVE-2020-9425": {
+  "checked_at": "2027-01-01T01:46:21.022195+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2020-03-20T17:42:54.000Z",
+  "date_updated": "2024-08-04T10:26:16.079Z",
+  "description": "An issue was discovered in includes/head.inc.php in rConfig before 3.9.4. An unauthenticated attacker can retrieve saved cleartext credentials via a GET request to settings.php. Because the application was not exiting after a redirect is applied, the rest of the page still executed, resulting in the disclosure of cleartext credentials in the response.",
+  "title": null
+ },
  "CVE-2020-9459": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "n/a",
@@ -66109,6 +66122,21 @@
   "description": "Improper path validation in promecefpluginhost.exe in Kingsoft WPS Office version ranging from 12.2.0.13110 to 12.2.0.16412 (exclusive) on Windows allows an attacker to load an arbitrary Windows library. The vulnerability was found weaponized as a single-click exploit in the form of a deceptive spreadsheet document",
   "title": "Arbitrary Code Execution in WPS Office"
  },
+ "CVE-2024-7297": {
+  "checked_at": "2027-01-01T01:46:21.022195+00:00",
+  "cna_product": null,
+  "cna_vendor": null,
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-913"
+  ],
+  "date_published": "2024-07-30T16:13:48.008Z",
+  "date_updated": "2026-03-27T15:51:29.431Z",
+  "description": "Langflow versions prior to 1.0.13 suffer from a Privilege Escalation vulnerability, allowing a remote and low privileged attacker to gain super admin privileges by performing a mass assignment request on the '/api/v1/users' endpoint.",
+  "title": "Langflow Privilege Escalation"
+ },
  "CVE-2024-7314": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "AJ-Report",
@@ -80913,7 +80941,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "checked_at": "2027-01-01T01:46:21.022195+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -84494,7 +84522,7 @@
   "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
  },
  "CVE-2026-149358": {
-  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "checked_at": "2027-01-01T01:46:21.022195+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -85291,6 +85319,21 @@
   "date_updated": "2026-12-21T17:51:31.834Z",
   "description": "Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands.",
   "title": "Webmin through 2.680 Authentication Bypass via PAM Conversation Login Field Injection"
+ },
+ "CVE-2026-156573": {
+  "checked_at": "2027-01-01T01:46:21.022195+00:00",
+  "cna_product": "Flowise",
+  "cna_vendor": "FlowiseAI",
+  "cvss_score": 6.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-12-21T14:28:07.943Z",
+  "date_updated": "2026-12-21T17:51:40.276Z",
+  "description": "Flowise through 3.1.4 contains a missing authorization vulnerability in the GET /api/v1/public-chatbotConfig/:id endpoint that returns chatflow data without checking isPublic. Unauthenticated attackers who know a non-public chatflow ID can retrieve its flowData node graph and inputs, exposing system prompts and other configuration.",
+  "title": "Flowise through 3.1.4 Missing Authorization via public-chatbotConfig Endpoint"
  },
  "CVE-2026-156898": {
   "checked_at": "2026-12-22T20:29:15.431312+00:00",
@@ -89190,7 +89233,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "checked_at": "2027-01-01T01:46:21.022195+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89508,7 +89551,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "checked_at": "2027-01-01T01:46:21.022195+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89658,7 +89701,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2026-12-31T19:24:22.562414+00:00",
+  "checked_at": "2027-01-01T01:46:21.022195+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
