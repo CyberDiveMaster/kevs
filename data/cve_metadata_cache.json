@@ -48975,6 +48975,21 @@
   "description": "An issue was discovered in the tshirtecommerce (aka Custom Product Designer) component 2.1.4 for PrestaShop. An HTTP request can be forged with the POST parameter type in the /tshirtecommerce/fonts.php endpoint, to allow a remote attacker to traverse directories on the system in order to open files (without restriction on the extension and path). The content of the file is returned with base64 encoding. This is exploited in the wild in March 2023.",
   "title": null
  },
+ "CVE-2023-2780": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "mlflow/mlflow",
+  "cna_vendor": "mlflow",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.0",
+  "cwes": [
+   "CWE-29"
+  ],
+  "date_published": "2023-05-17T00:00:00.000Z",
+  "date_updated": "2025-01-22T18:03:49.078Z",
+  "description": "Path Traversal: '\\..\\filename' in GitHub repository mlflow/mlflow prior to 2.3.1.",
+  "title": "Path Traversal: '\\..\\filename' in mlflow/mlflow"
+ },
  "CVE-2023-2796": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "EventON",
@@ -56151,6 +56166,21 @@
   "date_updated": "2025-10-21T22:55:36.559Z",
   "description": "Certain EOL GeoVision devices have an OS Command Injection vulnerability. Unauthenticated remote attackers can exploit this vulnerability to inject and execute arbitrary system commands on the device. Moreover, this vulnerability has already been exploited by attackers, and we have received related reports.",
   "title": "GeoVision EOL devices - OS Command Injection"
+ },
+ "CVE-2024-11150": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "WordPress User Extra Fields",
+  "cna_vendor": "vanquish",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-22"
+  ],
+  "date_published": "2024-11-13T04:29:07.068Z",
+  "date_updated": "2026-04-08T17:15:09.041Z",
+  "description": "The WordPress User Extra Fields plugin for WordPress is vulnerable to arbitrary file deletion due to insufficient file path validation in the delete_tmp_uploaded_file() function in all versions up to, and including, 16.6. This makes it possible for unauthenticated attackers to delete arbitrary files on the server, which can easily lead to remote code execution when the right file is deleted (such as wp-config.php).",
+  "title": "WordPress User Extra Fields <= 16.6 - Unauthenticated Arbitrary File Deletion"
  },
  "CVE-2024-11182": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -79198,6 +79228,21 @@
   "description": "The LearnPress \u2013 WordPress LMS Plugin for Create and Sell Online Courses plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'quantity (REST) / order_comments (checkout)' parameter in all versions up to, and including, 4.4.10 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. With guest checkout enabled the attack is fully unauthenticated; with guest checkout disabled, any Subscriber-level user can exploit both vectors through their own checkout.",
   "title": "LearnPress <= 4.4.10 - Unauthenticated Stored Cross-Site Scripting via 'quantity' and 'order_comments' Parameters"
  },
+ "CVE-2026-109220": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "PDF Invoice for WooCommerce + Drag and Drop Template Builder",
+  "cna_vendor": "addonsorg",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-502"
+  ],
+  "date_published": "2026-10-31T06:44:14.919Z",
+  "date_updated": "2026-11-03T19:07:30.397Z",
+  "description": "The PDF Invoice for WooCommerce + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 7.1.1 via the 'customer_note' parameter parameter. This is due to insufficient sanitization of the customer_note checkout field, which is inlined verbatim into invoice HTML, entity-decoded back into a live tag by simplehtmldom, reassembled into raw bytes by mPDF, and passed to unserialize() in _getObjAttr without validation. This makes it possible for unauthenticated attackers to execute code on the server. An unauthenticated attacker can trigger the vulnerable code path on a default install by placing an anonymous WooCommerce checkout via the public Store API (POST /wc/store/v1/checkout) using a Direct Bank Transfer or cheque payment method, which automatically transitions the order to 'on-hold' status and fires the plugin's invoice-generation hook.",
+  "title": "PDF Invoice for WooCommerce + Drag and Drop Template Builder <= 7.1.1 - Unauthenticated PHP Object Injection to Remote Code Execution via 'customer_note' Checkout Field"
+ },
  "CVE-2026-109357": {
   "checked_at": "2026-12-24T20:10:22.382152+00:00",
   "cna_product": "librenms",
@@ -80758,6 +80803,21 @@
   "description": "The HUSKY \u2013 Products Filter for WooCommerce Professional plugin for WordPress is vulnerable to time-based SQL Injection via the 'link (inner 'woof_text' query parameter)' parameter in all versions up to, and including, 1.4.7 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for authenticated attackers, with subscriber-level access and above, to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The exploit requires a valid product_messenger nonce, which is issued by the woof_redraw_woof AJAX endpoint to any visitor when the shortcode's by_only attribute is set \u2014 an attribute that can itself be forced via the attacker-controlled woof_shortcode request parameter, making the nonce trivially obtainable by any logged-in user.",
   "title": "HUSKY <= 1.4.7 - Authenticated (Subscriber+) SQL Injection via 'woof_text' Parameter"
  },
+ "CVE-2026-120201": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "Jpom",
+  "cna_vendor": "dromara",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-943"
+  ],
+  "date_published": "2026-10-31T17:25:50.846Z",
+  "date_updated": "2026-12-30T13:30:27.335Z",
+  "description": "Jpom 2.10.0 through 2.11.12 contains an authentication bypass vulnerability that allows unauthenticated attackers to gain super-administrator access by injecting query conditions into the JPOM-USER-TOKEN header. Attackers can send a value like 'is not null', which Hutool's Condition parser treats as an operator, then execute commands through Jpom's script features.",
+  "title": "Jpom 2.10.0 through 2.11.12 Authentication Bypass via JPOM-USER-TOKEN Header"
+ },
  "CVE-2026-120203": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "ShowDoc",
@@ -80941,7 +81001,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2027-01-01T08:26:46.986244+00:00",
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -81965,6 +82025,21 @@
   "description": "The Danfoss legacy AK-SC 355 and AK-SM 800 Series are vulnerable to unauthorized access when default credentials or known passwords are used for authentication. These products were manufactured with default credentials documented in the product manual. All versions are affected.",
   "title": "Exploitation of Weak or Known Passwords in Danfoss AK-SC 355 and AK-SM 800 Series"
  },
+ "CVE-2026-12741": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "WP Fast Total Search \u2013 The Power of Indexed Search",
+  "cna_vendor": "epsiloncool",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-07-28T07:47:38.342Z",
+  "date_updated": "2026-07-28T13:42:58.469Z",
+  "description": "The WP Fast Total Search \u2013 The Power of Indexed Search plugin for WordPress is vulnerable to generic SQL Injection via the 'form_data[s]' parameter in all versions up to, and including, 1.80.280 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
+  "title": "WP Fast Total Search <= 1.80.280 - Unauthenticated SQL Injection"
+ },
  "CVE-2026-127507": {
   "checked_at": "2026-12-18T11:52:14.341504+00:00",
   "cna_product": "Oracle Database Server",
@@ -82318,6 +82393,21 @@
   "description": "The Germanized for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_address.first_name (Store API checkout) \u2192 stored on parent order; withdrawal get_first_name() fallback' parameter in all versions up to, and including, 4.1.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is planted via an unauthenticated guest checkout order's billing first name through the WooCommerce Store API, with execution triggered by a subsequent unauthenticated withdrawal request submission whose nonce is publicly available on the /withdraw-from-contract/ page.",
   "title": "Germanized for WooCommerce <= 4.1.8 - Unauthenticated Stored Cross-Site Scripting via Billing First Name via WC Store API / Guest Withdrawal Request"
  },
+ "CVE-2026-131701": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "WP Media Folder",
+  "cna_vendor": "JoomUnited",
+  "cvss_score": 8.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:L",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-11-22T11:00:14.934Z",
+  "date_updated": "2027-01-01T14:43:48.360Z",
+  "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in JoomUnited WP Media Folder wp-media-folder allows Blind SQL Injection.This issue affects WP Media Folder: from n/a through 6.2.8.",
+  "title": "WordPress WP Media folder plugin <= 6.2.8 - SQL Injection vulnerability"
+ },
  "CVE-2026-131767": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "FunnelKit Automations",
@@ -82436,6 +82526,21 @@
   "date_published": "2026-11-18T15:50:17.080Z",
   "date_updated": "2026-11-25T04:56:49.347Z",
   "description": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
+  "title": null
+ },
+ "CVE-2026-132519": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "Safari; iOS and iPadOS; iPadOS; macOS; visionOS",
+  "cna_vendor": "Apple",
+  "cvss_score": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-787"
+  ],
+  "date_published": "2026-12-14T21:21:57.052Z",
+  "date_updated": "2026-12-16T23:57:04.531Z",
+  "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
   "title": null
  },
  "CVE-2026-132624": {
@@ -83025,6 +83130,21 @@
   "date_updated": "2026-11-24T18:38:29.726Z",
   "description": "RayLabsHQ gitea-mirror before 3.38.1 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server send HTTP requests by supplying a url to /api/gitea/test-connection or /api/github/test-connection. Attackers can target internal network services and cloud instance metadata endpoints, reading response content leaked through upstream error messages returned by httpGet.",
   "title": "gitea-mirror before 3.38.1 Unauthenticated SSRF via Connection Test Endpoints"
+ },
+ "CVE-2026-136240": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "PDF Invoice for WooCommerce + Drag and Drop Template Builder",
+  "cna_vendor": "addonsorg",
+  "cvss_score": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-502"
+  ],
+  "date_published": "2026-11-26T14:36:06.850Z",
+  "date_updated": "2026-12-01T19:38:00.714Z",
+  "description": "The PDF Invoice for WooCommerce + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 7.2.0 via deserialization of untrusted input . This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The incomplete remediation in version 7.2.0 applied escape_pdf_note() only to the customer_note path; the billing address path at woocommerce/shortcodes.php:975\u2013978 remains unpatched, and exploitation requires guest checkout to be enabled along with a payment method that transitions orde",
+  "title": "PDF Invoice for WooCommerce + Drag and Drop Template Builder <= 7.2.0 - Unauthenticated PHP Object Injection to Arbitrary File Deletion via 'billing_address.first_name' Parameter via WC Store API Checkout"
  },
  "CVE-2026-13639": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -84356,6 +84476,21 @@
   "description": "BerriAI LiteLLM Proxy before 1.84.0 contains a sensitive information exposure vulnerability that stores raw request headers in the proxy_server_request column of LiteLLM_SpendLogs when store_prompts_in_spend_logs is enabled. Users with spend log, database, backup, or export access can recover Authorization virtual or master keys, dashboard session cookies, and provider credentials to impersonate affected users.",
   "title": "LiteLLM before 1.84.0 Credential Exposure via Spend Logs Header Storage"
  },
+ "CVE-2026-147722": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "WPGlobus",
+  "cna_vendor": "tivnet",
+  "cvss_score": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-12-10T04:26:53.519Z",
+  "date_updated": "2026-12-10T13:59:04.895Z",
+  "description": "The WPGlobus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'language' parameter in all versions up to, and including, 3.0.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload only executes when the WPGlobus Switcher button type option is set to 'languageCode' or 'flagCode'; the default 'flagLanguage' setting does not render the stored value as HTML.",
+  "title": "WPGlobus <= 3.0.8 - Unauthenticated Stored Cross-Site Scripting via 'language' Parameter"
+ },
  "CVE-2026-147790": {
   "checked_at": "2026-12-28T21:54:12.731893+00:00",
   "cna_product": "Essential Addons for Elementor \u2013 Popular Elementor Templates & Widgets",
@@ -84370,6 +84505,21 @@
   "date_updated": "2026-12-23T12:50:46.786Z",
   "description": "The Essential Addons for Elementor \u2013 Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'cart_item_data[i][name]' parameter in all versions up to, and including, 6.8.12 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The nonce required to reach the vulnerable handler is freely obtainable by unauthenticated users via the plugin's own wp_ajax_nopriv_eael_get_token endpoint, and the payload is persisted as an order item meta_key upon guest checkout, with downstream wp_kses_post() output insufficient to neutralize it due to an allowed-tag/allowed-attribute bypass using the WordPress core post.js script gadget.",
   "title": "Essential Addons for Elementor <= 6.8.12 - Unauthenticated Stored Cross-Site Scripting via 'cart_item_data[i][name]' Parameter"
+ },
+ "CVE-2026-148132": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "WPSSO Core",
+  "cna_vendor": "JS Morisset",
+  "cvss_score": 7.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-12-11T13:00:13.959Z",
+  "date_updated": "2027-01-01T14:40:53.123Z",
+  "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in JS Morisset WPSSO Core wpsso allows Reflected XSS.This issue affects WPSSO Core: from n/a before 22.8.3.",
+  "title": "WordPress WPSSO Core plugin < 22.8.3 - Cross Site Scripting (XSS) vulnerability"
  },
  "CVE-2026-148824": {
   "checked_at": "2026-12-15T11:36:12.058529+00:00",
@@ -84522,17 +84672,19 @@
   "title": "Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039"
  },
  "CVE-2026-149358": {
-  "checked_at": "2027-01-01T08:26:46.986244+00:00",
-  "cna_product": null,
-  "cna_vendor": null,
-  "cvss_score": null,
-  "cvss_vector": null,
-  "cvss_version": null,
-  "cwes": null,
-  "date_published": null,
-  "date_updated": null,
-  "description": null,
-  "title": null
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "boss; boss one; boss micro; boss mini",
+  "cna_vendor": "CAREL Industries S.p.A.",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-1391"
+  ],
+  "date_published": "2027-01-01T11:31:05.100Z",
+  "date_updated": "2027-01-01T11:31:05.100Z",
+  "description": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.",
+  "title": "Predictable privileged account credentials in CAREL boss supervisors"
  },
  "CVE-2026-149359": {
   "checked_at": "2026-12-30T20:51:34.007535+00:00",
@@ -84715,6 +84867,21 @@
   "description": "The giftware WordPress plugin before 4.2.10 does not validate the type of uploaded files in one of its upload paths, allowing unauthenticated users to upload arbitrary files, including PHP code, which can lead to remote code execution.",
   "title": "Gift Cards For WooCommerce Pro < 4.2.10 - Unauthenticated Arbitrary File Upload"
  },
+ "CVE-2026-150417": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "MinIO",
+  "cna_vendor": "n/a",
+  "cvss_score": 5.1,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-345"
+  ],
+  "date_published": "2026-12-12T10:15:17.660Z",
+  "date_updated": "2026-12-15T19:20:06.324Z",
+  "description": "A security vulnerability has been detected in MinIO up to RELEASE.2025-10-15T17-29-55Z. Impacted is the function ServerUpdateHandler of the file cmd/admin-handlers.go of the component Admin API Serverupdate Endpoint. Such manipulation of the argument updateURL leads to insufficient verification of data authenticity. The attack can be launched remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "title": "MinIO Admin API Serverupdate Endpoint admin-handlers.go ServerUpdateHandler data authenticity"
+ },
  "CVE-2026-150654": {
   "checked_at": "2026-12-31T07:59:23.316360+00:00",
   "cna_product": "AVideo",
@@ -84729,6 +84896,21 @@
   "date_updated": "2026-12-25T13:04:15.613Z",
   "description": "WWBN AVideo through 29.20.1 contains a missing authorization vulnerability in its shipped NGINX configuration that allows unauthenticated attackers to access password-protected live streams by requesting /live HLS resources directly. Attackers who know a stream path can download the .m3u8 playlist, AES-128 key files, and segments, bypassing Live password protection and HLS encryption.",
   "title": "WWBN AVideo through 29.20.1 Missing Authorization in NGINX /live HLS Origin"
+ },
+ "CVE-2026-15090": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "Link Library",
+  "cna_vendor": "jackdewey",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-10-15T05:30:23.488Z",
+  "date_updated": "2026-10-15T16:43:40.515Z",
+  "description": "The Link Library plugin for WordPress is vulnerable to time-based SQL Injection via the 'link_url' parameter in all versions up to, and including, 7.9.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
+  "title": "Link Library <= 7.9.2 - Unauthenticated SQL Injection via 'link_url' Parameter"
  },
  "CVE-2026-150940": {
   "checked_at": "2026-12-21T20:41:14.005436+00:00",
@@ -85471,6 +85653,21 @@
   "description": "Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.",
   "title": "WordPress ShortPixel Image Optimizer plugin <= 6.6.3 - Remote Code Execution (RCE) vulnerability"
  },
+ "CVE-2026-159730": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "AutomatorWP",
+  "cna_vendor": "Ruben Garcia",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-502"
+  ],
+  "date_published": "2026-12-30T12:09:54.255Z",
+  "date_updated": "2027-01-01T14:41:07.249Z",
+  "description": "Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a through 6.1.7.",
+  "title": "WordPress AutomatorWP plugin <= 6.1.7 - PHP Object Injection vulnerability"
+ },
  "CVE-2026-159748": {
   "checked_at": "2026-12-30T20:51:34.007535+00:00",
   "cna_product": "Locatoraid Store Locator",
@@ -85530,6 +85727,21 @@
   "date_updated": "2026-12-31T11:00:16.406Z",
   "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cozmoslabs Profile Builder profile-builder allows Code Injection.This issue affects Profile Builder: from n/a before 4.1.1.",
   "title": "WordPress Profile Builder plugin < 4.1.1 - Content Injection vulnerability"
+ },
+ "CVE-2026-160019": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "Invoices for WooCommerce",
+  "cna_vendor": "Bas Elbers",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-502"
+  ],
+  "date_published": "2026-12-30T12:09:55.681Z",
+  "date_updated": "2027-01-01T14:40:34.828Z",
+  "description": "Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce woocommerce-pdf-invoices allows Object Injection.This issue affects Invoices for WooCommerce: from n/a through 3.2.1.",
+  "title": "WordPress Invoices for WooCommerce plugin <= 3.2.1 - PHP Object Injection vulnerability"
  },
  "CVE-2026-1603": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -85652,7 +85864,7 @@
   "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets"
  },
  "CVE-2026-160790": {
-  "checked_at": "2026-12-31T07:59:23.316360+00:00",
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
   "cna_product": "MikoPBX",
   "cna_vendor": "MIKO",
   "cvss_score": 8.7,
@@ -85662,9 +85874,9 @@
    "CWE-22"
   ],
   "date_published": "2026-12-28T22:18:50.829Z",
-  "date_updated": "2026-12-31T03:10:16.315Z",
+  "date_updated": "2027-01-01T13:33:24.514Z",
   "description": "MikoPBX before 2026.12.32 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers can read arbitrary files from the appliance, including /etc/passwd and the mikopbx.db configuration database that stores SIP trunk and extension credentials. This vulnerability bypasses the fixes for GHSA-29cw-5q24-xq86 and GHSA-v6rc-m82g-g2hx. Exploitation evidence was first observed by VulnCheck Canary Intelligence on 2026-12-19.",
-  "title": "MikoPBX <= 2026.11.1 Unauthenticated Path Traversal via CDR v2 Playback Endpoint"
+  "title": "MikoPBX before 2026.12.32 Unauthenticated Path Traversal via CDR v2 Playback Endpoint"
  },
  "CVE-2026-160795": {
   "checked_at": "2026-12-31T01:34:22.075419+00:00",
@@ -85772,6 +85984,21 @@
   "date_updated": "2026-09-15T14:01:20.160Z",
   "description": "The rtMedia for WordPress, BuddyPress and bbPress plugin for WordPress is vulnerable to time-based blind SQL Injection via the 'compare' parameter in all versions up to, and including, 4.7.11 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. This is exploitable on any public page containing an rtMedia shortcode (e.g., [rtmedia_gallery]) when the rtmedia_shortcode GET parameter is set, because RTMediaQuery::query() merges $_REQUEST into the internal query while only validating top-level array keys, allowing the nested 'compare' subvalue to reach the vulnerable sink without authentication.",
   "title": "rtMedia for WordPress, BuddyPress and bbPress <= 4.7.11 - Unauthenticated SQL Injection via 'compare' Parameter"
+ },
+ "CVE-2026-16532": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "Link Library",
+  "cna_vendor": "Unknown",
+  "cvss_score": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-89"
+  ],
+  "date_published": "2026-08-03T06:00:10.791Z",
+  "date_updated": "2026-08-03T17:01:28.911Z",
+  "description": "The Link Library WordPress plugin before 7.9.3 does not properly sanitise and escape a user-supplied value before using it in a SQL query, allowing unauthenticated users to perform SQL injection attacks.",
+  "title": "Link Library < 7.9.3 - Unauthenticated SQL Injection via the Front-End Link Submission Form"
  },
  "CVE-2026-16655": {
   "checked_at": "2026-12-23T00:56:51.056840+00:00",
@@ -87140,6 +87367,21 @@
   "date_updated": "2026-02-26T14:44:19.536Z",
   "description": "Dell RecoverPoint for Virtual Machines, versions prior to 6.0.3.1 HF1, contain a hardcoded credential vulnerability. This is considered critical as an unauthenticated remote attacker with knowledge of the hardcoded credential could potentially exploit this vulnerability leading to unauthorized access to the underlying operating system and root-level persistence. Dell recommends that customers upgrade or apply one of the remediations as soon as possible.",
   "title": null
+ },
+ "CVE-2026-2329": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "GXP1610; GXP1615; GXP1620; GXP1625; GXP1628; GXP1630",
+  "cna_vendor": "Grandstream",
+  "cvss_score": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-121"
+  ],
+  "date_published": "2026-02-18T14:08:09.272Z",
+  "date_updated": "2026-02-18T14:50:51.252Z",
+  "description": "An unauthenticated stack-based buffer overflow vulnerability exists in the HTTP API endpoint /cgi-bin/api.values.get. A remote attacker can leverage this vulnerability to achieve unauthenticated remote code execution (RCE) with root privileges on a target device. The vulnerability affects all six device models in the series: GXP1610, GXP1615, GXP1620, GXP1625, GXP1628, and GXP1630.",
+  "title": "Grandstream GXP1600 VoIP Phones - Unauthenticated stack buffer overflow"
  },
  "CVE-2026-23536": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -89233,7 +89475,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2027-01-01T08:26:46.986244+00:00",
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89551,7 +89793,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2027-01-01T08:26:46.986244+00:00",
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89701,7 +89943,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2027-01-01T08:26:46.986244+00:00",
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -90185,6 +90427,21 @@
   "date_updated": "2026-06-12T13:43:54.132Z",
   "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in iova.Mihai SliceWP allows Stored XSS. This issue affects SliceWP: from n/a through 1.2.6.",
   "title": "WordPress SliceWP plugin <= 1.2.6 - Cross Site Scripting (XSS) vulnerability"
+ },
+ "CVE-2026-42697": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "Social Share Icons & Social Share Buttons",
+  "cna_vendor": "Inisev",
+  "cvss_score": 7.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-79"
+  ],
+  "date_published": "2026-10-10T19:35:09.276Z",
+  "date_updated": "2027-01-01T14:50:41.431Z",
+  "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Inisev Social Share Icons & Social Share Buttons ultimate-social-media-plus allows Reflected XSS.This issue affects Social Share Icons & Social Share Buttons: from n/a through 3.7.5.",
+  "title": "WordPress Social Share Icons & Social Share Buttons plugin <= 3.7.5 - Cross Site Scripting (XSS) vulnerability"
  },
  "CVE-2026-42730": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -90692,6 +90949,22 @@
   "date_updated": "2026-07-16T18:08:13.371Z",
   "description": "Kopia is a cross-platform backup tool for Windows, macOS, and Linux with fast incremental backups, client-side end-to-end encryption, compression, and data deduplication. Prior to 0.23.0, Kopia's HTTP server started with --without-password accepts unauthenticated requests to /api/v1/repo/exists and forwards attacker-supplied SFTP storage configuration to blob.NewStorage, where externalSSH: true and sshArguments containing -oProxyCommand=<cmd> can cause exec.CommandContext(\"ssh\") to invoke the command through OpenSSH. This issue is fixed in version 0.23.0.",
   "title": "Kopia: Unauthenticated RCE via SSH ProxyCommand Injection when --insecure --without-password is used"
+ },
+ "CVE-2026-45829": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "ChromaDB",
+  "cna_vendor": "Chroma",
+  "cvss_score": 10,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+  "cvss_version": "4.0",
+  "cwes": [
+   "CWE-94",
+   "CWE-502"
+  ],
+  "date_published": "2026-05-18T15:59:22.529Z",
+  "date_updated": "2026-07-15T11:47:34.821Z",
+  "description": "A pre-authentication, code injection vulnerability in version 1.0.0 or later of the ChromaDB Python project allows an unauthenticated attacker to run arbitrary code on the server by sending a malicious model repository and trust_remote_code set to true in the /api/v2/tenants/{tenant}/databases/{db}/collections endpoint.",
+  "title": null
  },
  "CVE-2026-46300": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -93041,6 +93314,21 @@
   "date_updated": "2026-12-30T02:36:58.375Z",
   "description": "vBulletin 5.x through 5.7.5 and 6.x through 6.2.1 contains an eval injection vulnerability in the vB5_Template_Runtime::runMaths() method within the template runtime that allows unauthenticated remote attackers to execute arbitrary PHP code by supplying crafted input through the pagenav[pagenumber] parameter. Attackers can exploit the insufficiently restrictive regex filter by using phpfuck-style encoding with permitted characters to inject and execute arbitrary PHP code via the unauthenticated ajax/render template route without any authentication.",
   "title": "vBulletin < 6.2.2 Eval Injection RCE via vb5/template/runtime.php"
+ },
+ "CVE-2026-61550": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "icinga2",
+  "cna_vendor": "Icinga",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-862"
+  ],
+  "date_published": "2026-09-18T17:21:18.217Z",
+  "date_updated": "2026-09-21T20:49:08.713Z",
+  "description": "Icinga 2 is an open source monitoring system. From 2.8 until 2.14.9, 2.15.4, and 2.16.2, certificate update JSON-RPC message handling does not validate that the sender is a trusted endpoint. An unauthenticated network attacker able to connect to TCP port 5665 can replace the node certificate and trusted CA certificate, impersonate a trusted node, and take control of the node. This issue is fixed in versions 2.14.9, 2.15.4, and 2.16.2.",
+  "title": "Icinga 2: Improper access control for JSON-RPC update certificate messages"
  },
  "CVE-2026-61949": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
@@ -96138,6 +96426,21 @@
   "date_updated": "2026-09-29T19:21:50.286Z",
   "description": "The ConvertPlus plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 3.6.3 via the style parameter of the cp_display_preview_modal AJAX action. The vulnerability exists because the action's nonce guard is gated behind an isset() check and fails open when the cp_admin_page_nonce parameter is omitted entirely, no capability check is performed on the callback, and sanitize_text_field() \u2014 applied to the $style value before it is concatenated directly into a shortcode string evaluated by do_shortcode() \u2014 does not strip shortcode delimiters, allowing an attacker to inject a second, fully attacker-controlled [smile_modal] invocation that causes smile_modal_popup() to pass attacker-supplied base64-decoded bytes to maybe_unserialize() with no allowed_classes restriction. This makes it possible for authenticated attackers, with Subscriber-level access and above, to inject a PHP object. No known POP chain is present in the vulnerable softwa",
   "title": "ConvertPlus <= 3.6.3 - Authenticated (Subscriber+) PHP Object Injection via 'style' Parameter"
+ },
+ "CVE-2026-87756": {
+  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "cna_product": "Apache TomEE",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-306"
+  ],
+  "date_published": "2026-11-10T14:57:19.763Z",
+  "date_updated": "2026-11-16T13:16:19.650Z",
+  "description": "The internal system EJBs used for remote deployment and configuration did not enforce their administrative role check when the server ran with the default profile. A remote unauthenticated attacker able to reach the remote EJB endpoint could deploy arbitrary applications and execute code. Only installations that enabled the system applications and a remote EJB endpoint are exposed. Users are recommended to upgrade to version 10.3.0 or 11.0.0-M2, which fix the issue.",
+  "title": "Apache TomEE: Missing authorization on internal deployer EJBs in default profile"
  },
  "CVE-2026-87827": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
