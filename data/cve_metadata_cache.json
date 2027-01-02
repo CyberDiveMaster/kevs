@@ -81001,7 +81001,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "checked_at": "2027-01-02T01:47:32.811273+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -84625,6 +84625,21 @@
   "date_updated": "2026-07-10T14:10:37.476Z",
   "description": "The Super Forms \u2013 Drag & Drop Form Builder plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.3.313 via the submit_form function. This is due to missing file type validation and the absence of any capability check on the submit_form nopriv AJAX handler, whose only barrier is a session nonce freely obtainable by unauthenticated visitors via a separate nopriv endpoint. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code execution possible. The nonce requirement is trivially bypassed because the super_create_nonce nopriv AJAX action allows any unauthenticated visitor to mint a valid sf_nonce and session cookie in a single prior request, reducing exploitation to two unauthenticated HTTP requests.",
   "title": "Super Forms <= 6.3.313 - Unauthenticated Arbitrary File Upload via 'data' Parameter (datauristring / value)"
+ },
+ "CVE-2026-149118": {
+  "checked_at": "2027-01-02T01:47:32.811273+00:00",
+  "cna_product": "Apache ActiveMQ HTTP; Apache ActiveMQ OSGi; Apache ActiveMQ All; Apache ActiveMQ",
+  "cna_vendor": "Apache Software Foundation",
+  "cvss_score": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-470"
+  ],
+  "date_published": "2026-12-27T19:59:07.703Z",
+  "date_updated": "2026-12-29T13:49:26.748Z",
+  "description": "Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended transport factories and load attacker-controlled broker configuration. This may lead to arbitrary code execution with the privileges of the broker process. The vulnerable processing occurs before broker authentication and authorization, so those controls do not prevent exploitation. A WS or WSS connector must be enabled and reachable to be exploitable; WebSocket transport is disabled by default in the standard broker configuration. This issue affects Apache ActiveMQ HTTP: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ Broker: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: from 5",
+  "title": "Apache ActiveMQ HTTP, Apache ActiveMQ OSGi, Apache ActiveMQ All, Apache ActiveMQ: Unauthenticated remote code execution via WebSocket subprotocol handling"
  },
  "CVE-2026-149121": {
   "checked_at": "2026-12-15T15:12:15.561820+00:00",
@@ -89475,7 +89490,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "checked_at": "2027-01-02T01:47:32.811273+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89793,7 +89808,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "checked_at": "2027-01-02T01:47:32.811273+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89943,7 +89958,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2027-01-01T19:20:48.385137+00:00",
+  "checked_at": "2027-01-02T01:47:32.811273+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
