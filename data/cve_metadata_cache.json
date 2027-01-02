@@ -81001,7 +81001,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2027-01-02T01:47:32.811273+00:00",
+  "checked_at": "2027-01-02T09:50:07.422724+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89505,7 +89505,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2027-01-02T01:47:32.811273+00:00",
+  "checked_at": "2027-01-02T09:50:07.422724+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89823,7 +89823,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2027-01-02T01:47:32.811273+00:00",
+  "checked_at": "2027-01-02T09:50:07.422724+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89973,7 +89973,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2027-01-02T01:47:32.811273+00:00",
+  "checked_at": "2027-01-02T09:50:07.422724+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
