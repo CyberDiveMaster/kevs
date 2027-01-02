@@ -81740,6 +81740,21 @@
   "description": "The AutomatorWP Pro plugin for WordPress' webhook addon is vulnerable to authorization bypass in all versions up to, and including, 1.4.4. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to reset the password of any WordPress account, including administrators, resulting in full account takeover. This is only exploitable when an administrator has configured an automation pairing a Receive Webhook trigger \u2014 with an 'Is the user ID' field \u2014 to an Update-User action whose User ID field is left blank and whose Password field is mapped to the webhook password tag, which is a documented, supported plugin configuration.",
   "title": "AutomatorWP Pro Webhooks addon <= 1.4.4 - Missing Authorization to Unauthenticated Arbitrary User Password Reset / Account Takeover via Webhook with 'Is the user ID' Field"
  },
+ "CVE-2026-126260": {
+  "checked_at": "2027-01-02T07:47:13.583393+00:00",
+  "cna_product": "FortiAnalyzer; FortiManager",
+  "cna_vendor": "Fortinet",
+  "cvss_score": 9,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-918"
+  ],
+  "date_published": "2026-12-08T14:19:07.985Z",
+  "date_updated": "2026-12-09T04:55:45.977Z",
+  "description": "A server-side request forgery (ssrf) vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 may allow an attacker that can reach the oftp port to execute requests server side via crafted OFTP packets.",
+  "title": null
+ },
  "CVE-2026-126380": {
   "checked_at": "2026-12-14T00:24:48.912843+00:00",
   "cna_product": "Vvveb",
