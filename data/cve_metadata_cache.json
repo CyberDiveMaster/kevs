@@ -42836,6 +42836,19 @@
   "description": "Parallels H-Sphere 3.6.1713 allows XSS via the index_en.php from parameter.",
   "title": null
  },
+ "CVE-2022-30781": {
+  "checked_at": "2027-01-02T17:48:31.124130+00:00",
+  "cna_product": "n/a",
+  "cna_vendor": "n/a",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cvss_version": null,
+  "cwes": null,
+  "date_published": "2022-05-16T00:00:00.000Z",
+  "date_updated": "2024-08-03T06:56:14.048Z",
+  "description": "Gitea before 1.16.7 does not escape git fetch remote.",
+  "title": null
+ },
  "CVE-2022-31126": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "roxy-wi",
@@ -78514,6 +78527,22 @@
   "description": "Joomla Extension - yootheme.com - Unauthenticated remote code execution in YOOtheme Pro 5.0.0-5.0.52 - YOOtheme Pro\u2019s publicly accessible image transformation handler incompletely binds normalized image operations and the output destination to its request signature. An unauthenticated remote attacker can reuse a signature disclosed in a legitimate public image URL, inject additional image operations, traverse out of the intended cache directory, and write an attacker-controlled PNG/PHP polyglot to an executable public media directory.",
   "title": "Joomla Extension - yootheme.com - Unauthenticated remote code execution in YOOtheme Pro 5.0.0-5.0.52"
  },
+ "CVE-2026-102894": {
+  "checked_at": "2027-01-02T17:48:31.124130+00:00",
+  "cna_product": "gpustack",
+  "cna_vendor": "gpustack",
+  "cvss_score": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cvss_version": "3.1",
+  "cwes": [
+   "CWE-294",
+   "CWE-347"
+  ],
+  "date_published": "2026-11-04T21:18:29.009Z",
+  "date_updated": "2026-11-06T11:34:16.663Z",
+  "description": "GPUStack is an open-source GPU cluster manager for AI model serving and GPU instance provisioning. From 0.7.1 until 2.2.2, the /auth/saml/callback endpoint decoded SAML XML, used its NameID and attributes to resolve or provision a user, and minted a gpustack_session JWT without calling OneLogin_Saml2_Auth.process_response to verify the signature, issuer, audience, destination, or time conditions. Any network client could submit an identity for an existing user, including an administrator, or provision a new non-administrator account, even when SAML was not configured. Response and Assertion identifiers were not consumed, so captured signed responses could also be replayed. This issue is fixed in version 2.2.2.",
+  "title": "GPUStack: SAML callback trusts an unverified SAMLResponse, allowing authentication bypass and account takeover"
+ },
  "CVE-2026-102895": {
   "checked_at": "2026-12-10T09:16:15.066714+00:00",
   "cna_product": "gpustack",
@@ -81001,7 +81030,7 @@
   "title": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP"
  },
  "CVE-2026-120710": {
-  "checked_at": "2027-01-02T09:50:07.422724+00:00",
+  "checked_at": "2027-01-02T17:48:31.124130+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89505,7 +89534,7 @@
   "title": "Product Filter for WooCommerce by WBW < 3.1.3 - Unauthenticated SQLi"
  },
  "CVE-2026-3836": {
-  "checked_at": "2027-01-02T09:50:07.422724+00:00",
+  "checked_at": "2027-01-02T17:48:31.124130+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89823,7 +89852,7 @@
   "title": "Cacti: Unauthenticated RCE on Graph Image"
  },
  "CVE-2026-39949": {
-  "checked_at": "2027-01-02T09:50:07.422724+00:00",
+  "checked_at": "2027-01-02T17:48:31.124130+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
@@ -89973,7 +90002,7 @@
   "title": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: Possible bypass of CVE-2026-34197 via HTTP discovery second-stage URI"
  },
  "CVE-2026-4047": {
-  "checked_at": "2027-01-02T09:50:07.422724+00:00",
+  "checked_at": "2027-01-02T17:48:31.124130+00:00",
   "cna_product": null,
   "cna_vendor": null,
   "cvss_score": null,
